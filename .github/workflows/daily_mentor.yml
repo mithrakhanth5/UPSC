@@ -5,6 +5,11 @@ on:
     # Trigger Time: 06:00 AM IST (Indian Standard Time - Tamil Nadu)
     # 06:00 AM IST = 00:30 UTC (cron: '30 0 * * *')
     - cron: '30 0 * * *'
+  push:
+    branches:
+      - main
+    paths:
+      - '.trigger_run'
   workflow_dispatch:
     inputs:
       action_mode:

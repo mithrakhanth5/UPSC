@@ -241,7 +241,7 @@ class EmailService:
 
     def __init__(self):
         self.user = GMAIL_USER.strip()
-        self.password = GMAIL_APP_PASSWORD.strip()
+        self.password = GMAIL_APP_PASSWORD.replace(" ", "").strip()
         self.recipient = RECIPIENT_EMAIL.strip() or self.user
         self.host = SMTP_HOST
         self.port = SMTP_PORT
@@ -306,18 +306,25 @@ class EmailService:
             msg.attach(MIMEText(rendered_html, "html", "utf-8"))
 
             context = ssl.create_default_context()
-            if self.port == 465:
-                with smtplib.SMTP_SSL(self.host, self.port, context=context) as server:
+            sent_ok = False
+            # Try SSL port 465 first
+            try:
+                with smtplib.SMTP_SSL(self.host, 465, context=context, timeout=20) as server:
                     server.login(self.user, self.password)
                     server.sendmail(self.user, self.recipient, msg.as_string())
-            else:
-                with smtplib.SMTP(self.host, self.port) as server:
+                sent_ok = True
+                logger.info(f"Successfully delivered email via SMTP_SSL (port 465) to {self.recipient}!")
+            except Exception as e_ssl:
+                logger.warning(f"Port 465 attempt failed: {e_ssl}. Attempting port 587 (STARTTLS)...")
+                # Fallback to port 587 with STARTTLS
+                with smtplib.SMTP(self.host, 587, timeout=20) as server:
                     server.starttls(context=context)
                     server.login(self.user, self.password)
                     server.sendmail(self.user, self.recipient, msg.as_string())
+                sent_ok = True
+                logger.info(f"Successfully delivered email via STARTTLS (port 587) to {self.recipient}!")
 
-            logger.info(f"Successfully sent daily UPSC IFS briefing email to {self.recipient}!")
-            return True
+            return sent_ok
         except Exception as e:
             logger.error(f"Failed to dispatch email via SMTP: {e}")
             return False
