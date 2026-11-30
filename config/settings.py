@@ -12,7 +12,10 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
 
 # Google Drive Configuration for UPSC Books
-GOOGLE_DRIVE_FOLDER_URL = os.getenv("GOOGLE_DRIVE_FOLDER_URL", "")
+GOOGLE_DRIVE_FOLDER_URL = os.getenv(
+    "GOOGLE_DRIVE_FOLDER_URL",
+    "https://drive.google.com/drive/folders/1dVp6n_6Zgu3cY9ZPQRBcujRYp46aQIhp?usp=sharing"
+)
 GOOGLE_DRIVE_SERVICE_ACCOUNT_JSON = os.getenv("GOOGLE_DRIVE_SERVICE_ACCOUNT_JSON", "")
 
 # Email SMTP Configuration (Gmail)
@@ -23,7 +26,7 @@ SMTP_HOST = os.getenv("SMTP_HOST", "smtp.gmail.com")
 SMTP_PORT = int(os.getenv("SMTP_PORT", "465"))
 
 # Aspirant & Target Profile
-ASPIRANT_NAME = os.getenv("ASPIRANT_NAME", "IFS Aspirant")
+ASPIRANT_NAME = os.getenv("ASPIRANT_NAME", "Mithrakhanth - Future IFS Officer")
 TARGET_EXAM = os.getenv("TARGET_EXAM", "UPSC Indian Forest Service (IFS)")
 TARGET_YEAR = os.getenv("TARGET_YEAR", "2025-2026")
 TARGET_TIMEZONE = "Asia/Kolkata (IST - Tamil Nadu, UTC+05:30)"
