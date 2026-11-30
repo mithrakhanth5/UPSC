@@ -1,0 +1,35 @@
+import os
+from pathlib import Path
+from dotenv import load_dotenv
+
+# Load local .env if present
+load_dotenv()
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+# Gemini API Configuration
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+
+# Google Drive Configuration for UPSC Books
+GOOGLE_DRIVE_FOLDER_URL = os.getenv("GOOGLE_DRIVE_FOLDER_URL", "")
+GOOGLE_DRIVE_SERVICE_ACCOUNT_JSON = os.getenv("GOOGLE_DRIVE_SERVICE_ACCOUNT_JSON", "")
+
+# Email SMTP Configuration (Gmail)
+GMAIL_USER = os.getenv("GMAIL_USER", "")
+GMAIL_APP_PASSWORD = os.getenv("GMAIL_APP_PASSWORD", "")
+RECIPIENT_EMAIL = os.getenv("RECIPIENT_EMAIL", GMAIL_USER)
+SMTP_HOST = os.getenv("SMTP_HOST", "smtp.gmail.com")
+SMTP_PORT = int(os.getenv("SMTP_PORT", "465"))
+
+# Aspirant & Target Profile
+ASPIRANT_NAME = os.getenv("ASPIRANT_NAME", "IFS Aspirant")
+TARGET_EXAM = os.getenv("TARGET_EXAM", "UPSC Indian Forest Service (IFS)")
+TARGET_YEAR = os.getenv("TARGET_YEAR", "2025-2026")
+
+# File Paths
+DATA_DIR = BASE_DIR / "data"
+CONFIG_DIR = BASE_DIR / "config"
+STATE_FILE_PATH = DATA_DIR / "state.json"
+HISTORY_FILE_PATH = DATA_DIR / "history.json"
+SYLLABUS_FILE_PATH = CONFIG_DIR / "syllabus_ifs.json"

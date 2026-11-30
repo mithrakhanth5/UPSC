@@ -1,0 +1,61 @@
+name: Evaluate UPSC IFS Test Submission
+
+on:
+  workflow_dispatch:
+    inputs:
+      answers_text:
+        description: 'Paste your test answers here (or leave empty to evaluate data/my_answers.txt)'
+        required: false
+        type: string
+
+jobs:
+  evaluate-test:
+    name: Evaluate Test with Gemini IFS Evaluator
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Evaluate Answers
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+          ASPIRANT_NAME: ${{ secrets.ASPIRANT_NAME || 'IFS Aspirant' }}
+        run: |
+          if [ -n "${{ github.event.inputs.answers_text }}" ]; then
+            echo "${{ github.event.inputs.answers_text }}" > data/my_answers.txt
+          fi
+          python evaluate_answers.py --file data/my_answers.txt --send-email
+
+      - name: Commit Evaluation Report
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "UPSC-IFS-AI-Mentor[bot]"
+          git add data/latest_evaluation_report.md
+          git diff --quiet && git diff --staged --quiet || git commit -m "docs(eval): update latest test evaluation report [skip ci]"
+          git push
+
+      - name: Upload Scorecard Artifact
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: upsc-ifs-scorecard
+          path: data/latest_evaluation_report.md
+          retention-days: 14
