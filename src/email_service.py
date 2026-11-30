@@ -317,26 +317,34 @@ class EmailService:
 
             context = ssl.create_default_context()
             sent_ok = False
-            # Try SSL port 465 first
+            # Try port 587 with EHLO + STARTTLS first (standard for Gmail)
             try:
-                append_diag(f"Connecting to {self.host}:465 (SSL) for {self.user}...")
-                with smtplib.SMTP_SSL(self.host, 465, context=context, timeout=20) as server:
-                    server.login(self.user, self.password)
-                    server.sendmail(self.user, self.recipient, msg.as_string())
-                sent_ok = True
-                append_diag("Successfully delivered email via SMTP_SSL (port 465)!")
-                logger.info(f"Successfully delivered email via SMTP_SSL (port 465) to {self.recipient}!")
-            except Exception as e_ssl:
-                append_diag(f"Port 465 failed: {e_ssl}. Trying port 587 (STARTTLS)...")
-                logger.warning(f"Port 465 attempt failed: {e_ssl}. Attempting port 587 (STARTTLS)...")
-                # Fallback to port 587 with STARTTLS
-                with smtplib.SMTP(self.host, 587, timeout=20) as server:
+                append_diag(f"Connecting to {self.host}:587 (STARTTLS) for {self.user}...")
+                with smtplib.SMTP(self.host, 587, timeout=30) as server:
+                    server.ehlo()
                     server.starttls(context=context)
+                    server.ehlo()
                     server.login(self.user, self.password)
                     server.sendmail(self.user, self.recipient, msg.as_string())
+                    server.quit()
                 sent_ok = True
                 append_diag("Successfully delivered email via STARTTLS (port 587)!")
                 logger.info(f"Successfully delivered email via STARTTLS (port 587) to {self.recipient}!")
+            except Exception as e_587:
+                append_diag(f"Port 587 attempt failed: {e_587}. Trying port 465 (SMTP_SSL)...")
+                logger.warning(f"Port 587 attempt failed: {e_587}. Attempting port 465 (SMTP_SSL)...")
+                try:
+                    with smtplib.SMTP_SSL(self.host, 465, context=context, timeout=30) as server:
+                        server.ehlo()
+                        server.login(self.user, self.password)
+                        server.sendmail(self.user, self.recipient, msg.as_string())
+                        server.quit()
+                    sent_ok = True
+                    append_diag("Successfully delivered email via SMTP_SSL (port 465)!")
+                    logger.info(f"Successfully delivered email via SMTP_SSL (port 465) to {self.recipient}!")
+                except Exception as e_465:
+                    append_diag(f"Port 465 attempt also failed: {e_465}")
+                    logger.error(f"Port 465 attempt also failed: {e_465}")
 
             return sent_ok
         except Exception as e:

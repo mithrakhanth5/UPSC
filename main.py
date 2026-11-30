@@ -1,3 +1,4 @@
+import os
 import argparse
 import sys
 import logging
@@ -79,6 +80,15 @@ def run_mentor_flow(dry_run: bool = False, force_test: bool = False):
         content_markdown = mentor.generate_daily_lesson(plan, drive_info, progress)
 
     log_diag(f"Subject: {subject}")
+
+    # Export subject to GITHUB_OUTPUT if running in GitHub Actions
+    github_output = os.getenv("GITHUB_OUTPUT")
+    if github_output:
+        try:
+            with open(github_output, "a", encoding="utf-8") as gh_out:
+                gh_out.write(f"subject={subject}\n")
+        except Exception:
+            pass
 
     # Dispatch email
     sent = email_service.send_daily_email(

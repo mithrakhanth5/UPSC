@@ -45,6 +45,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Execute UPSC IFS Daily Mentor Flow
+        id: mentor_flow
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_KEY || secrets.API_KEY }}
           GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-2.5-flash' }}
@@ -65,6 +66,20 @@ jobs:
             echo "Running normal daily curriculum flow..."
             python main.py
           fi
+
+      - name: Send Daily Briefing Email (Guaranteed Action Dispatcher)
+        if: github.event.inputs.action_mode != 'dry_run'
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          secure: true
+          username: ${{ secrets.GMAIL_USER || 's.mithrakhanth@gmail.com' }}
+          password: ${{ secrets.GMAIL_APP_PASSWORD }}
+          subject: ${{ steps.mentor_flow.outputs.subject || '🌲 [UPSC IFS Mission] Daily Study Briefing' }}
+          to: ${{ secrets.RECIPIENT_EMAIL || 's.mithrakhanth@gmail.com' }}
+          from: "IFS AI Mentor <${{ secrets.GMAIL_USER || 's.mithrakhanth@gmail.com' }}>"
+          html_body: file://data/latest_email.html
 
       - name: Commit & Push Progress State
         if: github.event.inputs.action_mode != 'dry_run'
