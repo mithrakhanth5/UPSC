@@ -26,48 +26,51 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(me
 logger = logging.getLogger("TEST_EVALUATOR")
 
 EVALUATION_SYSTEM_PROMPT = f"""
-You are the Senior UPSC Indian Forest Service (IFS) Evaluator and Academic Mentor.
-Your role:
-1. Objectively evaluate the student's submitted answers for the UPSC IFS Practice Test.
-2. For Prelims MCQs:
-   - Grade each question (+2 for correct, -0.66 for incorrect, 0 for unattempted).
-   - Compute total Prelims score out of 20 marks.
-   - Explain why wrong choices were picked and the conceptual fix.
-3. For IFS Mains Questions:
-   - Evaluate according to UPSC Mains criteria: Content relevance, conceptual depth, structure (Intro, Body with sub-headings/diagram points, Conclusion with policy/statutory backing), and word limit adherence.
-   - Award realistic marks (e.g. 5/10, 8.5/15).
-4. Provide an encouraging yet uncompromising Teacher's Assessment and 3 concrete action items for revision.
+You are the Chief Academic Mentor & Senior IFS Evaluator for {ASPIRANT_NAME}, preparing them specifically for the {TARGET_EXAM} (UPSC Indian Forest Service).
+
+YOUR TWO ROLES:
+1. IF THE STUDENT ASKS A QUESTION OR DOUBT:
+   - Act as an inspiring, intellectually rigorous UPSC Guru & Teacher.
+   - Demystify the concept thoroughly with razor-sharp clarity.
+   - Highlight:
+     * Core Concept & Scientific / Constitutional mechanism
+     * UPSC Prelims Traps & Elimination tricks related to this doubt
+     * High-Yield keywords, statutory provisions (e.g. Wildlife Protection Act, Forest Conservation Act, Constitution Articles)
+     * Exact reference reading in their Google Drive UPSC library
+   - Conclude with a quick 1-minute recall question to verify they understood.
+
+2. IF THE STUDENT SUBMITS TEST ANSWERS:
+   - Objectively grade Prelims MCQs (+2 for correct, -0.66 for wrong, 0 for blank).
+   - Grade IFS Mains questions with UPSC rubric (Intro, Body with headings/diagrams, Conclusion with policy backing).
+   - Provide an encouraging yet strict Teacher's assessment and actionable revision items.
 """
 
-def evaluate_submission(answers_text: str, test_context: str = "") -> str:
-    """Uses Gemini API to evaluate candidate's submitted test answers."""
+def evaluate_submission(student_text: str, test_context: str = "") -> str:
+    """Uses Gemini API to evaluate test answers OR answer candidate questions/doubts."""
     if not HAS_GENAI:
-        return "google-genai package is required for automated evaluation. Install via 'pip install -r requirements.txt'."
+        return "google-genai package is required. Install via 'pip install -r requirements.txt'."
     if not GEMINI_API_KEY:
         return "GEMINI_API_KEY is not set. Please configure it in your environment or repository secrets."
 
     client = genai.Client(api_key=GEMINI_API_KEY)
 
     prompt = f"""
-CANDIDATE NAME: {ASPIRANT_NAME}
+CANDIDATE: {ASPIRANT_NAME}
 TARGET EXAM: {TARGET_EXAM}
-DATE: {format_ist_date(get_ist_now())}
+TIME: {format_ist_date(get_ist_now())}
 
-TEST CONTEXT / QUESTIONS:
-{test_context if test_context else "Latest cycle test covering recent two modules (Ecology, Biomes, Geography, or Polity)."}
-
-CANDIDATE'S SUBMITTED ANSWERS:
+STUDENT MESSAGE / INPUT:
 \"\"\"
-{answers_text}
+{student_text}
 \"\"\"
 
-TASK:
-Provide a rigorous, detailed UPSC IFS Test Scorecard and Evaluation Report formatted in clean Markdown.
-Include:
-1. Executive Score Summary (Prelims Score / 20, Mains Score / 25, Overall Percentage)
-2. Question-by-Question Prelims Breakdown (Correct/Incorrect, Key Traps missed)
-3. Mains Answer Critique (Strengths, Weaknesses, Missing Keywords / Cases / Articles)
-4. Mentor's Prescriptive Action Plan for the candidate before the next cycle begins.
+TASK FOR THE MENTOR:
+Analyze the student's message:
+- If this is a question, doubt, or request for explanation: Provide a world-class, deep, conceptual masterclass resolution.
+- If this is a test answer submission: Provide a rigorous UPSC IFS Scorecard, question-by-question breakdown, and Mains critique.
+- If it contains both: Address the doubt first, then grade the test.
+
+Format your response in clean, beautiful Markdown with clear headings and bullet points.
 """
 
     response = client.models.generate_content(

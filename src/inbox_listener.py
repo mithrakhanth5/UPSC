@@ -62,27 +62,30 @@ def check_and_evaluate_replies() -> bool:
                         body_text = msg.get_payload(decode=True).decode("utf-8", errors="ignore")
 
                     if body_text.strip():
-                        logger.info(f"Evaluating candidate submission ({len(body_text)} chars)...")
+                        logger.info(f"Processing candidate email ({len(body_text)} chars)...")
                         report_md = evaluate_submission(body_text.strip())
 
+                        is_doubt = any(q in body_text.lower() for q in ["what", "why", "how", "doubt", "explain", "clarify", "?", "difference"])
+                        email_subject = "💡 [UPSC IFS Mentor Resolution] Your Doubt / Question Explained" if is_doubt else "🏆 [UPSC IFS Mentor Scorecard] Your Test Evaluation & Feedback"
+
                         plan = {
-                            "phase_title": "🏆 UPSC IFS Test Evaluation & Scorecard",
+                            "phase_title": "💡 Mentor Resolution & Academic Support" if is_doubt else "🏆 UPSC IFS Test Evaluation & Scorecard",
                             "cycle_day": 3
                         }
                         drive_info = {
-                            "book_name": "Test Evaluation & Critique",
-                            "chapter": "Personalized Scorecard",
-                            "drive_link": "https://drive.google.com"
+                            "book_name": "UPSC IFS Reference Library",
+                            "chapter": "Concept Clarification & Deep Dive",
+                            "drive_link": "https://drive.google.com/drive/folders/1dVp6n_6Zgu3cY9ZPQRBcujRYp46aQIhp"
                         }
 
                         email_svc.send_daily_email(
-                            subject="🏆 [UPSC IFS Mentor Scorecard] Your Test Evaluation & Feedback",
+                            subject=email_subject,
                             content_markdown=report_md,
                             plan=plan,
                             drive_info=drive_info,
                             progress=progress
                         )
-                        logger.info(f"Successfully emailed scorecard back to {candidate_email}!")
+                        logger.info(f"Successfully emailed response back to {candidate_email}!")
 
             # Mark message as read
             mail.store(mid, "+FLAGS", "\\Seen")
