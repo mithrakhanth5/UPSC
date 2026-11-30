@@ -1,168 +1,150 @@
 {
-  "exam": "UPSC Indian Forest Service (IFS)",
-  "strategy": "3-Phase Cycle: 2 Days Deep Learning + 1 Day Rigorous Practice & Testing",
+  "exam": "UPSC Civil Services Prelims & Indian Forest Service (IFS)",
+  "strategy": "3-Phase Cycle: 2 Days Deep Learning of Common + IFS Syllabus + 1 Day Rigorous UPSC Practice & Testing",
   "modules": [
     {
       "id": "ENV_01",
-      "subject": "Environment & Ecology",
+      "subject": "Environment & Ecology (Common GS Paper 1)",
       "topic": "Ecology & Ecosystem Fundamentals",
-      "importance": "Crucial for IFS Prelims (High Yield)",
+      "importance": "High-Yield Common Prelims & IFS Foundation",
       "target_book": "Shankar IAS Environment / PMF IAS",
       "target_chapter": "Chapter 1: Ecology - Principles and Concepts (Food chains, webs, ecological pyramids, trophic levels, energy flow, biomagnification)",
       "high_yield_keywords": ["10% Energy Rule", "Bioaccumulation vs Biomagnification", "Inverted Pyramids", "Ecosystem Productivity", "Keystone Species"]
     },
     {
-      "id": "ENV_02",
-      "subject": "Environment & Ecology",
-      "topic": "Biomes & Aquatic Ecosystems",
-      "importance": "Crucial for IFS Prelims",
-      "target_book": "Shankar IAS Environment / NCERT Class 12 Biology (Unit X)",
-      "target_chapter": "Chapter 2-3: Terrestrial Ecosystems (Tundra, Taiga, Deciduous, Tropical Rainforests) and Aquatic Ecosystems (Lakes, Eutrophication, Mangroves, Coral Reefs)",
-      "high_yield_keywords": ["Coral Bleaching (Zooxanthellae)", "Eutrophication & Oligotrophic lakes", "Mangrove Adaptations (Pneumatophores)", "Estuary Productivity"]
-    },
-    {
-      "id": "GEO_01",
-      "subject": "Physical Geography",
-      "topic": "Geomorphology & Earth's Crust Dynamics",
-      "importance": "Core Prelims & IFS Mains GK",
-      "target_book": "GC Leong / NCERT Class 11 Fundamentals of Physical Geography",
-      "target_chapter": "Interior of Earth, Plate Tectonics Theory, Continental Drift, Earthquakes, Volcanism, Landforms",
-      "high_yield_keywords": ["Benioff Zone", "P & S Waves Shadow Zones", "Lithospheric Plates Boundaries", "Ring of Fire", "Fluvial & Karst Landforms"]
-    },
-    {
-      "id": "GEO_02",
-      "subject": "Climatology",
-      "topic": "Atmospheric Circulation, Jet Streams & Monsoons",
-      "importance": "Crucial for Agriculture & Forest dynamics",
-      "target_book": "GC Leong / NCERT Class 11 Physical Geography",
-      "target_chapter": "Atmospheric Layers, Pressure Belts, Coriolis Force, Jet Streams, Tropical & Temperate Cyclones, Indian Monsoon mechanism (ITCZ, El Nino, La Nina, IOD)",
-      "high_yield_keywords": ["Indian Ocean Dipole (IOD)", "Madden-Julian Oscillation (MJO)", "El Nino Southern Oscillation (ENSO)", "Somali Jet", "Tropical Cyclone eye wall"]
-    },
-    {
-      "id": "ENV_03",
-      "subject": "Biodiversity & Conservation",
-      "topic": "Biodiversity Hotspots & Conservation Strategies",
-      "importance": "Direct IFS Core Target",
-      "target_book": "Shankar IAS Environment",
-      "target_chapter": "Biodiversity: Genetic/Species/Ecosystem diversity, 4 Hotspots in India, In-situ (National Parks, Sanctuaries, Biosphere Reserves) vs Ex-situ (Cryopreservation, Botanical Gardens)",
-      "high_yield_keywords": ["Western Ghats & Eastern Himalayas", "Criteria for Hotspots (Myers)", "Core-Buffer-Transition zones in Biosphere Reserves", "Sacred Groves"]
-    },
-    {
-      "id": "ENV_04",
-      "subject": "Forests of India & Forest Legislation",
-      "topic": "Indian Forest Types & Statutory Framework",
-      "importance": "IFS Specific - Essential for Prelims & Mains",
-      "target_book": "India State of Forest Report (ISFR) & Shankar IAS",
-      "target_chapter": "Champion & Seth Classification of Forests, Indian Forest Act 1927, Forest Conservation Act 1980, Forest Rights Act 2006, Wildlife Protection Act 1972 (2022 Amendment)",
-      "high_yield_keywords": ["Tropical Wet Evergreen vs Moist Deciduous", "WPA 1972 Schedules revision (2022)", "Gram Sabha powers under FRA 2006", "CAMPA Act & Compensatory Afforestation"]
-    },
-    {
       "id": "POL_01",
-      "subject": "Indian Polity",
+      "subject": "Indian Polity & Governance (Common GS Paper 1)",
       "topic": "Constitutional Framework & Fundamental Rights",
-      "importance": "High-Accuracy Scoring Subject in Prelims",
+      "importance": "Essential Common Prelims & Mains Paper 2",
       "target_book": "M. Laxmikanth - Indian Polity",
       "target_chapter": "Preamble, Fundamental Rights (Articles 12-35), Writs (Habeas Corpus, Mandamus, Certiorari, Prohibition, Quo-Warranto), Basic Structure Doctrine",
       "high_yield_keywords": ["Article 21 & Puttaswamy", "Article 32 vs Article 226", "Reasonable Restrictions", "Kesavananda Bharati 1973", "Article 14 & Doctrine of Equality"]
     },
     {
-      "id": "POL_02",
-      "subject": "Indian Polity",
-      "topic": "DPSP, Fundamental Duties & Union Executive",
-      "importance": "Core Prelims & Mains GK",
-      "target_book": "M. Laxmikanth - Indian Polity",
-      "target_chapter": "Directive Principles of State Policy (Article 48A - Environment!), Fundamental Duties (Art 51A(g)), President, Governor, Ordinance Making Power",
-      "high_yield_keywords": ["Article 48A & 51A(g) Environment duty", "Article 123 vs 213 (Ordinances)", "Presidential Pardoning powers (Art 72)", "Minerva Mills case"]
-    },
-    {
-      "id": "ENV_05",
-      "subject": "Environmental Pollution & Climate Change",
-      "topic": "Air, Water Pollution & Climate Conventions",
-      "importance": "High Yield Prelims & IFS Mains",
-      "target_book": "Shankar IAS / Ministry of Environment (MoEFCC) Reports",
-      "target_chapter": "Air & Water Pollution Acts, Central Pollution Control Board (CPCB), AQI, UNFCCC (Paris Agreement, COP28/29, Article 6 carbon markets), IPCC Sixth Assessment Report (AR6)",
-      "high_yield_keywords": ["PM 2.5 vs PM 10", "Common But Differentiated Responsibilities (CBDR-RC)", "Loss and Damage Fund", "Carbon Offsets & Net Zero 2070"]
-    },
-    {
-      "id": "ENV_06",
-      "subject": "International Environmental Conventions",
-      "topic": "Global Treaties, Wildlife Trade & Wetland Protection",
-      "importance": "Repeated UPSC Prelims Trap Questions",
-      "target_book": "Shankar IAS Environment",
-      "target_chapter": "Ramsar Convention & Montreux Record, CITES (Appendices I, II, III), TRAFFIC, CMS (Bonn Convention), CBD & Nagoya/Cartagena Protocols, Stockholm, Basel, Rotterdam, Minamata",
-      "high_yield_keywords": ["Montreux Record sites in India", "Nagoya (ABS) & Cartagena (Biosafety)", "Stockholm (POPs) & Dirty Dozen", "Minamata (Mercury) Convention"]
-    },
-    {
-      "id": "ECO_01",
-      "subject": "Indian Economy",
-      "topic": "National Income, Inflation & Monetary Policy",
-      "importance": "Core Prelims",
-      "target_book": "Vivek Singh / Ramesh Singh / Sanjiv Verma",
-      "target_chapter": "GDP, GNP, GVA, Factor Cost vs Market Price, CPI vs WPI, Monetary Policy Committee (MPC), Repo, Reverse Repo, SDF, Liquidity Adjustment Facility",
-      "high_yield_keywords": ["Headline vs Core Inflation", "Standing Deposit Facility (SDF)", "MPC 4% +/- 2% mandate", "Real vs Nominal GDP & GDP Deflator"]
-    },
-    {
-      "id": "ECO_02",
-      "subject": "Indian Economy & Agriculture",
-      "topic": "Agriculture, MSP, Subsidies & Food Security",
-      "importance": "Crucial for IFS Prelims & Mains",
-      "target_book": "Economic Survey & Vivek Singh",
-      "target_chapter": "Agriculture seasons (Kharif/Rabi/Zaid), Minimum Support Price (MSP calculation A2, A2+FL, C2), Fertilizer subsidies (Nutrient Based Subsidy - NBS), PM-KISAN, NFSA 2013",
-      "high_yield_keywords": ["CACP recommendations for MSP", "Nutrient Based Subsidy (NBS)", "Priority Sector Lending (PSL) targets", "Micro-irrigation & PMKSY"]
+      "id": "GEO_01",
+      "subject": "Physical Geography (Common GS Paper 1)",
+      "topic": "Geomorphology & Earth's Crust Dynamics",
+      "importance": "Core Common Prelims & Mains Geography",
+      "target_book": "GC Leong / NCERT Class 11 Fundamentals of Physical Geography",
+      "target_chapter": "Interior of Earth, Plate Tectonics Theory, Continental Drift, Earthquakes, Volcanism, Landforms",
+      "high_yield_keywords": ["Benioff Zone", "P & S Waves Shadow Zones", "Lithospheric Plates Boundaries", "Ring of Fire", "Fluvial & Karst Landforms"]
     },
     {
       "id": "HIS_01",
-      "subject": "Modern Indian History",
+      "subject": "Modern Indian History (Common GS Paper 1)",
       "topic": "Socio-Religious Reforms & 1857 Revolt to Early Congress",
-      "importance": "Prelims History Segment",
+      "importance": "Core Common Prelims & Mains History",
       "target_book": "Spectrum - A Brief History of Modern India by Rajiv Ahir",
       "target_chapter": "Revolt of 1857 (causes, leaders, Queen's Proclamation 1858), Raja Ram Mohan Roy, Ishwar Chandra Vidyasagar, Jyotiba Phule, Formation of INC 1885, Moderates vs Extremists",
       "high_yield_keywords": ["Lex Loci Act", "Brahmo Samaj & Arya Samaj", "Safety Valve Theory", "Drain of Wealth Theory (Dadabhai Naoroji)"]
     },
     {
+      "id": "ECO_01",
+      "subject": "Indian Economy (Common GS Paper 1)",
+      "topic": "National Income, Inflation & Monetary Policy",
+      "importance": "High Weightage Common Prelims",
+      "target_book": "Vivek Singh / Ramesh Singh / Sanjiv Verma",
+      "target_chapter": "GDP, GNP, GVA, Factor Cost vs Market Price, CPI vs WPI, Monetary Policy Committee (MPC), Repo, Reverse Repo, SDF, Liquidity Adjustment Facility",
+      "high_yield_keywords": ["Headline vs Core Inflation", "Standing Deposit Facility (SDF)", "MPC 4% +/- 2% mandate", "Real vs Nominal GDP & GDP Deflator"]
+    },
+    {
+      "id": "CSAT_01",
+      "subject": "CSAT Paper 2 (Common Qualifying Paper)",
+      "topic": "Reading Comprehension & Critical Reasoning",
+      "importance": "Mandatory 33% Qualifying in Prelims",
+      "target_book": "UPSC CSAT Manual / Arihant / Previous Year Papers",
+      "target_chapter": "Reading Comprehension Inferences, Assumptions, Corollaries, Crux of the Passage, Syllogisms & Logical Deductions",
+      "high_yield_keywords": ["Valid Assumptions", "Logical Corollaries", "Crux of Passage", "Syllogism Rules", "Statement and Conclusion"]
+    },
+    {
+      "id": "ENV_02",
+      "subject": "Environment & Ecology (Common GS Paper 1)",
+      "topic": "Biomes, Aquatic Ecosystems & Coral Reefs",
+      "importance": "Crucial for IFS Prelims & Mains",
+      "target_book": "Shankar IAS Environment / NCERT Class 12 Biology (Unit X)",
+      "target_chapter": "Chapter 2-3: Terrestrial Ecosystems (Tundra, Taiga, Deciduous, Tropical Rainforests) and Aquatic Ecosystems (Lakes, Eutrophication, Mangroves, Coral Reefs)",
+      "high_yield_keywords": ["Coral Bleaching (Zooxanthellae)", "Eutrophication & Oligotrophic lakes", "Mangrove Adaptations (Pneumatophores)", "Estuary Productivity"]
+    },
+    {
+      "id": "GEO_02",
+      "subject": "Indian Geography (Common GS Paper 1)",
+      "topic": "Indian River Systems, Monsoons & Agriculture",
+      "importance": "Core Prelims & IFS Mains",
+      "target_book": "NCERT Class 11 India: Physical Environment / Majid Husain",
+      "target_chapter": "Himalayan vs Peninsular Drainage, Southwest & Northeast Monsoons, El Nino/La Nina/IOD, Indian Soil Types (Alluvial, Black, Laterite), Cropping Seasons",
+      "high_yield_keywords": ["Indus & Ganga River Tributaries", "Western Ghats Rivers", "Black Soil Moisture Retention", "Retreating Monsoon in Tamil Nadu", "Kharif vs Rabi"]
+    },
+    {
+      "id": "POL_02",
+      "subject": "Indian Polity & Governance (Common GS Paper 1)",
+      "topic": "Union Parliament, Executive & Judicial Review",
+      "importance": "High-Accuracy Scoring Common Subject",
+      "target_book": "M. Laxmikanth - Indian Polity",
+      "target_chapter": "President, Governor, Parliament (Money Bills vs Financial Bills, Parliamentary Committees), Supreme Court & High Courts, Judicial Review, Article 142",
+      "high_yield_keywords": ["Money Bill Article 110", "Article 142 Complete Justice", "Public Accounts Committee", "Disqualification Tenth Schedule (Anti-Defection)", "Joint Sitting Art 108"]
+    },
+    {
       "id": "HIS_02",
-      "subject": "Modern Indian History",
+      "subject": "Modern Indian History & Freedom Struggle",
       "topic": "Gandhian Era & Mass National Movements",
-      "importance": "Consistent High Weightage in Prelims",
+      "importance": "Consistent High Weightage Common Prelims",
       "target_book": "Spectrum - Modern India",
       "target_chapter": "Champaran, Kheda, Ahmedabad Mill Strike, Non-Cooperation Movement & Khilafat, Civil Disobedience Movement (Salt Satyagraha), Gandhi-Irwin Pact, Quit India Movement 1942",
       "high_yield_keywords": ["Rowlatt Act & Jallianwala Bagh", "Dandi March & 11 Demands", "Poona Pact 1932", "Cabinet Mission Plan & INA Trials"]
     },
     {
       "id": "SCI_01",
-      "subject": "Science & Technology",
-      "topic": "Space Tech, Defense & Emerging Technologies",
-      "importance": "Prelims S&T Focus",
-      "target_book": "Current Affairs & The Hindu / Indian Express Explained",
-      "target_chapter": "ISRO Missions (Aditya-L1, Gaganyaan, Chandrayaan-3), Cryogenic Engines, Semi-cryogenic, Small Satellite Launch Vehicle (SSLV), Quantum Computing, AI/Machine Learning, 5G/6G",
-      "high_yield_keywords": ["Lagrange Point L1", "SSLV vs PSLV vs LVM3", "Quantum Key Distribution (QKD)", "Generative AI & LLMs", "CRISPR-Cas9 Gene Editing"]
+      "subject": "General Science & Emerging Tech (Common GS 1)",
+      "topic": "Space Tech, Biotechnology & Defense Technologies",
+      "importance": "Prelims S&T Focus & Everyday Science",
+      "target_book": "The Hindu / Indian Express Explained / NCERT Science",
+      "target_chapter": "ISRO Missions (Aditya-L1, Gaganyaan, Chandrayaan-3), Launch Vehicles (PSLV, LVM3, SSLV), CRISPR-Cas9, mRNA Vaccines, Quantum Computing, Generative AI",
+      "high_yield_keywords": ["Lagrange Point L1", "CRISPR-Cas9 Gene Editing", "Quantum Key Distribution", "CAR-T Cell Therapy", "Antimicrobial Resistance (AMR)"]
     },
     {
-      "id": "SCI_02",
-      "subject": "Biotechnology & Health",
-      "topic": "Genetics, Vaccines & Public Health Challenges",
-      "importance": "High-Yield Prelims S&T",
-      "target_book": "NCERT Class 12 Biology / Science Reporter",
-      "target_chapter": "Recombinant DNA Technology, Stem Cells, Monoclonal Antibodies, mRNA vaccines, Antimicrobial Resistance (AMR), Vector-borne diseases & Neglected Tropical Diseases",
-      "high_yield_keywords": ["mRNA vs Viral Vector vaccines", "CAR-T Cell Therapy", "One Health Approach", "Antimicrobial Resistance & Superbugs"]
+      "id": "CSAT_02",
+      "subject": "CSAT Paper 2 (Common Qualifying Paper)",
+      "topic": "Quantitative Aptitude & Data Interpretation",
+      "importance": "Mandatory 33% Qualifying in Prelims",
+      "target_book": "UPSC CSAT Manual",
+      "target_chapter": "Number Systems, Divisibility Rules, Unit Digits, Permutations & Combinations, Probability, Percentages, Profit & Loss, Data Interpretation Charts",
+      "high_yield_keywords": ["Number System Remainders", "Permutation vs Combination", "Speed, Time & Distance", "Data Sufficiency", "Ratio and Proportion"]
+    },
+    {
+      "id": "ENV_03",
+      "subject": "Biodiversity & Wildlife (IFS & Common GS)",
+      "topic": "Biodiversity Hotspots, Protected Areas & Red List",
+      "importance": "Direct IFS Core Target & Common Prelims",
+      "target_book": "Shankar IAS Environment",
+      "target_chapter": "Biodiversity: Genetic/Species/Ecosystem diversity, 4 Hotspots in India, In-situ (National Parks, Sanctuaries, Biosphere Reserves) vs Ex-situ, IUCN Red List categories",
+      "high_yield_keywords": ["Western Ghats & Eastern Himalayas", "Criteria for Hotspots (Myers)", "Core-Buffer-Transition zones in Biosphere Reserves", "IUCN Critically Endangered Species of India"]
+    },
+    {
+      "id": "ENV_04",
+      "subject": "Forests of India & Forest Legislation (IFS Core)",
+      "topic": "Indian Forest Types & Statutory Framework",
+      "importance": "IFS Specific - Essential for Prelims & Mains",
+      "target_book": "India State of Forest Report (ISFR) & Shankar IAS",
+      "target_chapter": "Champion & Seth Classification of Forests, Indian Forest Act 1927, Forest Conservation Act 1980 (amended 2023), Forest Rights Act 2006, Wildlife Protection Act 1972 (2022 Amendment)",
+      "high_yield_keywords": ["Tropical Wet Evergreen vs Moist Deciduous", "WPA 1972 Schedules revision (2022)", "Gram Sabha powers under FRA 2006", "CAMPA Act & Compensatory Afforestation"]
+    },
+    {
+      "id": "ENG_01",
+      "subject": "General English (IFS Mains Paper 1)",
+      "topic": "Précis Writing, Essay Crafting & Grammar Standards",
+      "importance": "IFS Mains Paper 1 (300 Marks)",
+      "target_book": "Wren & Martin / UPSC IFS Previous Year English Papers",
+      "target_chapter": "Précis Writing Rules (1/3rd condensation, indirect speech, own words), Essay structural framework (Intro-Body-Conclusion), Vocabulary, Idioms and Common Errors",
+      "high_yield_keywords": ["Précis One-Third Rule", "Title Formulation", "Avoid Direct Quotes in Précis", "Essay Balance & Perspectives (PESTLE)", "Grammar Subject-Verb Agreement"]
     },
     {
       "id": "FOR_01",
-      "subject": "Forestry & Ecology Special",
+      "subject": "Forestry Principles (IFS Mains Core)",
       "topic": "Silviculture Principles & Forest Management",
-      "importance": "IFS Specific (Mains GK & Optional foundation)",
+      "importance": "IFS Mains GK & Forestry Optional Foundation",
       "target_book": "Principles and Practice of Silviculture by L.S. Khanna",
       "target_chapter": "Definition of Silviculture, Forest canopy, Regeneration (Natural and Artificial), Silvicultural systems (Clear-felling, Shelterwood, Selection system), Tending operations (Thinnings, Pruning)",
       "high_yield_keywords": ["Crown classes (Dominant, Co-dominant)", "Shelterwood system", "Coppice system", "Silvicultural rotation age"]
-    },
-    {
-      "id": "FOR_02",
-      "subject": "Forestry & Ecology Special",
-      "topic": "Forest Protection, Agroforestry & Forest Measurement (Mensuration)",
-      "importance": "IFS Specific Core",
-      "target_book": "Forestry by Manikandan & Prabhu",
-      "target_chapter": "Forest fires (Causes, Types: Ground, Surface, Crown; Prevention and Fighting), Forest pests and diseases, Agroforestry systems (Agri-silviculture, Silvopasture, Agri-silvo-pasture), DBH measurement, Form factor",
-      "high_yield_keywords": ["Diameter at Breast Height (1.37m / 4.5ft)", "Alley cropping & Windbreaks", "Crown fires vs Surface fires", "Bio-control agents for forest pests"]
     }
   ]
 }
