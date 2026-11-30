@@ -290,8 +290,18 @@ class EmailService:
         logger.info(f"Saved local preview to {latest_file}")
 
         # Check SMTP configuration
+        diag_file = BASE_DIR / "data" / "run_diagnostics.txt"
+        def append_diag(m):
+            try:
+                with open(diag_file, "a", encoding="utf-8") as df:
+                    df.write(f"[SMTP DIAG] {m}\n")
+            except Exception:
+                pass
+
         if not self.user or not self.password:
-            logger.warning("GMAIL_USER or GMAIL_APP_PASSWORD not set. Skipping SMTP dispatch. (Email preview saved to data/latest_email.html)")
+            msg = f"GMAIL_USER ('{self.user}') or GMAIL_APP_PASSWORD (len={len(self.password)}) is empty. Skipping SMTP."
+            logger.warning(msg)
+            append_diag(msg)
             return False
 
         try:
@@ -309,12 +319,15 @@ class EmailService:
             sent_ok = False
             # Try SSL port 465 first
             try:
+                append_diag(f"Connecting to {self.host}:465 (SSL) for {self.user}...")
                 with smtplib.SMTP_SSL(self.host, 465, context=context, timeout=20) as server:
                     server.login(self.user, self.password)
                     server.sendmail(self.user, self.recipient, msg.as_string())
                 sent_ok = True
+                append_diag("Successfully delivered email via SMTP_SSL (port 465)!")
                 logger.info(f"Successfully delivered email via SMTP_SSL (port 465) to {self.recipient}!")
             except Exception as e_ssl:
+                append_diag(f"Port 465 failed: {e_ssl}. Trying port 587 (STARTTLS)...")
                 logger.warning(f"Port 465 attempt failed: {e_ssl}. Attempting port 587 (STARTTLS)...")
                 # Fallback to port 587 with STARTTLS
                 with smtplib.SMTP(self.host, 587, timeout=20) as server:
@@ -322,9 +335,11 @@ class EmailService:
                     server.login(self.user, self.password)
                     server.sendmail(self.user, self.recipient, msg.as_string())
                 sent_ok = True
+                append_diag("Successfully delivered email via STARTTLS (port 587)!")
                 logger.info(f"Successfully delivered email via STARTTLS (port 587) to {self.recipient}!")
 
             return sent_ok
         except Exception as e:
+            append_diag(f"SMTP dispatch fatal error: {e}")
             logger.error(f"Failed to dispatch email via SMTP: {e}")
             return False

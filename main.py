@@ -25,11 +25,26 @@ logging.basicConfig(
 )
 logger = logging.getLogger("UPSC_IFS_MENTOR")
 
+def log_diag(msg: str):
+    logger.info(msg)
+    try:
+        diag_file = DATA_DIR / "run_diagnostics.txt"
+        with open(diag_file, "a", encoding="utf-8") as f:
+            f.write(f"[{datetime.now().isoformat()}] {msg}\n")
+    except Exception:
+        pass
+
 def run_mentor_flow(dry_run: bool = False, force_test: bool = False):
-    logger.info("=" * 60)
-    logger.info(f"Starting UPSC IFS AI Mentor Flow for {ASPIRANT_NAME} ({TARGET_EXAM})")
-    logger.info(f"Time (IST): {format_ist_date(get_ist_now())}")
-    logger.info("=" * 60)
+    diag_file = DATA_DIR / "run_diagnostics.txt"
+    try:
+        diag_file.write_text("", encoding="utf-8")
+    except Exception:
+        pass
+
+    log_diag("=" * 60)
+    log_diag(f"Starting UPSC IFS AI Mentor Flow for {ASPIRANT_NAME} ({TARGET_EXAM})")
+    log_diag(f"Time (IST): {format_ist_date(get_ist_now())}")
+    log_diag("=" * 60)
 
     scheduler = CycleScheduler()
     if force_test:
@@ -48,21 +63,21 @@ def run_mentor_flow(dry_run: bool = False, force_test: bool = False):
     mentor = IFSMentor(api_key=GEMINI_API_KEY, model_name=GEMINI_MODEL)
     email_service = EmailService()
 
-    logger.info(f"Credentials Status: GMAIL_USER={'[SET]' if email_service.user else '[EMPTY]'}, GMAIL_APP_PASSWORD={'[SET - len ' + str(len(email_service.password)) + ']' if email_service.password else '[EMPTY]'}, GEMINI_API_KEY={'[SET]' if mentor.api_key else '[EMPTY]'}")
+    log_diag(f"Credentials Status: GMAIL_USER='{email_service.user}', GMAIL_APP_PASSWORD length={len(email_service.password)}, GEMINI_API_KEY length={len(mentor.api_key)}")
 
     is_test_day = plan.get("is_test_day", False)
     cycle_day = plan.get("cycle_day", 1)
 
     if is_test_day:
         subject = f"🎯 [UPSC IFS MOCK TEST DAY] Cycle Test: {primary_topic.get('topic')} & {plan['paired_topic'].get('topic')}"
-        logger.info(f"Generating UPSC IFS Practice & Mock Test for Day {cycle_day}...")
+        log_diag(f"Generating UPSC IFS Practice & Mock Test for Day {cycle_day}...")
         content_markdown = mentor.generate_practice_test(plan, drive_info, progress)
     else:
         subject = f"🌲 [UPSC IFS Day {cycle_day}] Mission: {primary_topic.get('topic')} ({primary_topic.get('subject')})"
-        logger.info(f"Generating Daily Masterclass Lesson for Day {cycle_day}: {primary_topic.get('topic')}...")
+        log_diag(f"Generating Daily Masterclass Lesson for Day {cycle_day}: {primary_topic.get('topic')}...")
         content_markdown = mentor.generate_daily_lesson(plan, drive_info, progress)
 
-    logger.info(f"Subject: {subject}")
+    log_diag(f"Subject: {subject}")
 
     # Dispatch email
     sent = email_service.send_daily_email(
@@ -74,9 +89,9 @@ def run_mentor_flow(dry_run: bool = False, force_test: bool = False):
     )
 
     if sent:
-        logger.info(f"SUCCESS: Email successfully dispatched to {email_service.recipient}!")
+        log_diag(f"SUCCESS: Email successfully dispatched to {email_service.recipient}!")
     else:
-        logger.error(f"FAILURE: Email could NOT be dispatched to {email_service.recipient}. Ensure GMAIL_APP_PASSWORD is set in GitHub Secrets.")
+        log_diag(f"FAILURE: Email could NOT be dispatched to {email_service.recipient}. Check diagnostics in log.")
 
     # Record history
     history = load_json(HISTORY_FILE_PATH, default=[])
