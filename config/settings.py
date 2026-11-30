@@ -26,10 +26,14 @@ SMTP_PORT = int(os.getenv("SMTP_PORT", "465"))
 ASPIRANT_NAME = os.getenv("ASPIRANT_NAME", "IFS Aspirant")
 TARGET_EXAM = os.getenv("TARGET_EXAM", "UPSC Indian Forest Service (IFS)")
 TARGET_YEAR = os.getenv("TARGET_YEAR", "2025-2026")
+TARGET_TIMEZONE = "Asia/Kolkata (IST - Tamil Nadu, UTC+05:30)"
+DAILY_TRIGGER_TIME_IST = "06:00 AM IST"
 
 # File Paths
 DATA_DIR = BASE_DIR / "data"
 CONFIG_DIR = BASE_DIR / "config"
+SYLLABUS_DIR = DATA_DIR / "syllabus"
 STATE_FILE_PATH = DATA_DIR / "state.json"
 HISTORY_FILE_PATH = DATA_DIR / "history.json"
 SYLLABUS_FILE_PATH = CONFIG_DIR / "syllabus_ifs.json"
+OFFICIAL_SYLLABUS_PATH = SYLLABUS_DIR / "OFFICIAL_UPSC_IFS_SYLLABUS.md"

@@ -20,9 +20,10 @@ from config.settings import (
     SMTP_PORT,
     ASPIRANT_NAME,
     TARGET_EXAM,
+    TARGET_TIMEZONE,
     BASE_DIR
 )
-from src.utils import format_ist_date
+from src.utils import format_ist_timestamp
 
 logger = logging.getLogger(__name__)
 
@@ -268,7 +269,7 @@ class EmailService:
 
         rendered_html = EMAIL_TEMPLATE.format(
             target_exam=TARGET_EXAM,
-            formatted_date=format_ist_date(),
+            formatted_date=format_ist_timestamp(),
             phase_title=plan.get("phase_title", "Daily Masterclass"),
             aspirant_name=ASPIRANT_NAME,
             cycle_badge=cycle_badge,
