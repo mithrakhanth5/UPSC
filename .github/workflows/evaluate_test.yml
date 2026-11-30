@@ -1,10 +1,13 @@
 name: Evaluate UPSC IFS Test Submission
 
 on:
+  schedule:
+    # Optional evening evaluation check: 08:30 PM IST (15:00 UTC)
+    - cron: '0 15 * * *'
   workflow_dispatch:
     inputs:
       answers_text:
-        description: 'Paste your test answers here (or leave empty to evaluate data/my_answers.txt)'
+        description: 'Paste your test answers here (or leave empty to check for email replies)'
         required: false
         type: string
 
@@ -30,9 +33,9 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Evaluate Answers
+      - name: Evaluate Answers or Check Email Reply
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_KEY || secrets.API_KEY }}
           GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-2.5-flash' }}
           GMAIL_USER: ${{ secrets.GMAIL_USER || 'smithrakhanth4@gmail.com' }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD || secrets.APP_PASSWORD || secrets.GMAIL_PASSWORD || secrets.APP_PASS }}
@@ -40,9 +43,13 @@ jobs:
           ASPIRANT_NAME: ${{ secrets.ASPIRANT_NAME || 'Mithrakhanth - Future IFS Officer' }}
         run: |
           if [ -n "${{ github.event.inputs.answers_text }}" ]; then
+            echo "Evaluating pasted answers..."
             echo "${{ github.event.inputs.answers_text }}" > data/my_answers.txt
+            python evaluate_answers.py --file data/my_answers.txt --send-email
+          else
+            echo "Checking inbox for replies from ${{ secrets.RECIPIENT_EMAIL || 's.mithrakhanth@gmail.com' }}..."
+            python -m src.inbox_listener || python evaluate_answers.py --file data/my_answers.txt --send-email
           fi
-          python evaluate_answers.py --file data/my_answers.txt --send-email
 
       - name: Commit Evaluation Report
         run: |
