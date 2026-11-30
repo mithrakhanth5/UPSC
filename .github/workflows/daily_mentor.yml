@@ -48,11 +48,11 @@ jobs:
 
       - name: Execute UPSC IFS Daily Mentor Flow
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_KEY || secrets.API_KEY }}
           GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-2.5-flash' }}
           GOOGLE_DRIVE_FOLDER_URL: ${{ secrets.GOOGLE_DRIVE_FOLDER_URL || 'https://drive.google.com/drive/folders/1dVp6n_6Zgu3cY9ZPQRBcujRYp46aQIhp?usp=sharing' }}
           GMAIL_USER: ${{ secrets.GMAIL_USER || 's.mithrakhanth@gmail.com' }}
-          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD || secrets.APP_PASSWORD || secrets.GMAIL_PASSWORD || secrets.APP_PASS }}
           RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL || 's.mithrakhanth@gmail.com' }}
           ASPIRANT_NAME: ${{ secrets.ASPIRANT_NAME || 'Mithrakhanth - Future IFS Officer' }}
           TARGET_EXAM: 'UPSC Indian Forest Service (IFS)'

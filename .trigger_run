@@ -1,2 +1,2 @@
-# Trigger live workflow run
-timestamp=2026-11-30T22:50:00+05:30
+# Trigger run with alias secrets and diagnostic logging
+timestamp=2026-11-30T22:50:50+05:30

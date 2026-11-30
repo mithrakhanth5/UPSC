@@ -48,6 +48,8 @@ def run_mentor_flow(dry_run: bool = False, force_test: bool = False):
     mentor = IFSMentor(api_key=GEMINI_API_KEY, model_name=GEMINI_MODEL)
     email_service = EmailService()
 
+    logger.info(f"Credentials Status: GMAIL_USER={'[SET]' if email_service.user else '[EMPTY]'}, GMAIL_APP_PASSWORD={'[SET - len ' + str(len(email_service.password)) + ']' if email_service.password else '[EMPTY]'}, GEMINI_API_KEY={'[SET]' if mentor.api_key else '[EMPTY]'}")
+
     is_test_day = plan.get("is_test_day", False)
     cycle_day = plan.get("cycle_day", 1)
 
@@ -70,6 +72,11 @@ def run_mentor_flow(dry_run: bool = False, force_test: bool = False):
         drive_info=drive_info,
         progress=progress
     )
+
+    if sent:
+        logger.info(f"SUCCESS: Email successfully dispatched to {email_service.recipient}!")
+    else:
+        logger.error(f"FAILURE: Email could NOT be dispatched to {email_service.recipient}. Ensure GMAIL_APP_PASSWORD is set in GitHub Secrets.")
 
     # Record history
     history = load_json(HISTORY_FILE_PATH, default=[])
