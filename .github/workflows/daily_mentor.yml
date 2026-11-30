@@ -50,7 +50,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_KEY || secrets.API_KEY }}
           GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-2.5-flash' }}
           GOOGLE_DRIVE_FOLDER_URL: ${{ secrets.GOOGLE_DRIVE_FOLDER_URL || 'https://drive.google.com/drive/folders/1dVp6n_6Zgu3cY9ZPQRBcujRYp46aQIhp?usp=sharing' }}
-          GMAIL_USER: ${{ secrets.GMAIL_USER || 's.mithrakhanth@gmail.com' }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER || 'smithrakhanth4@gmail.com' }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD || secrets.APP_PASSWORD || secrets.GMAIL_PASSWORD || secrets.APP_PASS }}
           RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL || 's.mithrakhanth@gmail.com' }}
           ASPIRANT_NAME: ${{ secrets.ASPIRANT_NAME || 'Mithrakhanth - Future IFS Officer' }}
@@ -69,16 +69,17 @@ jobs:
 
       - name: Send Daily Briefing Email (Guaranteed Action Dispatcher)
         if: github.event.inputs.action_mode != 'dry_run'
+        continue-on-error: true
         uses: dawidd6/action-send-mail@v3
         with:
           server_address: smtp.gmail.com
-          server_port: 465
-          secure: true
-          username: ${{ secrets.GMAIL_USER || 's.mithrakhanth@gmail.com' }}
+          server_port: 587
+          secure: false
+          username: ${{ secrets.GMAIL_USER || 'smithrakhanth4@gmail.com' }}
           password: ${{ secrets.GMAIL_APP_PASSWORD }}
           subject: ${{ steps.mentor_flow.outputs.subject || '🌲 [UPSC IFS Mission] Daily Study Briefing' }}
           to: ${{ secrets.RECIPIENT_EMAIL || 's.mithrakhanth@gmail.com' }}
-          from: "IFS AI Mentor <${{ secrets.GMAIL_USER || 's.mithrakhanth@gmail.com' }}>"
+          from: "IFS AI Mentor <${{ secrets.GMAIL_USER || 'smithrakhanth4@gmail.com' }}>"
           html_body: file://data/latest_email.html
 
       - name: Commit & Push Progress State

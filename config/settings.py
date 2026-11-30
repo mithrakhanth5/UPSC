@@ -19,11 +19,11 @@ GOOGLE_DRIVE_FOLDER_URL = os.getenv(
 GOOGLE_DRIVE_SERVICE_ACCOUNT_JSON = os.getenv("GOOGLE_DRIVE_SERVICE_ACCOUNT_JSON", "")
 
 # Email SMTP Configuration (Gmail)
-GMAIL_USER = os.getenv("GMAIL_USER", "s.mithrakhanth@gmail.com")
+GMAIL_USER = os.getenv("GMAIL_USER", "smithrakhanth4@gmail.com")
 GMAIL_APP_PASSWORD = os.getenv("GMAIL_APP_PASSWORD", "")
 RECIPIENT_EMAIL = os.getenv("RECIPIENT_EMAIL", "s.mithrakhanth@gmail.com")
 SMTP_HOST = os.getenv("SMTP_HOST", "smtp.gmail.com")
-SMTP_PORT = int(os.getenv("SMTP_PORT", "465"))
+SMTP_PORT = int(os.getenv("SMTP_PORT", "587"))
 
 # Aspirant & Target Profile
 ASPIRANT_NAME = os.getenv("ASPIRANT_NAME", "Mithrakhanth - Future IFS Officer")
