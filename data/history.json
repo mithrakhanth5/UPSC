@@ -68,5 +68,15 @@
     "primary_topic_name": "Ecology & Ecosystem Fundamentals",
     "subject": "Environment & Ecology",
     "email_sent": false
+  },
+  {
+    "timestamp": "2026-11-30T23:05:04.291753+05:30",
+    "date_formatted": "Monday, 30 Nov 2026",
+    "cycle_day": 2,
+    "is_test_day": false,
+    "primary_topic_id": "ENV_02",
+    "primary_topic_name": "Biomes & Aquatic Ecosystems",
+    "subject": "Environment & Ecology",
+    "email_sent": false
   }
 ]

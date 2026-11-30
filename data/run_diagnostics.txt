@@ -1,0 +1,9 @@
+[2026-11-30T23:05:04.266716] ============================================================
+[2026-11-30T23:05:04.273651] Starting UPSC IFS AI Mentor Flow for Mithrakhanth - Future IFS Officer (UPSC Indian Forest Service (IFS))
+[2026-11-30T23:05:04.274671] Time (IST): Monday, 30 Nov 2026
+[2026-11-30T23:05:04.275056] ============================================================
+[2026-11-30T23:05:04.282981] Credentials Status: GMAIL_USER='s.mithrakhanth@gmail.com', GMAIL_APP_PASSWORD length=0, GEMINI_API_KEY length=0
+[2026-11-30T23:05:04.283408] Generating Daily Masterclass Lesson for Day 2: Biomes & Aquatic Ecosystems...
+[2026-11-30T23:05:04.284216] Subject: 🌲 [UPSC IFS Day 2] Mission: Biomes & Aquatic Ecosystems (Environment & Ecology)
+[SMTP DIAG] GMAIL_USER ('s.mithrakhanth@gmail.com') or GMAIL_APP_PASSWORD (len=0) is empty. Skipping SMTP.
+[2026-11-30T23:05:04.291205] FAILURE: Email could NOT be dispatched to s.mithrakhanth@gmail.com. Check diagnostics in log.

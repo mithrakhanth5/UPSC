@@ -10,7 +10,8 @@ from config.settings import (
     ASPIRANT_NAME,
     TARGET_EXAM,
     HISTORY_FILE_PATH,
-    STATE_FILE_PATH
+    STATE_FILE_PATH,
+    DATA_DIR
 )
 from src.utils import load_json, save_json, get_ist_now, format_ist_date
 from src.scheduler import CycleScheduler
