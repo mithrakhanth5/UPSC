@@ -8,8 +8,6 @@ on:
   push:
     branches:
       - main
-    paths:
-      - '.trigger_run'
   workflow_dispatch:
     inputs:
       action_mode:
@@ -25,6 +23,7 @@ on:
 jobs:
   run-mentor:
     name: Run Daily UPSC IFS Study Cycle
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
     runs-on: ubuntu-latest
     permissions:
       contents: write
