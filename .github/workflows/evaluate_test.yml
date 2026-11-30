@@ -34,10 +34,10 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-2.5-flash' }}
-          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER || 's.mithrakhanth@gmail.com' }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
-          ASPIRANT_NAME: ${{ secrets.ASPIRANT_NAME || 'IFS Aspirant' }}
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL || 's.mithrakhanth@gmail.com' }}
+          ASPIRANT_NAME: ${{ secrets.ASPIRANT_NAME || 'Mithrakhanth - Future IFS Officer' }}
         run: |
           if [ -n "${{ github.event.inputs.answers_text }}" ]; then
             echo "${{ github.event.inputs.answers_text }}" > data/my_answers.txt
