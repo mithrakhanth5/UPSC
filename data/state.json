@@ -1,10 +1,11 @@
 {
   "current_topic_index": 0,
-  "cycle_day": 2,
-  "streak_days": 1,
-  "total_study_days": 1,
+  "cycle_day": 1,
+  "streak_days": 0,
+  "total_study_days": 0,
   "total_tests_conducted": 0,
-  "last_run_date": "2026-12-01",
+  "last_run_date": null,
+  "last_email_sent_date": null,
   "current_cycle_topics": [
     "ENV_01"
   ],
