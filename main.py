@@ -19,6 +19,7 @@ from src.scheduler import CycleScheduler
 from src.drive_manager import DriveManager
 from src.mentor import IFSMentor
 from src.email_service import EmailService
+from src.telegram_mentor import TelegramMentorBot
 
 logging.basicConfig(
     level=logging.INFO,
@@ -121,6 +122,18 @@ def run_mentor_flow(dry_run: bool = False, force_test: bool = False, respect_sch
         log_diag(f"SUCCESS: Email successfully dispatched to {email_service.recipient}!")
     else:
         log_diag(f"FAILURE: Email could NOT be dispatched to {email_service.recipient}. Check diagnostics in log.")
+
+    # Also dispatch 05:00 AM IST briefing to Telegram if bot is configured
+    tg_bot = TelegramMentorBot()
+    tg_sent = tg_bot.send_morning_briefing(
+        subject=subject,
+        content_markdown=content_markdown,
+        plan=plan,
+        drive_info=drive_info,
+        progress=progress,
+    )
+    if tg_sent:
+        log_diag("SUCCESS: Morning briefing also delivered via Telegram Mentor Bot!")
 
     # Record history
     history = load_json(HISTORY_FILE_PATH, default=[])

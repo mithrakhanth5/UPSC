@@ -31,6 +31,10 @@ RECIPIENT_EMAIL = os.getenv("RECIPIENT_EMAIL", "s.mithrakhanth@gmail.com")
 SMTP_HOST = os.getenv("SMTP_HOST", "smtp.gmail.com")
 SMTP_PORT = int(os.getenv("SMTP_PORT", "587"))
 
+# Telegram Mentor Bot Configuration
+TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
+TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
+
 # Aspirant & Target Profile
 ASPIRANT_NAME = os.getenv("ASPIRANT_NAME", "Mithrakhanth - Future IFS Officer")
 TARGET_EXAM = os.getenv("TARGET_EXAM", "UPSC Indian Forest Service (IFS)")
@@ -45,5 +49,6 @@ SYLLABUS_DIR = DATA_DIR / "syllabus"
 STATE_FILE_PATH = DATA_DIR / "state.json"
 HISTORY_FILE_PATH = DATA_DIR / "history.json"
 CHAT_HISTORY_FILE_PATH = DATA_DIR / "chat_history.json"
+TELEGRAM_STATE_FILE_PATH = DATA_DIR / "telegram_state.json"
 SYLLABUS_FILE_PATH = CONFIG_DIR / "syllabus_ifs.json"
 OFFICIAL_SYLLABUS_PATH = SYLLABUS_DIR / "OFFICIAL_UPSC_IFS_SYLLABUS.md"
