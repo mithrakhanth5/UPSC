@@ -1,9 +1,8 @@
-name: UPSC IFS Telegram Mentor Chat
+name: UPSC IFS Telegram Mentor Chat (Manual Fallback)
 
 on:
-  schedule:
-    # Poll Telegram every 5 minutes (off-peak minutes) for student doubts, /lesson, /test, or answers
-    - cron: '2,7,12,17,22,27,32,37,42,47,52,57 * * * *'
+  # Instant 24/7 replies are handled live by Vercel webhook:
+  # https://upsc-ifs-mentor.vercel.app/api/telegram
   workflow_dispatch:
 
 jobs:
