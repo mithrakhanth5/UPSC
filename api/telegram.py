@@ -48,8 +48,17 @@ class handler(BaseHTTPRequestHandler):
                     scheduler = CycleScheduler()
                     drive_mgr = DriveManager(GOOGLE_DRIVE_FOLDER_URL)
                     mentor = IFSMentor(api_key=GEMINI_API_KEY, model_name=GEMINI_MODEL)
+                    ctx_history = []
+                    replied_msg = (msg.get("reply_to_message") or {}).get("text", "").strip()
+                    if replied_msg:
+                        ctx_history.append({
+                            "role": "mentor",
+                            "timestamp": "previous",
+                            "subject": "Telegram Reply Context",
+                            "message": replied_msg,
+                        })
                     reply_text = bot._handle_command_or_chat(
-                        text, scheduler, drive_mgr, mentor, []
+                        text, scheduler, drive_mgr, mentor, ctx_history
                     )
                     bot.send_message(chat_id, reply_text)
 
