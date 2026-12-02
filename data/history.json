@@ -118,5 +118,15 @@
     "primary_topic_name": "Ecology & Ecosystem Fundamentals",
     "subject": "Environment & Ecology (Common GS Paper 1)",
     "email_sent": true
+  },
+  {
+    "timestamp": "2026-12-02T21:06:16.795661+05:30",
+    "date_formatted": "Wednesday, 02 Dec 2026",
+    "cycle_day": 2,
+    "is_test_day": false,
+    "primary_topic_id": "POL_01",
+    "primary_topic_name": "Constitutional Framework & Fundamental Rights",
+    "subject": "Indian Polity & Governance (Common GS Paper 1)",
+    "email_sent": true
   }
 ]

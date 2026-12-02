@@ -9,7 +9,13 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 # Gemini API Configuration
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
+GEMINI_FALLBACK_MODELS = [
+    "gemini-3.5-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-flash-lite-latest",
+    "gemini-3.1-flash-lite",
+]
 
 # Google Drive Configuration for UPSC Books
 GOOGLE_DRIVE_FOLDER_URL = os.getenv(
@@ -30,7 +36,7 @@ ASPIRANT_NAME = os.getenv("ASPIRANT_NAME", "Mithrakhanth - Future IFS Officer")
 TARGET_EXAM = os.getenv("TARGET_EXAM", "UPSC Indian Forest Service (IFS)")
 TARGET_YEAR = os.getenv("TARGET_YEAR", "2025-2026")
 TARGET_TIMEZONE = "Asia/Kolkata (IST - Tamil Nadu, UTC+05:30)"
-DAILY_TRIGGER_TIME_IST = "06:00 AM IST"
+DAILY_TRIGGER_TIME_IST = "05:00 AM IST"
 
 # File Paths
 DATA_DIR = BASE_DIR / "data"
@@ -38,5 +44,6 @@ CONFIG_DIR = BASE_DIR / "config"
 SYLLABUS_DIR = DATA_DIR / "syllabus"
 STATE_FILE_PATH = DATA_DIR / "state.json"
 HISTORY_FILE_PATH = DATA_DIR / "history.json"
+CHAT_HISTORY_FILE_PATH = DATA_DIR / "chat_history.json"
 SYLLABUS_FILE_PATH = CONFIG_DIR / "syllabus_ifs.json"
 OFFICIAL_SYLLABUS_PATH = SYLLABUS_DIR / "OFFICIAL_UPSC_IFS_SYLLABUS.md"

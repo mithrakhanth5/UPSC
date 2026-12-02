@@ -74,7 +74,7 @@ class CycleScheduler:
 
         return plan
 
-    def advance_cycle(self) -> None:
+    def advance_cycle(self, email_sent: bool = True) -> None:
         """Advances the state to the next day after today's mission is dispatched."""
         cycle_day = self.state.get("cycle_day", 1)
         idx = self.state.get("current_topic_index", 0)
@@ -82,6 +82,8 @@ class CycleScheduler:
 
         today_str = get_ist_now().strftime("%Y-%m-%d")
         self.state["last_run_date"] = today_str
+        if email_sent:
+            self.state["last_email_sent_date"] = today_str
         self.state["total_study_days"] = self.state.get("total_study_days", 0) + 1
         self.state["streak_days"] = self.state.get("streak_days", 0) + 1
 

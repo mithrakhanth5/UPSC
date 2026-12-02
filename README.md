@@ -20,7 +20,7 @@ Preparing for the **UPSC Indian Forest Service (IFS / IFoS)** demands a rigorous
 ```text
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                             GITHUB ACTIONS CRON                             │
-│                  (Daily at 06:00 AM IST / 00:30 UTC or Manual)             │
+│                  (Daily at 05:00 AM IST / 23:30 UTC or Manual)             │
 └──────────────────────────────────────┬──────────────────────────────────────┘
                                        │
                                        ▼
@@ -61,8 +61,8 @@ Preparing for the **UPSC Indian Forest Service (IFS / IFoS)** demands a rigorous
 ```
 ├── .github/
 │   └── workflows/
-│       ├── daily_mentor.yml       # Automated 06:00 AM IST daily study briefing & test
-│       └── evaluate_test.yml      # Automated grading workflow for candidate test answers
+│       ├── daily_mentor.yml       # Automated 05:00 AM IST daily study briefing & test
+│       └── evaluate_test.yml      # Email chat mentor & automated test grading (runs every 15 mins)
 ├── config/
 │   ├── syllabus_ifs.json         # Complete curated UPSC IFS syllabus (Environment, Polity, Geography, Forestry)
 │   └── settings.py               # Environment variables and system configurations
@@ -123,11 +123,15 @@ Follow the instructions in [SETUP_GUIDE.md](SETUP_GUIDE.md):
 
 ## ⚡ Daily Routine & How to Interact
 
-### 1. Daily Morning Briefing (Automated at 06:00 AM IST)
-- You don't have to touch anything! Every morning at 6:00 AM IST, GitHub Actions runs automatically.
+### 1. Daily Morning Briefing (Automated at 05:00 AM IST - Tamil Nadu Time)
+- You don't have to touch anything! Every morning around **5:00 AM IST**, GitHub Actions runs automatically.
 - Check your email inbox. You will find:
   - Day 1 / Day 2: Today's masterclass notes, key concepts, examiner traps, and Google Drive book chapter assignment.
   - Day 3: Full UPSC Prelims Practice Test (10 MCQs) + 2 IFS Mains analytical questions.
+
+### 2. Chat With Your Mentor Through Email Anytime
+- Simply hit **Reply** on any email from your Mentor (`smithrakhanth4@gmail.com`) to ask doubts, discuss concepts, request extra questions, or submit test answers.
+- The Mentor checks for your replies automatically every 15 minutes and replies right back inside the same email thread!
 
 ### 2. Manual Trigger Anytime
 - Go to the **Actions** tab on GitHub -> Click **UPSC IFS Daily AI Mentor & Test Engine** -> Click **Run workflow**.

@@ -1,26 +1,20 @@
 import argparse
 import sys
 import logging
-from pathlib import Path
-
-try:
-    from google import genai
-    from google.genai import types
-    HAS_GENAI = True
-except ImportError:
-    HAS_GENAI = False
 
 from config.settings import (
     GEMINI_API_KEY,
     GEMINI_MODEL,
     ASPIRANT_NAME,
     TARGET_EXAM,
-    STATE_FILE_PATH,
-    BASE_DIR
+    GOOGLE_DRIVE_FOLDER_URL,
+    BASE_DIR,
 )
-from src.utils import load_json, save_json, get_ist_now, format_ist_date
+from src.utils import get_ist_now, format_ist_date
 from src.email_service import EmailService
 from src.scheduler import CycleScheduler
+from src.mentor import IFSMentor
+from src.drive_manager import DriveManager
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 logger = logging.getLogger("TEST_EVALUATOR")
@@ -45,19 +39,19 @@ YOUR TWO ROLES:
    - Provide an encouraging yet strict Teacher's assessment and actionable revision items.
 """
 
+
 def evaluate_submission(student_text: str, test_context: str = "") -> str:
-    """Uses Gemini API to evaluate test answers OR answer candidate questions/doubts."""
-    if not HAS_GENAI:
-        return "google-genai package is required. Install via 'pip install -r requirements.txt'."
+    """Uses IFSMentor Gemini REST client to evaluate test answers OR answer candidate questions/doubts."""
     if not GEMINI_API_KEY:
         return "GEMINI_API_KEY is not set. Please configure it in your environment or repository secrets."
 
-    client = genai.Client(api_key=GEMINI_API_KEY)
+    mentor = IFSMentor(api_key=GEMINI_API_KEY, model_name=GEMINI_MODEL)
 
     prompt = f"""
 CANDIDATE: {ASPIRANT_NAME}
 TARGET EXAM: {TARGET_EXAM}
 TIME: {format_ist_date(get_ist_now())}
+{f"CONTEXT: {test_context}" if test_context else ""}
 
 STUDENT MESSAGE / INPUT:
 \"\"\"
@@ -73,15 +67,9 @@ Analyze the student's message:
 Format your response in clean, beautiful Markdown with clear headings and bullet points.
 """
 
-    response = client.models.generate_content(
-        model=GEMINI_MODEL,
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            system_instruction=EVALUATION_SYSTEM_PROMPT,
-            temperature=0.4,
-        )
-    )
-    return response.text
+    result = mentor.call_gemini(prompt, system_instruction=EVALUATION_SYSTEM_PROMPT, temperature=0.5)
+    return result or "Temporary Gemini API capacity limit reached. Please retry in a few moments."
+
 
 def main():
     parser = argparse.ArgumentParser(description="Evaluate submitted UPSC IFS test answers")
@@ -92,7 +80,6 @@ def main():
     answers_path = BASE_DIR / args.file
     if not answers_path.exists():
         print(f"Error: Answer file not found at {answers_path}")
-        print("Create 'data/my_answers.txt' with your answers (e.g. 1. A, 2. C, Mains Answer 1: ...)")
         sys.exit(1)
 
     with open(answers_path, "r", encoding="utf-8") as f:
@@ -109,7 +96,6 @@ def main():
     print("=" * 60 + "\n")
     print(report_markdown)
 
-    # Save report
     report_file = BASE_DIR / "data" / "latest_evaluation_report.md"
     with open(report_file, "w", encoding="utf-8") as f:
         f.write(report_markdown)
@@ -117,11 +103,12 @@ def main():
 
     if args.send_email:
         email_svc = EmailService()
+        drive_mgr = DriveManager(GOOGLE_DRIVE_FOLDER_URL)
         plan = {
             "phase_title": "🎯 UPSC IFS Test Evaluation & Scorecard",
-            "cycle_day": 3
+            "cycle_day": 3,
         }
-        drive_info = {"book_name": "Test Evaluation", "chapter": "Scorecard & Analysis", "drive_link": "https://drive.google.com"}
+        drive_info = drive_mgr.format_book_reference("Test Evaluation", "Scorecard & Analysis")
         scheduler = CycleScheduler()
         progress = scheduler.get_progress_summary()
         email_svc.send_daily_email(
@@ -129,8 +116,10 @@ def main():
             content_markdown=report_markdown,
             plan=plan,
             drive_info=drive_info,
-            progress=progress
+            progress=progress,
+            save_preview=False,
         )
+
 
 if __name__ == "__main__":
     main()

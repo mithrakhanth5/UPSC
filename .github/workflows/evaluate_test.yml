@@ -1,19 +1,19 @@
-name: Evaluate UPSC IFS Test Submission
+name: UPSC IFS Mentor Email Chat & Test Evaluator
 
 on:
   schedule:
-    # Optional evening evaluation check: 08:30 PM IST (15:00 UTC)
-    - cron: '0 15 * * *'
+    # Check inbox every 15 minutes (off-peak minutes) for student replies, doubts, or test answers
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
     inputs:
       answers_text:
-        description: 'Paste your test answers here (or leave empty to check for email replies)'
+        description: 'Paste your question or test answers here (or leave empty to check email replies)'
         required: false
         type: string
 
 jobs:
   evaluate-test:
-    name: Evaluate Test with Gemini IFS Evaluator
+    name: Process Email Chat & Test Submissions
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -33,36 +33,34 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Evaluate Answers or Check Email Reply
+      - name: Check Email Replies or Evaluate Input
+        id: check_inbox
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_KEY || secrets.API_KEY }}
-          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
+          GOOGLE_DRIVE_FOLDER_URL: ${{ secrets.GOOGLE_DRIVE_FOLDER_URL || 'https://drive.google.com/drive/folders/1dVp6n_6Zgu3cY9ZPQRBcujRYp46aQIhp?usp=sharing' }}
           GMAIL_USER: ${{ secrets.GMAIL_USER || 'smithrakhanth4@gmail.com' }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD || secrets.APP_PASSWORD || secrets.GMAIL_PASSWORD || secrets.APP_PASS }}
           RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL || 's.mithrakhanth@gmail.com' }}
           ASPIRANT_NAME: ${{ secrets.ASPIRANT_NAME || 'Mithrakhanth - Future IFS Officer' }}
         run: |
           if [ -n "${{ github.event.inputs.answers_text }}" ]; then
-            echo "Evaluating pasted answers..."
+            echo "Evaluating manual input..."
             echo "${{ github.event.inputs.answers_text }}" > data/my_answers.txt
             python evaluate_answers.py --file data/my_answers.txt --send-email
+            echo "replied=true" >> "$GITHUB_OUTPUT"
           else
             echo "Checking inbox for replies from ${{ secrets.RECIPIENT_EMAIL || 's.mithrakhanth@gmail.com' }}..."
-            python -m src.inbox_listener || python evaluate_answers.py --file data/my_answers.txt --send-email
+            python -m src.inbox_listener
           fi
 
-      - name: Commit Evaluation Report
+      - name: Commit Chat & Evaluation History
+        if: steps.check_inbox.outputs.replied == 'true'
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "UPSC-IFS-AI-Mentor[bot]"
-          git add data/latest_evaluation_report.md
-          git diff --quiet && git diff --staged --quiet || git commit -m "docs(eval): update latest test evaluation report [skip ci]"
+          [ -f data/chat_history.json ] && git add data/chat_history.json || true
+          [ -f data/latest_evaluation_report.md ] && git add data/latest_evaluation_report.md || true
+          git diff --quiet && git diff --staged --quiet || git commit -m "docs(chat): update mentor email conversation history [skip ci]"
+          git pull --rebase origin main || true
           git push
-
-      - name: Upload Scorecard Artifact
-        uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: upsc-ifs-scorecard
-          path: data/latest_evaluation_report.md
-          retention-days: 14

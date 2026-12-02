@@ -2,12 +2,12 @@ name: UPSC IFS Daily AI Mentor & Test Engine
 
 on:
   schedule:
-    # Trigger Time: 06:00 AM IST (Indian Standard Time - Tamil Nadu)
-    # 06:00 AM IST = 00:30 UTC (cron: '30 0 * * *')
-    - cron: '30 0 * * *'
-  push:
-    branches:
-      - main
+    # Target Trigger Time: 05:00 AM IST (India / Tamil Nadu Time, UTC+05:30)
+    # 05:00 AM IST = 23:30 UTC. Off-peak minutes avoid GitHub :00/:30 queue drops,
+    # and the IST date guard ensures at most ONE briefing is sent per day.
+    - cron: '23 23 * * *'   # 04:53 AM IST (Primary)
+    - cron: '43 23 * * *'   # 05:13 AM IST (Backup)
+    - cron: '17 0 * * *'    # 05:47 AM IST (Final morning safety net)
   workflow_dispatch:
     inputs:
       action_mode:
@@ -48,7 +48,7 @@ jobs:
         id: mentor_flow
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_KEY || secrets.API_KEY }}
-          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
           GOOGLE_DRIVE_FOLDER_URL: ${{ secrets.GOOGLE_DRIVE_FOLDER_URL || 'https://drive.google.com/drive/folders/1dVp6n_6Zgu3cY9ZPQRBcujRYp46aQIhp?usp=sharing' }}
           GMAIL_USER: ${{ secrets.GMAIL_USER || 'smithrakhanth4@gmail.com' }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD || secrets.APP_PASSWORD || secrets.GMAIL_PASSWORD || secrets.APP_PASS }}
@@ -62,13 +62,16 @@ jobs:
           elif [ "${{ github.event.inputs.action_mode }}" = "dry_run" ]; then
             echo "Running dry-run mode..."
             python main.py --dry-run
+          elif [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "Running scheduled 05:00 AM IST daily curriculum flow..."
+            python main.py --respect-schedule-guard
           else
-            echo "Running normal daily curriculum flow..."
+            echo "Running manual daily curriculum flow..."
             python main.py
           fi
 
-      - name: Send Daily Briefing Email (Guaranteed Action Dispatcher)
-        if: github.event.inputs.action_mode != 'dry_run'
+      - name: Send Daily Briefing Email (Fallback Dispatcher)
+        if: github.event.inputs.action_mode != 'dry_run' && steps.mentor_flow.outputs.email_sent != 'true' && steps.mentor_flow.outputs.skipped != 'true'
         continue-on-error: true
         uses: dawidd6/action-send-mail@v3
         with:
@@ -83,17 +86,18 @@ jobs:
           html_body: file://data/latest_email.html
 
       - name: Commit & Push Progress State
-        if: github.event.inputs.action_mode != 'dry_run'
+        if: github.event.inputs.action_mode != 'dry_run' && steps.mentor_flow.outputs.skipped != 'true'
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "UPSC-IFS-AI-Mentor[bot]"
           git add data/state.json data/history.json data/latest_email.html data/run_diagnostics.txt
           git diff --quiet && git diff --staged --quiet || git commit -m "chore(progress): update IFS study state & streak [skip ci]"
+          git pull --rebase origin main || true
           git push
 
       - name: Upload Daily Briefing Artifact
         uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.mentor_flow.outputs.skipped != 'true'
         with:
           name: daily-upsc-ifs-briefing
           path: data/latest_email.html

@@ -36,19 +36,44 @@ def log_diag(msg: str):
     except Exception:
         pass
 
-def run_mentor_flow(dry_run: bool = False, force_test: bool = False):
+def _set_gh_output(key: str, value: str) -> None:
+    github_output = os.getenv("GITHUB_OUTPUT")
+    if github_output:
+        try:
+            with open(github_output, "a", encoding="utf-8") as gh_out:
+                gh_out.write(f"{key}={value}\n")
+        except Exception:
+            pass
+
+
+def run_mentor_flow(dry_run: bool = False, force_test: bool = False, respect_schedule_guard: bool = False):
     diag_file = DATA_DIR / "run_diagnostics.txt"
     try:
         diag_file.write_text("", encoding="utf-8")
     except Exception:
         pass
 
+    scheduler = CycleScheduler()
+    today_ist = get_ist_now().strftime("%Y-%m-%d")
+    if (
+        respect_schedule_guard
+        and not dry_run
+        and not force_test
+        and scheduler.state.get("last_run_date") == today_ist
+        and scheduler.state.get("last_email_sent_date") == today_ist
+    ):
+        log_diag(f"Schedule guard: Daily briefing already sent today ({today_ist} IST). Skipping duplicate.")
+        _set_gh_output("skipped", "true")
+        _set_gh_output("email_sent", "true")
+        return
+
+    _set_gh_output("skipped", "false")
+
     log_diag("=" * 60)
     log_diag(f"Starting UPSC IFS AI Mentor Flow for {ASPIRANT_NAME} ({TARGET_EXAM})")
     log_diag(f"Time (IST): {format_ist_date(get_ist_now())}")
     log_diag("=" * 60)
 
-    scheduler = CycleScheduler()
     if force_test:
         scheduler.state["cycle_day"] = 3
 
@@ -80,15 +105,7 @@ def run_mentor_flow(dry_run: bool = False, force_test: bool = False):
         content_markdown = mentor.generate_daily_lesson(plan, drive_info, progress)
 
     log_diag(f"Subject: {subject}")
-
-    # Export subject to GITHUB_OUTPUT if running in GitHub Actions
-    github_output = os.getenv("GITHUB_OUTPUT")
-    if github_output:
-        try:
-            with open(github_output, "a", encoding="utf-8") as gh_out:
-                gh_out.write(f"subject={subject}\n")
-        except Exception:
-            pass
+    _set_gh_output("subject", subject)
 
     # Dispatch email
     sent = email_service.send_daily_email(
@@ -98,6 +115,7 @@ def run_mentor_flow(dry_run: bool = False, force_test: bool = False):
         drive_info=drive_info,
         progress=progress
     )
+    _set_gh_output("email_sent", "true" if sent else "false")
 
     if sent:
         log_diag(f"SUCCESS: Email successfully dispatched to {email_service.recipient}!")
@@ -120,7 +138,7 @@ def run_mentor_flow(dry_run: bool = False, force_test: bool = False):
 
     # Advance state if not a dry-run
     if not dry_run:
-        scheduler.advance_cycle()
+        scheduler.advance_cycle(email_sent=sent)
         logger.info("Cycle advanced to next day in state.json.")
     else:
         logger.info("[Dry Run] State not advanced.")
@@ -149,10 +167,15 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="UPSC IFS Autonomous AI Mentor")
     parser.add_argument("--dry-run", action="store_true", help="Generate content without advancing cycle or modifying state")
     parser.add_argument("--force-test", action="store_true", help="Force run the Practice & Mock Test day")
+    parser.add_argument("--respect-schedule-guard", action="store_true", help="Skip if today's IST briefing was already emailed")
     parser.add_argument("--status", action="store_true", help="Display current progress and cycle status")
     args = parser.parse_args()
 
     if args.status:
         print_status()
     else:
-        run_mentor_flow(dry_run=args.dry_run, force_test=args.force_test)
+        run_mentor_flow(
+            dry_run=args.dry_run,
+            force_test=args.force_test,
+            respect_schedule_guard=args.respect_schedule_guard,
+        )

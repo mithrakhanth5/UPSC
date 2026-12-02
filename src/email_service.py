@@ -227,7 +227,8 @@ EMAIL_TEMPLATE = """<!DOCTYPE html>
 
       <div class="footer">
         <p><strong>UPSC Indian Forest Service (IFS) Autonomous AI Mentor</strong><br>
-        Powered by Google Gemini &amp; GitHub Actions &bull; Hosted on your Private Repository.<br>
+        💬 <em>Hit <strong>Reply</strong> on this email anytime to chat with your Mentor, ask doubts, or submit test answers!</em><br>
+        Powered by Google Gemini &amp; GitHub Actions &bull; 5:00 AM IST Daily Schedule.<br>
         <em>"Discipline is the bridge between UPSC aspirations and service to the forests of India."</em></p>
       </div>
     </div>
@@ -246,7 +247,17 @@ class EmailService:
         self.host = SMTP_HOST
         self.port = SMTP_PORT
 
-    def send_daily_email(self, subject: str, content_markdown: str, plan: Dict[str, Any], drive_info: Dict[str, str], progress: Dict[str, Any]) -> bool:
+    def send_daily_email(
+        self,
+        subject: str,
+        content_markdown: str,
+        plan: Dict[str, Any],
+        drive_info: Dict[str, str],
+        progress: Dict[str, Any],
+        in_reply_to: Optional[str] = None,
+        references: Optional[str] = None,
+        save_preview: bool = True,
+    ) -> bool:
         """Renders HTML email and sends to the aspirant."""
         if HAS_MARKDOWN:
             body_html = markdown.markdown(
@@ -254,7 +265,6 @@ class EmailService:
                 extensions=["extra", "sane_lists", "nl2br", "tables"]
             )
         else:
-            # Fallback simple converter for linebreaks and preformatted blocks
             import html
             safe_text = html.escape(content_markdown)
             body_html = f"<pre style='white-space: pre-wrap; font-family: inherit;'>{safe_text}</pre>"
@@ -283,11 +293,12 @@ class EmailService:
         )
 
         # Save copy of latest email locally for inspection
-        latest_file = BASE_DIR / "data" / "latest_email.html"
-        latest_file.parent.mkdir(parents=True, exist_ok=True)
-        with open(latest_file, "w", encoding="utf-8") as f:
-            f.write(rendered_html)
-        logger.info(f"Saved local preview to {latest_file}")
+        if save_preview:
+            latest_file = BASE_DIR / "data" / "latest_email.html"
+            latest_file.parent.mkdir(parents=True, exist_ok=True)
+            with open(latest_file, "w", encoding="utf-8") as f:
+                f.write(rendered_html)
+            logger.info(f"Saved local preview to {latest_file}")
 
         # Check SMTP configuration
         diag_file = BASE_DIR / "data" / "run_diagnostics.txt"
@@ -309,6 +320,11 @@ class EmailService:
             msg["Subject"] = subject
             msg["From"] = f"IFS AI Mentor <{self.user}>"
             msg["To"] = self.recipient
+            msg["Reply-To"] = self.user
+            if in_reply_to:
+                msg["In-Reply-To"] = in_reply_to
+            if references:
+                msg["References"] = references
 
             # Plaintext fallback
             plain_text = f"{subject}\n\nCandidate: {ASPIRANT_NAME}\nCycle: {cycle_badge}\n\n{content_markdown}"
