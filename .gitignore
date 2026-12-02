@@ -40,3 +40,7 @@ Thumbs.db
 local_test.py
 credentials.json
 token.json
+.vercel/
+
+.vercel
+.env*
