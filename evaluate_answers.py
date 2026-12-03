@@ -15,6 +15,7 @@ from src.email_service import EmailService
 from src.scheduler import CycleScheduler
 from src.mentor import IFSMentor
 from src.drive_manager import DriveManager
+from src.book_rag import BookRAG
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 logger = logging.getLogger("TEST_EVALUATOR")
@@ -46,12 +47,17 @@ def evaluate_submission(student_text: str, test_context: str = "") -> str:
         return "GEMINI_API_KEY is not set. Please configure it in your environment or repository secrets."
 
     mentor = IFSMentor(api_key=GEMINI_API_KEY, model_name=GEMINI_MODEL)
+    rag = BookRAG()
+    book_context = rag.format_context_for_prompt(query=student_text, top_k=5)
 
     prompt = f"""
 CANDIDATE: {ASPIRANT_NAME}
 TARGET EXAM: {TARGET_EXAM}
 TIME: {format_ist_date(get_ist_now())}
 {f"CONTEXT: {test_context}" if test_context else ""}
+
+RETRIEVED BOOK EXCERPTS (WITH EXACT PDF & PAGE NUMBERS):
+{book_context}
 
 STUDENT MESSAGE / INPUT:
 \"\"\"
@@ -60,8 +66,8 @@ STUDENT MESSAGE / INPUT:
 
 TASK FOR THE MENTOR:
 Analyze the student's message:
-- If this is a question, doubt, or request for explanation: Provide a world-class, deep, conceptual masterclass resolution.
-- If this is a test answer submission: Provide a rigorous UPSC IFS Scorecard, question-by-question breakdown, and Mains critique.
+- If this is a question, doubt, or request for explanation: Provide a world-class, deep, conceptual masterclass resolution citing exact Book Title, PDF Filename, and Page Number from the excerpts above.
+- If this is a test answer submission: Provide a rigorous UPSC Scorecard, question-by-question breakdown, and Mains critique with page references where relevant.
 - If it contains both: Address the doubt first, then grade the test.
 
 Format your response in clean, beautiful Markdown with clear headings and bullet points.

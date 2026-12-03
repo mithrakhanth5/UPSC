@@ -13,6 +13,7 @@ from config.settings import (
     TARGET_EXAM,
 )
 from src.utils import format_ist_timestamp
+from src.book_rag import BookRAG
 
 logger = logging.getLogger(__name__)
 
@@ -51,6 +52,7 @@ class IFSMentor:
     def __init__(self, api_key: Optional[str] = None, model_name: str = GEMINI_MODEL):
         self.api_key = (api_key or GEMINI_API_KEY).strip()
         self.model_name = model_name or GEMINI_MODEL
+        self.rag = BookRAG()
 
     def _model_candidates(self) -> List[str]:
         ordered = [self.model_name] + list(GEMINI_FALLBACK_MODELS)
@@ -129,11 +131,17 @@ class IFSMentor:
         available_folders = drive_info.get("available_folders", "NCERT 6th-12th & Reference Books")
         day_num = plan.get("day_number", progress.get("day_number", 1))
         total_days = plan.get("total_days", progress.get("total_days", 300))
+        book_context = self.rag.format_context_for_prompt(
+            query=f"{topic_title} {target_chapter} {keywords}",
+            subject_hint=subject,
+            top_k=5,
+        )
 
         prompt = f"""
 Today is **Day {day_num} of {total_days}** in our 300-Day End-to-End UPSC Plan!
 - Program Stage: {program_phase}
 - Cycle Position: Day {plan['cycle_day']} of 3 (Cycle {plan.get('cycle_number', 1)} of 100)
+- Indexed Library Inventory: {self.rag.get_catalog_summary()}
 
 ASPIRANT DETAILS:
 - Candidate: {ASPIRANT_NAME}
@@ -149,12 +157,16 @@ TODAY'S MISSION (05:00 AM IST Morning Briefing):
 - Target Chapter/Scope: {target_chapter}
 - Key Concept Anchors: {keywords}
 
+RETRIEVED BOOK EXCERPTS FROM YOUR LIBRARY (WITH EXACT PAGE NUMBERS):
+{book_context}
+
 TASK FOR THE MENTOR:
 Write today's Comprehensive Masterclass, Study Briefing & Skill Lab in clean Markdown (use **bold** for key concepts, Articles, and terms so they stand out cleanly):
 1. **Teacher's 5:00 AM Morning Charge & Mission Briefing**: Motivational wake-up briefing explaining how today's topic fits into the 300-Day End-to-End UPSC roadmap (Prelims + Mains + Interview relevance).
-2. **NCERT Grade-Wise Mapping & Current NCERT Regulation Check (NEP 2020 / NCF-SE 2023)**:
+2. **NCERT Grade-Wise Mapping & Exact Page References**:
    - Recommend the exact **NCERT Grade/Class (Class 6 to 12)** and Drive folder (`6th source` to `12th source` / `Others`) to read for this topic (`{available_folders}`).
-   - Mention any **current NCERT rationalization/NCF-SE 2023 update** relevant to this subject and whether to supplement with older/full chapters or standard reference books.
+   - Cite the **exact PDF filenames & Page Numbers** from the retrieved library excerpts above whenever available!
+   - Mention any **current NCERT rationalization/NCF-SE 2023 update** relevant to this subject and whether to supplement with full chapters or standard reference books.
 3. **Core Conceptual Masterclass**:
    - Fundamental concepts, mechanisms, constitutional/historical/economic context.
    - High-yield facts, mnemonics, and crisp comparisons.
@@ -226,6 +238,11 @@ A 5-minute self-check exercise verifying mastery of `{topic_a.get('skill_focus')
 
         primary_topic = plan.get("primary_topic", {})
         paired_topic = plan.get("paired_topic") or {}
+        book_context = self.rag.format_context_for_prompt(
+            query=student_message,
+            subject_hint=f"{primary_topic.get('subject', '')} {primary_topic.get('topic', '')}",
+            top_k=6,
+        )
 
         chat_system = SYSTEM_PROMPT + """
 CONVERSATION MODE (MENTOR CHAT):
@@ -234,15 +251,15 @@ Formatting rules:
 - Do NOT write a "Subject:" line in the body; start directly with a greeting to the student.
 - Sign off as "Your UPSC Chief Academic Mentor" (never sign off with the student's name).
 - Check the current IST timestamp provided below rather than assuming morning time.
+- GROUNDED CITATION RULE: Always check the RETRIEVED BOOK EXCERPTS below. When answering doubts or concepts from the books, cite the exact **Book Title, PDF Filename, Page Number (e.g., `kegy204.pdf, Page 3`), and Direct Link**!
 
 Determine the student's intent automatically:
 1. If they are chatting, asking a doubt, requesting study strategy, or asking for skill coaching:
    - Reply warmly and clearly like a dedicated personal UPSC mentor.
-   - Directly resolve their question with UPSC Prelims + Mains depth, examples, and skill tips.
-   - Cite relevant books/folders from their Google Drive library when helpful.
+   - Directly resolve their question using the retrieved book excerpts + UPSC Prelims/Mains depth, examples, and skill tips.
    - End with a short follow-up question or skill prompt to keep them engaged.
 2. If they are submitting test answers (MCQ choices like 1. A, 2. B or Mains answers):
-   - Grade Prelims MCQs strictly (+2 correct, -0.66 wrong, 0 skipped), show total out of 20, and explain every mistake.
+   - Grade Prelims MCQs strictly (+2 correct, -0.66 wrong, 0 skipped), show total out of 20, and explain every mistake with page references where available.
    - Critique Mains answers on structure, keywords, facts/articles, and award realistic marks.
    - Give 3 concrete action points for improvement.
 """
@@ -250,6 +267,7 @@ Determine the student's intent automatically:
         prompt = f"""
 CURRENT TIME (IST): {format_ist_timestamp()}
 CONTEXT TITLE: {email_subject}
+INDEXED LIBRARY: {self.rag.get_catalog_summary()}
 CURRENT STUDY POSITION:
 - Day {plan.get('day_number', 1)} of {plan.get('total_days', 300)} ({plan.get('program_phase', '')})
 - Cycle Day: {plan.get('cycle_day', 1)} of 3
@@ -257,6 +275,9 @@ CURRENT STUDY POSITION:
 - Skill Focus: {primary_topic.get('skill_focus', '')}
 - Paired Topic (if any): {paired_topic.get('topic', 'None')}
 - Google Drive Library Folders: {drive_info.get('available_folders', 'NCERT 6th-12th & Reference Books')}
+
+RETRIEVED BOOK EXCERPTS FROM YOUR DRIVE/NCERT BOOKS (WITH EXACT PAGE NUMBERS):
+{book_context}
 
 RECENT CHAT HISTORY:
 {history_block if history_block else "(Start of conversation)"}
@@ -266,7 +287,7 @@ STUDENT'S LATEST MESSAGE:
 {student_message}
 \"\"\"
 
-Write a helpful, clear, mentor-style reply in clean Markdown.
+Write a helpful, clear, mentor-style reply in clean Markdown (citing exact Book Title, PDF file, and Page Number from the excerpts).
 """
 
         generated = self.call_gemini(prompt, system_instruction=chat_system, temperature=0.65)

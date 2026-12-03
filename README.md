@@ -1,17 +1,21 @@
-# 🌲 UPSC Indian Forest Service (IFS) Autonomous AI Mentor & Test Engine
+# 🏛️ UPSC Civil Services 300-Day Autonomous AI Mentor, Skill Coach & Book RAG Engine
 
-> **Autonomous Daily UPSC IFS Preparation Workflow hosted on GitHub Actions, powered by Google Gemini, Google Drive Books Library, and Gmail Automation.**
+> **Autonomous 300-Day UPSC Preparation & Skill Development Workflow hosted on Vercel Cloud & GitHub, powered by Google Gemini, Google Drive Page-Level Book RAG, Telegram Bot, and Gmail Automation.**
 
 ---
 
 ## 🎯 Target & Philosophy
-Preparing for the **UPSC Indian Forest Service (IFS / IFoS)** demands a rigorous, disciplined approach:
-1. **Higher Cutoff Reality:** Forest Service aspirants share the Civil Services Preliminary Examination with IAS/IPS aspirants, but the **IFS Prelims cutoff is routinely 15–20 marks higher** due to limited vacancies. Environment & Ecology, Physical Geography, Agriculture, and Science require near-flawless accuracy.
+Designed for the **complete UPSC Civil Services Examination (common across IAS, IPS, IFS, IRS & allied services)** over **300 Days (100 × 3-Day Cycles)**:
+1. **4-Phase End-to-End Roadmap:**
+   - **Phase 1 (Days 1–60):** NCERT Foundations (Classes 6–12, Current 2024–25 NEP 2020 / NCF-SE 2023 editions) + Core Study Skills.
+   - **Phase 2 (Days 61–150):** Standard Reference Books + Prelims Depth, Elimination & Data Skills.
+   - **Phase 3 (Days 151–240):** Mains GS I–IV, Ethics Case Studies, Essay, Précis & Timed Answer Writing Skills.
+   - **Phase 4 (Days 241–300):** Integrated Revision, Current Affairs Synthesis, Full-Length Simulators & Interview / DAF Readiness.
 2. **Pedagogical Cadence (3-Day Cycle):**
-   - **Day 1 (Learn Day 1):** In-depth conceptual masterclass on Topic A with Google Drive book references.
-   - **Day 2 (Learn Day 2):** In-depth conceptual masterclass on Topic B with Google Drive book references.
-   - **Day 3 (Practice & Test Day):** Active recall synthesis + **10 UPSC Prelims MCQs** (multi-statement traps, negative marking) + **2 IFS Mains Analytical Questions** (10-mark and 15-mark questions with model answer structures).
-3. **Teacher Persona:** Gemini acts as a strict, knowledgeable, inspiring Chief Academic Mentor—demanding consistency, providing high-yield mnemonics, warning against UPSC examiner traps, and holding the aspirant accountable.
+   - **Day 1 & Day 2:** Deep conceptual masterclass + **15-Minute Skill Lab** + exact **Book / PDF / Page Number** citations.
+   - **Day 3 (Practice & Test Day):** Rapid synthesis + **10 UPSC Prelims MCQs** + **2 Timed Mains Questions** + Practical Skill Audit.
+3. **Page-Level Book Knowledge (`src/book_rag.py`):**
+   - Indexes your Google Drive books (`data/book_index.json.gz`) page-by-page so the AI Mentor grounds lessons and Telegram/Email replies in your actual books with **exact PDF filenames and page numbers**!
 
 ---
 
@@ -19,38 +23,30 @@ Preparing for the **UPSC Indian Forest Service (IFS / IFoS)** demands a rigorous
 
 ```text
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│                             GITHUB ACTIONS CRON                             │
-│                  (Daily at 05:00 AM IST / 23:30 UTC or Manual)             │
+│                        VERCEL CLOUD CRON (30 23 * * *)                      │
+│               (Daily at 04:30–05:29 AM IST via /api/daily)                  │
 └──────────────────────────────────────┬──────────────────────────────────────┘
                                        │
                                        ▼
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│                            CYCLE SCHEDULER                                  │
-│         Day 1: Learn Topic A  ──►  Day 2: Learn Topic B  ──►  Day 3: Test   │
-│         (Tracks active streak, syllabus % completed, and test logs)         │
+│                        300-DAY CYCLE SCHEDULER                              │
+│   Day 1: Learn + Skill Lab  ──►  Day 2: Learn + Skill Lab  ──►  Day 3: Test │
+│         (100 Cycles x 3 Days across 4 End-to-End UPSC Phases)               │
 └───────────────────┬─────────────────────────────────────┬───────────────────┘
                     │                                     │
                     ▼                                     ▼
 ┌────────────────────────────────────────┐ ┌──────────────────────────────────┐
-│          GOOGLE DRIVE MANAGER          │ │         GEMINI AI MENTOR         │
-│  - Indexes assigned UPSC text books    │ │  - Chief IFS Academic Mentor     │
-│  - Generates direct 1-click links to   │ │  - High-yield concept breakdowns │
-│    Drive folder and chapters           │ │  - UPSC Prelims & Mains Tests    │
+│     PAGE-LEVEL BOOK RAG & DRIVE        │ │         GEMINI AI MENTOR         │
+│  - Indexes Drive & NCERT PDFs by page  │ │  - Chief UPSC Mentor & Coach     │
+│  - Cites exact PDF filename & Page #   │ │  - Skill Labs, Traps & Tests     │
 └───────────────────┬────────────────────┘ └──────────────┬───────────────────┘
                     │                                     │
                     └──────────────────┬──────────────────┘
                                        │
                                        ▼
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│                         RESPONSIVE HTML EMAIL DISPATCH                      │
-│            Dispatches rich briefing with Dark Forest Theme to inbox         │
-│            Includes: Streak badge, drive button, theory, test paper         │
-└──────────────────────────────────────┬──────────────────────────────────────┘
-                                       │
-                                       ▼
-┌─────────────────────────────────────────────────────────────────────────────┐
-│                     AUTOMATIC STATE PERSISTENCE IN REPO                     │
-│         Commits updated data/state.json & data/history.json to GitHub       │
+│             HTML EMAIL + ATTRACTIVE BOLD TELEGRAM BRIEFING                  │
+│   Dispatches to Gmail + @Mithran_ifs_mentor_bot (24/7 Instant Chat!)        │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -59,30 +55,38 @@ Preparing for the **UPSC Indian Forest Service (IFS / IFoS)** demands a rigorous
 ## 📁 Repository Structure
 
 ```
+├── api/
+│   ├── daily.py                   # Vercel 05:00 AM IST daily briefing endpoint
+│   └── telegram.py                # Vercel 24/7 Telegram webhook & router
 ├── .github/
 │   └── workflows/
-│       ├── daily_mentor.yml       # Automated 05:00 AM IST daily study briefing & test
-│       └── evaluate_test.yml      # Email chat mentor & automated test grading (runs every 15 mins)
+│       ├── daily_mentor.yml       # Manual backup trigger for daily briefing
+│       ├── evaluate_test.yml      # Email chat mentor & automated grading
+│       └── telegram_mentor.yml    # Manual fallback Telegram poller
 ├── config/
-│   ├── syllabus_ifs.json         # Complete curated UPSC IFS syllabus (Environment, Polity, Geography, Forestry)
+│   ├── syllabus_upsc_300.json     # Complete 300-Day (200-Module) Common UPSC + Skill Plan
 │   └── settings.py               # Environment variables and system configurations
 ├── data/
-│   ├── state.json                # Progress state (cycle day, streak, syllabus tracker)
-│   ├── history.json              # Historical log of all dispatched missions
-│   ├── my_answers.txt            # Answer sheet template to submit test responses
-│   └── latest_email.html         # Saved offline preview of the latest generated briefing
+│   ├── book_index.json.gz         # Compressed page-by-page index of Drive & NCERT PDFs
+│   ├── drive_catalog.json         # Catalog of indexed books and page counts
+│   ├── state.json                 # Progress state (cycle day, streak, syllabus tracker)
+│   ├── chat_history.json          # Conversational mentor memory
+│   └── history.json               # Historical log of all dispatched missions
+├── scripts/
+│   └── index_books.py             # Parallel Google Drive + NCERT PDF page-level indexer
 ├── src/
-│   ├── __init__.py
-│   ├── mentor.py                 # Gemini AI Teacher & UPSC Examiner logic
-│   ├── drive_manager.py          # Google Drive textbook resolver & link generator
-│   ├── scheduler.py              # 2-day study + 1-day practice/test cycle state engine
-│   ├── email_service.py          # Modern HTML email generator & SMTP dispatcher
-│   └── utils.py                  # Date/time (IST) and file helpers
-├── main.py                       # CLI entrypoint for daily briefing & tests
-├── evaluate_answers.py           # CLI entrypoint to evaluate submitted test answers
-├── requirements.txt              # Python dependencies
-├── SETUP_GUIDE.md                # Step-by-step credentials & secrets setup guide
-└── README.md                     # Documentation
+│   ├── book_rag.py                # Page-level book search & citation engine
+│   ├── mentor.py                  # Gemini AI Teacher, Skill Coach & Examiner
+│   ├── telegram_mentor.py         # Attractive HTML Telegram bot & chat handler
+│   ├── drive_manager.py           # Google Drive textbook resolver & link generator
+│   ├── scheduler.py               # 300-Day / 3-day cycle state & calendar engine
+│   ├── email_service.py           # Responsive HTML email generator & SMTP dispatcher
+│   └── utils.py                   # IST (Tamil Nadu) date/time and file helpers
+├── main.py                        # CLI entrypoint for daily briefing & tests
+├── evaluate_answers.py            # CLI entrypoint to evaluate submitted test answers
+├── vercel.json                    # Vercel functions & 05:00 AM IST cron config
+├── pyproject.toml                 # Vercel Python entrypoint & dependencies
+└── README.md                      # Documentation
 ```
 
 ---

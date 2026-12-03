@@ -41,6 +41,7 @@ local_test.py
 credentials.json
 token.json
 .vercel/
+drive_upload_ready/
 
 .vercel
 .env*
