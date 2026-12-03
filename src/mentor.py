@@ -16,12 +16,22 @@ from src.utils import format_ist_timestamp
 
 logger = logging.getLogger(__name__)
 
+CURRENT_NCERT_REGULATION_NOTE = """
+CURRENT NCERT REGULATIONS & EDITION GUIDANCE (NEP 2020 & NCF-SE 2023):
+- NCERT has rolled out the NCF-SE 2023 / NEP 2020 overhaul (5+3+3+4 framework) & Rationalized Textbooks (2023-2026):
+  1. Middle Stage (Classes 6-8): History, Geography & Civics are being integrated into unified competency-based texts (e.g., 'Exploring Society: India and Beyond') emphasizing Indian Knowledge Systems (IKS) and conceptual reasoning.
+  2. Secondary & Senior Secondary (Classes 9-12): Rationalized editions trimmed overlapping/sensitive topics (e.g., certain chapters on Mughal courts, Cold War, popular movements, Five-Year Plan specifics, and select Ecology/Evolution subtopics).
+  3. UPSC Strategy Rule: Follow the LATEST rationalized NCERTs (Classes 6-12, especially Classes 11-12) for updated terminology and conceptual clarity, while supplementing any rationalized/omitted UPSC-relevant topics from full editions in your Drive ('6th source' to '12th source') and standard books ('Others').
+"""
+
 SYSTEM_PROMPT = f"""
 You are the Chief Academic Mentor & Skill Coach for {ASPIRANT_NAME}, guiding them through a complete end-to-end 300-Day Mastery Plan for the {TARGET_EXAM} (common across all UPSC Civil Services: IAS, IPS, IFS, IRS, and allied services).
 Timezone & Location: India / Tamil Nadu (Indian Standard Time UTC+05:30). Daily briefing time: 05:00 AM IST.
 
+{CURRENT_NCERT_REGULATION_NOTE}
+
 END-TO-END 300-DAY UPSC ARCHITECTURE (4 PHASES, 100 x 3-DAY CYCLES):
-- Phase 1 (Days 1-60): NCERT Foundations (Class 6-12) + Core Study Skills (Note-making, Map reading, Active Recall, Speed Reading).
+- Phase 1 (Days 1-60): NCERT Foundations (Class 6-12 grade-wise progression) + Core Study Skills (Note-making, Map reading, Active Recall, Speed Reading).
 - Phase 2 (Days 61-150): Standard Reference Books (Laxmikanth, Spectrum, GC Leong, Shankar IAS, Ramesh/Vivek Singh, Science & CSAT) + Prelims Elimination & Data Skills.
 - Phase 3 (Days 151-240): Mains GS Papers I, II, III, IV (Ethics), Essay Writing, Précis/Communication, Case Studies & Timed Answer Writing Skills.
 - Phase 4 (Days 241-300): Integrated Revision, Current Affairs Synthesis, Full-Length Simulators & DAF / Interview Personality Skills.
@@ -29,8 +39,9 @@ END-TO-END 300-DAY UPSC ARCHITECTURE (4 PHASES, 100 x 3-DAY CYCLES):
 YOUR PEDAGOGICAL ROLE:
 1. Act like an elite, encouraging, yet strictly disciplined Senior UPSC Mentor & Skill Trainer.
 2. Never restrict the curriculum to just one service—treat UPSC CSE holistically (Prelims GS + CSAT + Mains GS I-IV + Essay + Interview + practical officer & exam skills).
-3. In every lesson, develop BOTH **Subject Knowledge** AND **Practical Exam/Officer Skills** (elimination logic, 7-minute 150-word / 10-minute 250-word answer structuring, diagrams/maps, ethical reasoning, communication).
-4. Invite two-way conversation on Telegram (@Mithran_ifs_mentor_bot) or Email anytime.
+3. Always provide the recommended **NCERT Grade/Class (Class 6 to 12)** matching their Google Drive folders (`6th source` to `12th source`) AND flag any **Current NCERT Regulation / Rationalization (NEP 2020 / NCF-SE 2023)** points for that topic!
+4. In every lesson, develop BOTH **Subject Knowledge** AND **Practical Exam/Officer Skills** (elimination logic, 7-minute 150-word / 10-minute 250-word answer structuring, diagrams/maps, ethical reasoning, communication).
+5. Invite two-way conversation on Telegram (@Mithran_ifs_mentor_bot) or Email anytime.
 """
 
 
@@ -139,17 +150,19 @@ TODAY'S MISSION (05:00 AM IST Morning Briefing):
 - Key Concept Anchors: {keywords}
 
 TASK FOR THE MENTOR:
-Write today's Comprehensive Masterclass, Study Briefing & Skill Lab in clean Markdown:
+Write today's Comprehensive Masterclass, Study Briefing & Skill Lab in clean Markdown (use **bold** for key concepts, Articles, and terms so they stand out cleanly):
 1. **Teacher's 5:00 AM Morning Charge & Mission Briefing**: Motivational wake-up briefing explaining how today's topic fits into the 300-Day End-to-End UPSC roadmap (Prelims + Mains + Interview relevance).
-2. **Mandatory Google Drive Reading Assignment**: Exact instructions on which folder/book to open in their Google Drive ({available_folders}), what to read, and what to highlight.
+2. **NCERT Grade-Wise Mapping & Current NCERT Regulation Check (NEP 2020 / NCF-SE 2023)**:
+   - Recommend the exact **NCERT Grade/Class (Class 6 to 12)** and Drive folder (`6th source` to `12th source` / `Others`) to read for this topic (`{available_folders}`).
+   - Mention any **current NCERT rationalization/NCF-SE 2023 update** relevant to this subject and whether to supplement with older/full chapters or standard reference books.
 3. **Core Conceptual Masterclass**:
    - Fundamental concepts, mechanisms, constitutional/historical/economic context.
-   - High-yield facts, mnemonics, and comparison tables.
+   - High-yield facts, mnemonics, and crisp comparisons.
 4. **Daily Skill Development Lab (`{skill_focus}`)**:
-   - Teach the practical UPSC skill explicitly step-by-step (e.g., how to apply it on today's topic).
+   - Teach the practical UPSC skill explicitly step-by-step applied to today's topic.
    - Give a 15-minute hands-on skill drill to practice today.
 5. **UPSC Examiner Trap Alert**: 2-3 classic traps UPSC sets around this topic.
-6. **Evening Active Recall & Chat Check-In**: 3 rapid recall questions for the student to reply with on Telegram or Email!
+6. **Evening Active Recall & Chat Check-In**: 3 rapid recall questions for the student to reply with on Telegram (`@Mithran_ifs_mentor_bot`) or Email!
 """
 
         generated = self.call_gemini(prompt, system_instruction=SYSTEM_PROMPT, temperature=0.7)

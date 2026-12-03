@@ -85,10 +85,9 @@ class handler(BaseHTTPRequestHandler):
                             "subject": "Telegram Reply Context",
                             "message": replied_msg,
                         })
-                    reply_text = bot._handle_command_or_chat(
-                        text, scheduler, drive_mgr, mentor, ctx_history
+                    bot.process_and_reply(
+                        chat_id, text, scheduler, drive_mgr, mentor, ctx_history
                     )
-                    bot.send_message(chat_id, reply_text)
 
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
