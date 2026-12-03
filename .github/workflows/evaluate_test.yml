@@ -1,26 +1,33 @@
-name: UPSC IFS Mentor Email Chat & Test Evaluator
+name: UPSC Email Reply & Test Evaluator
 
 on:
   schedule:
-    # Check inbox every 15 minutes (off-peak minutes) for student replies, doubts, or test answers
-    - cron: '7,22,37,52 * * * *'
+    # Quiet off-peak inbox check every 2 hours for student email replies or test answers
+    - cron: '17 */2 * * *'
   workflow_dispatch:
     inputs:
       answers_text:
-        description: 'Paste your question or test answers here (or leave empty to check email replies)'
+        description: 'Optional answers or question (leave empty to check Gmail replies)'
         required: false
         type: string
 
+concurrency:
+  group: upsc-repo-state
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
 jobs:
   evaluate-test:
-    name: Process Email Chat & Test Submissions
+    name: Check Email Replies & Evaluate Answers
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
 
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -29,11 +36,9 @@ jobs:
           cache: 'pip'
 
       - name: Install Dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
+        run: pip install -r requirements.txt
 
-      - name: Check Email Replies or Evaluate Input
+      - name: Process Inbox Replies or Evaluate Submission
         id: check_inbox
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_KEY || secrets.API_KEY }}
@@ -45,12 +50,10 @@ jobs:
           ASPIRANT_NAME: ${{ secrets.ASPIRANT_NAME || 'Mithrakhanth - UPSC Aspirant' }}
         run: |
           if [ -n "${{ github.event.inputs.answers_text }}" ]; then
-            echo "Evaluating manual input..."
             echo "${{ github.event.inputs.answers_text }}" > data/my_answers.txt
             python evaluate_answers.py --file data/my_answers.txt --send-email
             echo "replied=true" >> "$GITHUB_OUTPUT"
           else
-            echo "Checking inbox for replies from ${{ secrets.RECIPIENT_EMAIL || 's.mithrakhanth@gmail.com' }}..."
             python -m src.inbox_listener
           fi
 
@@ -58,9 +61,9 @@ jobs:
         if: steps.check_inbox.outputs.replied == 'true'
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "UPSC-IFS-AI-Mentor[bot]"
+          git config --local user.name "UPSC-AI-Mentor[bot]"
           [ -f data/chat_history.json ] && git add data/chat_history.json || true
           [ -f data/latest_evaluation_report.md ] && git add data/latest_evaluation_report.md || true
-          git diff --quiet && git diff --staged --quiet || git commit -m "docs(chat): update mentor email conversation history [skip ci]"
-          git pull --rebase origin main || true
+          git diff --quiet && git diff --staged --quiet || git commit -m "chore(chat): update email evaluation history [skip ci]"
+          git pull --rebase --autostash origin main || true
           git push

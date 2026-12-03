@@ -56,13 +56,12 @@ Designed for the **complete UPSC Civil Services Examination (common across IAS, 
 
 ```
 ├── api/
-│   ├── daily.py                   # Vercel 05:00 AM IST daily briefing endpoint
+│   ├── daily.py                   # Manual HTTP endpoint for daily briefing
 │   └── telegram.py                # Vercel 24/7 Telegram webhook & router
 ├── .github/
 │   └── workflows/
-│       ├── daily_mentor.yml       # Manual backup trigger for daily briefing
-│       ├── evaluate_test.yml      # Email chat mentor & automated grading
-│       └── telegram_mentor.yml    # Manual fallback Telegram poller
+│       ├── daily_mentor.yml       # Scheduled 04:55 AM IST daily briefing & state sync
+│       └── evaluate_test.yml      # Quiet 2-hourly email reply & test evaluator
 ├── config/
 │   ├── syllabus_upsc_300.json     # Complete 300-Day (200-Module) Common UPSC + Skill Plan
 │   └── settings.py               # Environment variables and system configurations
