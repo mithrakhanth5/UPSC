@@ -1,13 +1,8 @@
 name: UPSC IFS Daily AI Mentor & Test Engine
 
 on:
-  schedule:
-    # Target Trigger Time: 05:00 AM IST (India / Tamil Nadu Time, UTC+05:30)
-    # 05:00 AM IST = 23:30 UTC. Off-peak minutes avoid GitHub :00/:30 queue drops,
-    # and the IST date guard ensures at most ONE briefing is sent per day.
-    - cron: '23 23 * * *'   # 04:53 AM IST (Primary)
-    - cron: '43 23 * * *'   # 05:13 AM IST (Backup)
-    - cron: '17 0 * * *'    # 05:47 AM IST (Final morning safety net)
+  # Automated daily 05:00 AM IST trigger now runs on Vercel Cron (/api/daily)
+  # to avoid GitHub Actions schedule delays/drops. Manual trigger remains available:
   workflow_dispatch:
     inputs:
       action_mode:

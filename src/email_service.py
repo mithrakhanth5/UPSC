@@ -294,11 +294,14 @@ class EmailService:
 
         # Save copy of latest email locally for inspection
         if save_preview:
-            latest_file = BASE_DIR / "data" / "latest_email.html"
-            latest_file.parent.mkdir(parents=True, exist_ok=True)
-            with open(latest_file, "w", encoding="utf-8") as f:
-                f.write(rendered_html)
-            logger.info(f"Saved local preview to {latest_file}")
+            try:
+                latest_file = BASE_DIR / "data" / "latest_email.html"
+                latest_file.parent.mkdir(parents=True, exist_ok=True)
+                with open(latest_file, "w", encoding="utf-8") as f:
+                    f.write(rendered_html)
+                logger.info(f"Saved local preview to {latest_file}")
+            except OSError:
+                pass
 
         # Check SMTP configuration
         diag_file = BASE_DIR / "data" / "run_diagnostics.txt"

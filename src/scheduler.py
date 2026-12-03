@@ -1,11 +1,16 @@
+import os
+from datetime import date
 from typing import Dict, Any, Tuple, List
 from config.settings import STATE_FILE_PATH, SYLLABUS_FILE_PATH
 from src.utils import load_json, save_json, get_ist_now
 
+START_DATE_IST = date(2026, 12, 3)
+
+
 class CycleScheduler:
     """Manages the 3-day cycle: 2 Days Deep Learning + 1 Day Practice & Test."""
 
-    def __init__(self):
+    def __init__(self, use_calendar: bool = False):
         self.syllabus_data = load_json(SYLLABUS_FILE_PATH, default={"modules": []})
         self.modules = self.syllabus_data.get("modules", [])
         self.state = load_json(STATE_FILE_PATH, default={
@@ -20,6 +25,26 @@ class CycleScheduler:
             "test_scores": [],
             "current_test": None
         })
+        if use_calendar or os.getenv("VERCEL") == "1" or os.getenv("USE_CALENDAR_SCHEDULE", "").lower() == "true":
+            self.sync_from_ist_calendar()
+
+    def sync_from_ist_calendar(self) -> None:
+        """Deterministically computes cycle state from START_DATE_IST (for stateless cloud cron)."""
+        num_modules = len(self.modules)
+        if num_modules == 0:
+            return
+        today_ist = get_ist_now().date()
+        days_elapsed = max(0, (today_ist - START_DATE_IST).days)
+        cycle_number = days_elapsed // 3
+        cycle_day = (days_elapsed % 3) + 1
+        idx = (cycle_number * 2) % num_modules
+        completed_count = min(cycle_number * 2, num_modules)
+        self.state["current_topic_index"] = idx
+        self.state["cycle_day"] = cycle_day
+        self.state["streak_days"] = days_elapsed + 1
+        self.state["total_study_days"] = days_elapsed + 1
+        self.state["total_tests_conducted"] = cycle_number
+        self.state["completed_topic_ids"] = [self.modules[i]["id"] for i in range(completed_count)]
 
     def get_current_plan(self) -> Dict[str, Any]:
         """
