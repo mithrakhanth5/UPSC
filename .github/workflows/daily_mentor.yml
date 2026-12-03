@@ -1,8 +1,9 @@
 name: UPSC IFS Daily AI Mentor & Test Engine
 
 on:
-  # Automated daily 05:00 AM IST trigger now runs on Vercel Cron (/api/daily)
-  # to avoid GitHub Actions schedule delays/drops. Manual trigger remains available:
+  schedule:
+    # Runs daily at 05:00 AM IST (23:30 UTC) directly from the GitHub repository
+    - cron: '30 23 * * *'
   workflow_dispatch:
     inputs:
       action_mode:
@@ -14,6 +15,11 @@ on:
           - normal
           - force_test
           - dry_run
+      delay_seconds:
+        description: 'Optional wait before sending (seconds, e.g. 300 for 5 minutes)'
+        required: false
+        default: '0'
+        type: string
 
 jobs:
   run-mentor:
@@ -39,6 +45,19 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      - name: Wait Requested Delay Before Dispatch
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.delay_seconds != '0' && github.event.inputs.delay_seconds != ''
+        run: |
+          DELAY="${{ github.event.inputs.delay_seconds }}"
+          case "$DELAY" in
+            ''|*[!0-9]*) DELAY=0 ;;
+          esac
+          if [ "$DELAY" -gt 600 ]; then DELAY=600; fi
+          if [ "$DELAY" -gt 0 ]; then
+            echo "Waiting ${DELAY}s before triggering daily UPSC mentor briefing..."
+            sleep "$DELAY"
+          fi
+
       - name: Execute UPSC IFS Daily Mentor Flow
         id: mentor_flow
         env:
@@ -51,7 +70,7 @@ jobs:
           ASPIRANT_NAME: ${{ secrets.ASPIRANT_NAME || 'Mithrakhanth - UPSC Aspirant' }}
           TARGET_EXAM: 'UPSC Civil Services (300-Day Mastery Plan)'
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID || '1893207292' }}
         run: |
           if [ "${{ github.event.inputs.action_mode }}" = "force_test" ]; then
             echo "Running forced practice test mode..."
@@ -89,7 +108,7 @@ jobs:
           git config --local user.name "UPSC-IFS-AI-Mentor[bot]"
           git add data/state.json data/history.json data/latest_email.html data/run_diagnostics.txt
           git diff --quiet && git diff --staged --quiet || git commit -m "chore(progress): update IFS study state & streak [skip ci]"
-          git pull --rebase origin main || true
+          git pull --rebase --autostash origin main || true
           git push
 
       - name: Upload Daily Briefing Artifact
