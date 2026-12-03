@@ -1,18 +1,19 @@
 import os
 from datetime import date
-from typing import Dict, Any, Tuple, List
-from config.settings import STATE_FILE_PATH, SYLLABUS_FILE_PATH
+from typing import Dict, Any
+from config.settings import STATE_FILE_PATH, SYLLABUS_FILE_PATH, TOTAL_PLAN_DAYS
 from src.utils import load_json, save_json, get_ist_now
 
 START_DATE_IST = date(2026, 12, 3)
 
 
 class CycleScheduler:
-    """Manages the 3-day cycle: 2 Days Deep Learning + 1 Day Practice & Test."""
+    """Manages the 300-Day UPSC Plan: 100 cycles x (2 Days Deep Learning + Skill Lab + 1 Day Practice & Test)."""
 
     def __init__(self, use_calendar: bool = False):
         self.syllabus_data = load_json(SYLLABUS_FILE_PATH, default={"modules": []})
         self.modules = self.syllabus_data.get("modules", [])
+        self.total_days = int(self.syllabus_data.get("total_days", TOTAL_PLAN_DAYS))
         self.state = load_json(STATE_FILE_PATH, default={
             "current_topic_index": 0,
             "cycle_day": 1,
@@ -29,7 +30,7 @@ class CycleScheduler:
             self.sync_from_ist_calendar()
 
     def sync_from_ist_calendar(self) -> None:
-        """Deterministically computes cycle state from START_DATE_IST (for stateless cloud cron)."""
+        """Deterministically computes 300-day plan progress from START_DATE_IST."""
         num_modules = len(self.modules)
         if num_modules == 0:
             return
@@ -46,61 +47,86 @@ class CycleScheduler:
         self.state["total_tests_conducted"] = cycle_number
         self.state["completed_topic_ids"] = [self.modules[i]["id"] for i in range(completed_count)]
 
+    def get_day_number(self) -> int:
+        study_days = int(self.state.get("total_study_days", 0) or 0)
+        if study_days > 0:
+            return ((study_days - 1) % self.total_days) + 1
+        idx = int(self.state.get("current_topic_index", 0) or 0)
+        cycle_day = int(self.state.get("cycle_day", 1) or 1)
+        return ((idx // 2) * 3 + cycle_day - 1) % self.total_days + 1
+
     def get_current_plan(self) -> Dict[str, Any]:
-        """
-        Determines what today's task is based on state:
-        - cycle_day 1: Deep Learn Day 1 (Topic A)
-        - cycle_day 2: Deep Learn Day 2 (Topic B)
-        - cycle_day 3: Practice & Test Day (Revision + Rigorous Test on Topic A & B)
-        """
+        """Determines today's topic, phase, and skill lab based on the 3-day cycle."""
         num_modules = len(self.modules)
         if num_modules == 0:
-            raise ValueError("No modules found in syllabus_ifs.json!")
+            raise ValueError("No modules found in syllabus JSON!")
 
         idx = self.state.get("current_topic_index", 0) % num_modules
         cycle_day = self.state.get("cycle_day", 1)
+        day_num = self.get_day_number()
+        cycle_num = ((day_num - 1) // 3) + 1
 
         if cycle_day == 1:
             topic_a = self.modules[idx]
-            plan = {
+            return {
                 "phase": "LEARN_1",
-                "phase_title": "Phase 1: Deep Learning (Topic 1 of 2)",
+                "program_phase": topic_a.get("phase", "300-Day UPSC Mastery"),
+                "phase_title": f"Day {day_num}/{self.total_days} • Deep Learning (Topic 1 of 2)",
                 "cycle_day": 1,
+                "day_number": day_num,
+                "total_days": self.total_days,
+                "cycle_number": cycle_num,
                 "primary_topic": topic_a,
                 "paired_topic": None,
                 "is_test_day": False,
-                "description": f"Today is Day 1 of your 3-day cycle. Master '{topic_a['topic']}' in depth from your Drive books."
+                "description": (
+                    f"Day {day_num} of {self.total_days} (Cycle {cycle_num}/100): "
+                    f"Master '{topic_a['topic']}' + Skill: {topic_a.get('skill_focus', 'Active Recall')}."
+                ),
             }
         elif cycle_day == 2:
             next_idx = (idx + 1) % num_modules
             topic_b = self.modules[next_idx]
-            plan = {
+            return {
                 "phase": "LEARN_2",
-                "phase_title": "Phase 2: Deep Learning (Topic 2 of 2)",
+                "program_phase": topic_b.get("phase", "300-Day UPSC Mastery"),
+                "phase_title": f"Day {day_num}/{self.total_days} • Deep Learning (Topic 2 of 2)",
                 "cycle_day": 2,
+                "day_number": day_num,
+                "total_days": self.total_days,
+                "cycle_number": cycle_num,
                 "primary_topic": topic_b,
                 "paired_topic": self.modules[idx],
                 "is_test_day": False,
-                "description": f"Today is Day 2. Master '{topic_b['topic']}'. Tomorrow is your rigorous Practice & Test Day!"
+                "description": (
+                    f"Day {day_num} of {self.total_days} (Cycle {cycle_num}/100): "
+                    f"Master '{topic_b['topic']}' + Skill: {topic_b.get('skill_focus', 'Analytical Framing')}. "
+                    "Tomorrow is Practice & Test Day!"
+                ),
             }
-        else: # cycle_day 3
+        else:
             next_idx = (idx + 1) % num_modules
             topic_a = self.modules[idx]
             topic_b = self.modules[next_idx]
-            plan = {
+            return {
                 "phase": "PRACTICE_TEST",
-                "phase_title": "Phase 3: UPSC IFS Practice & Mock Test Day",
+                "program_phase": topic_a.get("phase", "300-Day UPSC Mastery"),
+                "phase_title": f"Day {day_num}/{self.total_days} • UPSC Practice, Skill Drill & Mock Test",
                 "cycle_day": 3,
+                "day_number": day_num,
+                "total_days": self.total_days,
+                "cycle_number": cycle_num,
                 "primary_topic": topic_a,
                 "paired_topic": topic_b,
                 "is_test_day": True,
-                "description": f"Test Day! Evaluating your mastery of '{topic_a['topic']}' and '{topic_b['topic']}' under UPSC IFS exam conditions."
+                "description": (
+                    f"Day {day_num} Test Day! Evaluating '{topic_a['topic']}' and '{topic_b['topic']}' "
+                    "across Prelims MCQs, Mains writing, and practical UPSC skills."
+                ),
             }
 
-        return plan
-
     def advance_cycle(self, email_sent: bool = True) -> None:
-        """Advances the state to the next day after today's mission is dispatched."""
+        """Advances local state to the next day after today's mission is dispatched."""
         cycle_day = self.state.get("cycle_day", 1)
         idx = self.state.get("current_topic_index", 0)
         num_modules = len(self.modules)
@@ -124,10 +150,8 @@ class CycleScheduler:
                 current.append(topic_b["id"])
             self.state["current_cycle_topics"] = current
         else:
-            # Day 3 was completed! Increment tests, complete topics, advance index by 2, reset cycle_day to 1
             topic_a = self.modules[idx % num_modules]
             topic_b = self.modules[(idx + 1) % num_modules]
-            
             completed = self.state.get("completed_topic_ids", [])
             for t in [topic_a["id"], topic_b["id"]]:
                 if t not in completed:
@@ -142,17 +166,22 @@ class CycleScheduler:
         save_json(STATE_FILE_PATH, self.state)
 
     def get_progress_summary(self) -> Dict[str, Any]:
-        """Calculates progress metrics for the email report."""
+        """Calculates 300-day progress metrics for email & Telegram reports."""
         total_topics = len(self.modules)
         completed_count = len(self.state.get("completed_topic_ids", []))
-        pct = round((completed_count / max(total_topics, 1)) * 100, 1)
+        day_num = self.get_day_number()
+        pct = round((day_num / max(self.total_days, 1)) * 100, 1)
 
         return {
+            "day_number": day_num,
+            "total_days": self.total_days,
+            "cycle_number": ((day_num - 1) // 3) + 1,
+            "total_cycles": self.total_days // 3,
             "completed_topics": completed_count,
             "total_topics": total_topics,
             "percentage": pct,
             "streak": self.state.get("streak_days", 0),
             "total_tests": self.state.get("total_tests_conducted", 0),
             "cycle_day": self.state.get("cycle_day", 1),
-            "total_study_days": self.state.get("total_study_days", 0)
+            "total_study_days": self.state.get("total_study_days", 0),
         }

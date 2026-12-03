@@ -56,11 +56,14 @@ def execute_daily_dispatch(force_test: bool = False) -> dict:
     is_test_day = plan.get("is_test_day", False)
     cycle_day = plan.get("cycle_day", 1)
 
+    day_num = progress.get("day_number", 1)
+    total_days = progress.get("total_days", 300)
+
     if is_test_day:
-        subject = f"🎯 [UPSC IFS MOCK TEST DAY] Cycle Test: {primary_topic.get('topic')} & {plan['paired_topic'].get('topic')}"
+        subject = f"🎯 [UPSC Day {day_num}/{total_days} TEST] {primary_topic.get('topic')} & {plan['paired_topic'].get('topic')}"
         content_markdown = mentor.generate_practice_test(plan, drive_info, progress)
     else:
-        subject = f"🌲 [UPSC IFS Day {cycle_day}] Mission: {primary_topic.get('topic')} ({primary_topic.get('subject')})"
+        subject = f"🏛️ [UPSC Day {day_num}/{total_days}] {primary_topic.get('topic')} + Skill: {primary_topic.get('skill_focus', 'Mastery')}"
         content_markdown = mentor.generate_daily_lesson(plan, drive_info, progress)
 
     email_svc = EmailService()

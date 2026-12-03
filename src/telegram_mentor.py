@@ -136,10 +136,11 @@ class TelegramMentorBot:
 
         topic = plan.get("primary_topic", {})
         header = (
-            f"🌅 05:00 AM IST UPSC IFS Briefing\n"
+            f"🌅 05:00 AM IST UPSC 300-Day Briefing\n"
             f"{subject}\n\n"
             f"Candidate: {ASPIRANT_NAME}\n"
-            f"Cycle Day: {plan.get('cycle_day', 1)} of 3 | Streak: {progress.get('streak', 0)} days | Syllabus: {progress.get('percentage', 0)}%\n"
+            f"Plan Progress: Day {progress.get('day_number', 1)}/{progress.get('total_days', 300)} ({progress.get('percentage', 0)}%) | Streak: {progress.get('streak', 0)} days\n"
+            f"Skill Focus: {topic.get('skill_focus', 'Active Recall & Structuring')}\n"
             f"Book: {drive_info.get('book_name')}\n"
             f"Drive Folder: {drive_info.get('drive_link')}\n\n"
             f"--- Full lecture emailed to s.mithrakhanth@gmail.com ---\n\n"
@@ -161,14 +162,14 @@ class TelegramMentorBot:
         summary = scheduler.get_progress_summary()
         topic = plan["primary_topic"]
         return (
-            f"🌲 UPSC IFS Mentor Status\n"
+            f"🏛️ UPSC 300-Day Mastery & Skill Status\n"
             f"Candidate: {ASPIRANT_NAME}\n"
-            f"Phase: {plan['phase_title']}\n"
-            f"Cycle Day: {summary['cycle_day']} of 3\n"
-            f"Streak: {summary['streak']} days\n"
-            f"Syllabus Completed: {summary['completed_topics']}/{summary['total_topics']} ({summary['percentage']}%)\n"
-            f"Tests Taken: {summary['total_tests']}\n"
-            f"Current Topic: {topic['topic']} ({topic['subject']})\n"
+            f"Stage: {plan.get('program_phase', '300-Day UPSC Plan')}\n"
+            f"Plan Day: Day {summary['day_number']} of {summary['total_days']} ({summary['percentage']}%)\n"
+            f"Cycle: {summary['cycle_number']}/{summary['total_cycles']} (Day {summary['cycle_day']} of 3)\n"
+            f"Streak: {summary['streak']} days | Tests Completed: {summary['total_tests']}\n"
+            f"Today's Topic: {topic['topic']} ({topic['subject']})\n"
+            f"Today's Skill Lab: {topic.get('skill_focus', 'Active Recall')}\n"
             f"Book: {topic['target_book']}\n"
             f"Drive Folder: {drive_mgr.get_accessible_folder_url()}"
         )
@@ -192,15 +193,16 @@ class TelegramMentorBot:
 
         if cmd in ("/start", "/help"):
             return (
-                f"🙏 Vanakkam {ASPIRANT_NAME}! I am your UPSC IFS AI Mentor.\n\n"
+                f"🙏 Vanakkam {ASPIRANT_NAME}! I am your UPSC 300-Day Mastery & Skill Mentor.\n\n"
                 f"📅 Daily 05:00 AM IST briefings are active (Email + Telegram).\n"
-                f"📚 Current Topic: {topic['topic']} ({topic['subject']})\n"
+                f"📌 Day {progress['day_number']}/{progress['total_days']} — {topic['topic']} ({topic['subject']})\n"
+                f"🛠️ Today's Skill Lab: {topic.get('skill_focus', 'Active Recall')}\n"
                 f"📂 Google Drive Books: {drive_info['drive_link']}\n\n"
                 f"Available commands:\n"
-                f"• /status — Check streak & syllabus progress\n"
-                f"• /lesson — Get today's full UPSC masterclass here\n"
+                f"• /status — Check 300-day progress & today's skill focus\n"
+                f"• /lesson — Get today's full UPSC masterclass & skill lab here\n"
                 f"• /test — Get a quick 5-question UPSC Prelims MCQ drill\n"
-                f"• Or simply message me ANY doubt, question, or your test answers (e.g. 'Explain Article 32 vs 226' or '1. A, 2. C')!"
+                f"• Or simply message me ANY doubt, Mains answer, or MCQ answers!"
             )
 
         if cmd == "/status":

@@ -1,0 +1,3208 @@
+{
+  "exam": "UPSC Civil Services Examination (CSE) — 300-Day Complete & Skill Plan",
+  "total_days": 300,
+  "total_cycles": 100,
+  "strategy": "300-Day End-to-End Mastery: 100 x 3-Day Cycles (2 Days Deep Learning + Skill Lab + 1 Day Practice & Mock Test)",
+  "modules": [
+    {
+      "id": "ENV_01",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Environment & Ecology",
+      "topic": "Ecology & Ecosystem Fundamentals",
+      "skill_focus": "Active Recall & Concept Mapping",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Shankar IAS Environment / NCERT Class 12 Bio (Ch 14)",
+      "target_chapter": "Ecosystem structure, food chains, trophic levels, 10% energy rule, ecological pyramids, biomagnification",
+      "high_yield_keywords": [
+        "10% Energy Law",
+        "Bioaccumulation vs Biomagnification",
+        "Inverted Biomass Pyramid",
+        "Keystone Species"
+      ]
+    },
+    {
+      "id": "POL_01",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Indian Polity & Constitution",
+      "topic": "Making of the Constitution & Preamble",
+      "skill_focus": "Constitutional Keyword Analysis",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 11 Indian Constitution at Work / M. Laxmikanth",
+      "target_chapter": "Constituent Assembly, Objectives Resolution, Preamble ideals (Sovereign, Socialist, Secular, Democratic, Republic)",
+      "high_yield_keywords": [
+        "Objectives Resolution",
+        "42nd Amendment 1976",
+        "Kesavananda Bharati",
+        "Basic Structure"
+      ]
+    },
+    {
+      "id": "GEO_01",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Physical Geography",
+      "topic": "Solar System, Earth Motions, Latitudes & Time Zones",
+      "skill_focus": "Spatial & Time-Zone Calculation Skill",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 6 & Class 11 Fundamentals of Physical Geography",
+      "target_chapter": "Rotation, revolution, solstices, equinoxes, standard time, International Date Line, Earth's interior basics",
+      "high_yield_keywords": [
+        "Solstice vs Equinox",
+        "IST UTC+5:30",
+        "Coriolis Effect",
+        "Earth Crust-Mantle-Core"
+      ]
+    },
+    {
+      "id": "HIS_01",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Ancient Indian History",
+      "topic": "Indus Valley Civilization & Vedic Period",
+      "skill_focus": "Chronological Timeline & Site Mapping",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 6 & Class 12 Themes in Indian History I / R.S. Sharma",
+      "target_chapter": "Harappan town planning, seals, trade, Rig Vedic vs Later Vedic society, polity and economy",
+      "high_yield_keywords": [
+        "Harappa & Mohenjo-daro",
+        "Dholavira Water Management",
+        "Sabha & Samiti",
+        "Painted Grey Ware"
+      ]
+    },
+    {
+      "id": "ECO_01",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Indian Economy",
+      "topic": "Basic Economic Concepts, Sectors & GDP Fundamentals",
+      "skill_focus": "Economic Indicator Reading Skill",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 9 & Class 10 Economics / Class 11 Indian Economic Development",
+      "target_chapter": "Primary, secondary, tertiary sectors, GDP vs GNP, Nominal vs Real GDP, Inclusive growth basics",
+      "high_yield_keywords": [
+        "Gross Value Added (GVA)",
+        "GDP Deflator",
+        "Informal Sector",
+        "Per Capita Income"
+      ]
+    },
+    {
+      "id": "SCI_01",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "General Science",
+      "topic": "Cell Biology, Tissues & Human Physiology Basics",
+      "skill_focus": "Scientific Diagram & Process Notes",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 8, 9 & 10 Science",
+      "target_chapter": "Prokaryotic vs Eukaryotic cells, cell organelles, human digestive, circulatory and respiratory systems",
+      "high_yield_keywords": [
+        "Mitochondria & Plastids",
+        "RBC vs WBC",
+        "Enzyme Action",
+        "Homeostasis"
+      ]
+    },
+    {
+      "id": "CSAT_01",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "CSAT Comprehension & Logic",
+      "topic": "Active Reading & Main Idea Extraction",
+      "skill_focus": "Speed Reading & Passage Summarization",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC CSAT Previous Year Papers (2015-2024)",
+      "target_chapter": "Identifying main idea, author tone, central message, and avoiding extreme-word traps in passages",
+      "high_yield_keywords": [
+        "Crux of Passage",
+        "Inference vs Assumption",
+        "Extreme Modifiers",
+        "Elimination"
+      ]
+    },
+    {
+      "id": "SKILL_01",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Study & Answer Writing Skill",
+      "topic": "Note-Making Architecture (Cornell & Mind-Maps)",
+      "skill_focus": "Crisp 1-Page Revision Sheet Design",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC Topper Strategy Notes",
+      "target_chapter": "Converting a 25-page chapter into structured one-page summary sheets with keywords and flowcharts",
+      "high_yield_keywords": [
+        "Cornell Method",
+        "Spaced Repetition",
+        "Keyword Anchors",
+        "Flowchart Notes"
+      ]
+    },
+    {
+      "id": "GEO_02",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Physical Geography",
+      "topic": "Rocks, Weathering, Earthquakes & Volcanoes",
+      "skill_focus": "Geological Process Diagramming",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 11 Fundamentals of Physical Geography (Ch 3-6)",
+      "target_chapter": "Igneous, sedimentary, metamorphic rocks; seismic P & S wave shadow zones; plate margins & volcanism",
+      "high_yield_keywords": [
+        "P & S Wave Shadow Zone",
+        "Pacific Ring of Fire",
+        "Fold vs Block Mountains",
+        "Mass Wasting"
+      ]
+    },
+    {
+      "id": "HIS_02",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Ancient Indian History",
+      "topic": "Buddhism, Jainism & Mahajanapadas",
+      "skill_focus": "Comparative Table Synthesis Skill",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 12 Themes I / R.S. Sharma",
+      "target_chapter": "16 Mahajanapadas, Buddhist Councils, Hinayana vs Mahayana, Jain Tirthankaras, Anekantavada & Syadvada",
+      "high_yield_keywords": [
+        "Eightfold Path",
+        "Bodhisattva",
+        "Syadvada",
+        "Magadha Rise"
+      ]
+    },
+    {
+      "id": "POL_02",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Indian Polity & Constitution",
+      "topic": "Salient Features, Citizenship & Union Territory",
+      "skill_focus": "Comparative Federalism Analysis",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 11 / M. Laxmikanth (Ch 3-6)",
+      "target_chapter": "Federal vs Unitary features, Schedules of Constitution, Article 1-11, Citizenship Act provisions",
+      "high_yield_keywords": [
+        "Article 3 Reorganization",
+        "Single Citizenship",
+        "Seventh Schedule Lists",
+        "12 Schedules"
+      ]
+    },
+    {
+      "id": "HIS_03",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Ancient & Post-Mauryan History",
+      "topic": "Mauryan Empire, Ashoka Dhamma & Gupta Golden Age",
+      "skill_focus": "Edict & Inscription Evidence Analysis",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 12 / R.S. Sharma",
+      "target_chapter": "Chandragupta Maurya, Arthashastra, Ashokan Rock & Pillar Edicts, Gupta administration, science & art",
+      "high_yield_keywords": [
+        "Major Rock Edict XIII",
+        "Sarnath Lion Capital",
+        "Samudragupta Prayag Prashasti",
+        "Navaratnas"
+      ]
+    },
+    {
+      "id": "GEO_03",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Physical Geography",
+      "topic": "Atmosphere Structure, Insolation & Heat Budget",
+      "skill_focus": "Atmospheric Graph & Diagram Skill",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 11 Fundamentals of Physical Geography (Ch 8-9)",
+      "target_chapter": "Troposphere to Exosphere, solar insolation, albedo, terrestrial radiation, temperature inversion",
+      "high_yield_keywords": [
+        "Tropopause",
+        "Earth Heat Budget",
+        "Albedo Effect",
+        "Temperature Inversion"
+      ]
+    },
+    {
+      "id": "ECO_02",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Indian Economy",
+      "topic": "Indian Economy 1950-1991 & 1991 LPG Reforms",
+      "skill_focus": "Policy Impact Evaluation Skill",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 11 Indian Economic Development (Ch 1-4)",
+      "target_chapter": "Five-Year Plans, Green Revolution, License Raj, 1991 Balance of Payments crisis, Liberalization-Privatization-Globalization",
+      "high_yield_keywords": [
+        "Mahalanobis Model",
+        "1991 BoP Crisis",
+        "FDI vs FPI",
+        "Disinvestment"
+      ]
+    },
+    {
+      "id": "ENV_02",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Environment & Ecology",
+      "topic": "Terrestrial Biomes & Aquatic Ecosystems",
+      "skill_focus": "Ecosystem Comparison Matrix Skill",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 12 Biology (Unit X) / Shankar IAS (Ch 2-3)",
+      "target_chapter": "Tundra, Taiga, Savannah, Tropical Rainforests; Lentic vs Lotic systems, Eutrophication, Mangroves & Coral Reefs",
+      "high_yield_keywords": [
+        "Eutrophication & BOD",
+        "Coral Bleaching",
+        "Pneumatophores",
+        "Estuary Ecotone"
+      ]
+    },
+    {
+      "id": "CSAT_02",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "CSAT Quantitative Basics",
+      "topic": "Number System, Divisibility & Remainder Theorems",
+      "skill_focus": "Mental Math & Shortcut Calculation",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC CSAT Manual",
+      "target_chapter": "Prime numbers, HCF/LCM, divisibility rules (2 to 19), unit digits, cyclicity, basic remainder tricks",
+      "high_yield_keywords": [
+        "Cyclicity",
+        "Euler Totient Basics",
+        "HCF-LCM",
+        "Unit Digit"
+      ]
+    },
+    {
+      "id": "HIS_04",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Medieval Indian History",
+      "topic": "Early Medieval Kingdoms, Cholas & Delhi Sultanate",
+      "skill_focus": "Administration & Cultural Synthesis Notes",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 7 / Satish Chandra",
+      "target_chapter": "Chola local self-government (Uttaramerur), Pallava/Chalukya architecture, Alauddin Khalji & Muhammad bin Tughlaq reforms",
+      "high_yield_keywords": [
+        "Kudavolai System",
+        "Iqta System",
+        "Market Reforms",
+        "Brihadeeswarar Temple"
+      ]
+    },
+    {
+      "id": "HIS_05",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Medieval Indian History",
+      "topic": "Mughal Empire, Bhakti & Sufi Movements",
+      "skill_focus": "Socio-Cultural Continuity Analysis",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 12 Themes II / Satish Chandra",
+      "target_chapter": "Mansabdari & Jagirdari, Akbar's Sulh-i-Kul, Nirguna vs Saguna Bhakti, Chishti & Suhrawardi Sufis",
+      "high_yield_keywords": [
+        "Mansabdari System",
+        "Din-i-Ilahi",
+        "Kabir & Guru Nanak",
+        "Silsilah"
+      ]
+    },
+    {
+      "id": "GEO_04",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Indian Geography",
+      "topic": "India Physiography: Himalayas, Plains, Plateau & Islands",
+      "skill_focus": "India Map Plotting & Relief Profiling",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 11 India: Physical Environment (Ch 1-2)",
+      "target_chapter": "Himalayan divisions, Indo-Gangetic Plains, Peninsular Block, Western vs Eastern Ghats, Andaman & Lakshadweep",
+      "high_yield_keywords": [
+        "Karewas",
+        "Western Ghats Passes",
+        "Deccan Trap",
+        "Ten Degree Channel"
+      ]
+    },
+    {
+      "id": "GEO_05",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Indian Geography",
+      "topic": "Drainage Systems: Himalayan & Peninsular Rivers",
+      "skill_focus": "River Basin & Tributary Mapping Skill",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 11 India: Physical Environment (Ch 3)",
+      "target_chapter": "Indus, Ganga, Brahmaputra, Godavari, Krishna, Kaveri, Narmada, Tapi: origins, tributaries & east vs west flow",
+      "high_yield_keywords": [
+        "Panch Prayag",
+        "Inland Drainage",
+        "Kaveri Tributaries",
+        "Rift Valley Rivers"
+      ]
+    },
+    {
+      "id": "POL_03",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Indian Polity & Constitution",
+      "topic": "Fundamental Rights, DPSP & Fundamental Duties Basics",
+      "skill_focus": "Case-Law Linking Skill",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 11 / M. Laxmikanth",
+      "target_chapter": "Articles 12-51A overview, balance between Fundamental Rights and Directive Principles, 42nd & 86th Amendments",
+      "high_yield_keywords": [
+        "Art 14, 19, 21 Golden Triangle",
+        "Art 39(b)&(c)",
+        "Art 51A",
+        "Right to Education Art 21A"
+      ]
+    },
+    {
+      "id": "SCI_02",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "General Science",
+      "topic": "Physics & Chemistry in Everyday Life",
+      "skill_focus": "Applied Science Observation Skill",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 9 & 10 Science",
+      "target_chapter": "Optics (total internal reflection, scattering), acids-bases-salts, polymers, semiconductors, nuclear fission vs fusion",
+      "high_yield_keywords": [
+        "Total Internal Reflection",
+        "Rayleigh Scattering",
+        "pH Scale",
+        "Nuclear Fusion"
+      ]
+    },
+    {
+      "id": "ECO_03",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Indian Economy",
+      "topic": "Poverty, Inequality, Unemployment & Human Capital",
+      "skill_focus": "Socio-Economic Data Interpretation",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 11 Indian Economic Development (Ch 4-7)",
+      "target_chapter": "Tendulkar vs Rangarajan committees, Multidimensional Poverty Index, disguised/structural unemployment, Gini coefficient",
+      "high_yield_keywords": [
+        "NITI Aayog MPI",
+        "Lorenz Curve & Gini",
+        "PLFS Data",
+        "Skill India"
+      ]
+    },
+    {
+      "id": "SKILL_02",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Communication & English Skill",
+      "topic": "Precis Writing & Crisp Expression Foundations",
+      "skill_focus": "1/3rd Condensation & Precision Writing",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Wren & Martin / UPSC General English Guide",
+      "target_chapter": "Rules of precis writing, removing redundancy, indirect speech conversion, crafting accurate titles",
+      "high_yield_keywords": [
+        "One-Third Rule",
+        "Own Words",
+        "Neutral Tone",
+        "Title Accuracy"
+      ]
+    },
+    {
+      "id": "ART_01",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Indian Art & Culture",
+      "topic": "Temple Architecture: Nagara, Dravida & Vesara Styles",
+      "skill_focus": "Visual Feature Identification Skill",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 11 An Introduction to Indian Art / Nitin Singhania",
+      "target_chapter": "Stupas, Rock-cut caves (Ajanta/Ellora), Nagara shikhara vs Dravida vimana, Chola bronzes",
+      "high_yield_keywords": [
+        "Panchayatan Style",
+        "Gopuram vs Vimana",
+        "Chaitya vs Vihara",
+        "Lost-Wax Technique"
+      ]
+    },
+    {
+      "id": "ART_02",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Indian Art & Culture",
+      "topic": "Classical Dances, Hindustani vs Carnatic Music & Paintings",
+      "skill_focus": "Regional Heritage Classification",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "CCRT / Nitin Singhania",
+      "target_chapter": "8 Sangeet Natak Akademi dances, Dhrupad/Khayal vs Kriti, Mughal/Rajput/Pahari/Tanjore miniature paintings",
+      "high_yield_keywords": [
+        "Natyashastra",
+        "Tribhanga Posture",
+        "Gharana System",
+        "Mural vs Miniature"
+      ]
+    },
+    {
+      "id": "GEO_06",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Physical & World Geography",
+      "topic": "Winds, Pressure Belts, Ocean Currents & Salinity",
+      "skill_focus": "Global Circulation Mapping Skill",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 11 Fundamentals of Physical Geography (Ch 10-14)",
+      "target_chapter": "Trade winds, Westerlies, Jet streams, Gulf Stream, Kuroshio, El Nino, Thermohaline circulation",
+      "high_yield_keywords": [
+        "ITCZ",
+        "Rossby Waves",
+        "Gyres",
+        "Upwelling Zones"
+      ]
+    },
+    {
+      "id": "HIS_06",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Modern Indian History",
+      "topic": "British Expansion, Land Revenue Systems & 1857 Revolt",
+      "skill_focus": "Cause-Effect Historical Analysis",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 8 & 12 / Bipan Chandra",
+      "target_chapter": "Plassey, Buxar, Subsidiary Alliance, Doctrine of Lapse, Zamindari/Ryotwari/Mahalwari, 1857 uprising",
+      "high_yield_keywords": [
+        "Permanent Settlement 1793",
+        "Ryotwari",
+        "Doctrine of Lapse",
+        "1858 Act"
+      ]
+    },
+    {
+      "id": "POL_04",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Indian Polity & Constitution",
+      "topic": "Parliament, State Legislatures & Local Self-Government",
+      "skill_focus": "Legislative Process Tracing",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 11 / M. Laxmikanth",
+      "target_chapter": "Lok Sabha vs Rajya Sabha, Money vs Ordinary Bills, 73rd & 74th Amendments (Panchayati Raj & Municipalities)",
+      "high_yield_keywords": [
+        "Money Bill Art 110",
+        "PESA Act 1996",
+        "Eleventh Schedule",
+        "Gram Sabha"
+      ]
+    },
+    {
+      "id": "ENV_03",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Environment & Ecology",
+      "topic": "Biogeochemical Cycles & Ecological Succession",
+      "skill_focus": "Cycle Flowchart & Linkages Skill",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 12 Biology / Shankar IAS",
+      "target_chapter": "Carbon, Nitrogen, Phosphorus, Sulphur cycles; Primary vs Secondary succession, Seral stages, Climax community",
+      "high_yield_keywords": [
+        "Nitrogen Fixation",
+        "Sedimentary Cycle",
+        "Pioneer Species",
+        "Ecotone & Edge Effect"
+      ]
+    },
+    {
+      "id": "CSAT_03",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "CSAT Logical Reasoning",
+      "topic": "Syllogisms, Statement-Assumption & Blood Relations",
+      "skill_focus": "Venn-Diagram Logic Verification",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC CSAT Previous Papers",
+      "target_chapter": "Solving 2-3 statement syllogisms cleanly using Venn diagrams, direction sense, coding-decoding, seating arrangement",
+      "high_yield_keywords": [
+        "Venn Diagrams",
+        "Either-Or Cases",
+        "Direction Vectors",
+        "Logical Consistency"
+      ]
+    },
+    {
+      "id": "SKILL_03",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Current Affairs Skill",
+      "topic": "Newspaper Reading & Syllabus-Tagging Method",
+      "skill_focus": "Editorial-to-GS Mapping Skill",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "The Hindu / Indian Express / PIB",
+      "target_chapter": "Distinguishing policy news from political noise, mapping editorials directly to GS I/II/III/IV sub-topics",
+      "high_yield_keywords": [
+        "GS Tagging",
+        "PIB Fact-Check",
+        "Supreme Court Judgments",
+        "Committee Reports"
+      ]
+    },
+    {
+      "id": "GEO_07",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Indian Geography",
+      "topic": "Indian Climate, Monsoon Mechanism & Natural Vegetation",
+      "skill_focus": "Climatic Causation Synthesis",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 11 India: Physical Environment (Ch 4-5)",
+      "target_chapter": "Southwest & Northeast monsoons, Western Disturbances, Tropical Evergreen to Thorn & Alpine forests",
+      "high_yield_keywords": [
+        "Somali Jet",
+        "Retreating Monsoon",
+        "Champion & Seth",
+        "Montane Vegetation"
+      ]
+    },
+    {
+      "id": "GEO_08",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Indian Geography",
+      "topic": "Soils of India, Natural Hazards & Disaster Geography",
+      "skill_focus": "Soil-Crop-Hazard Matching",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 11 India: Physical Environment (Ch 6-7)",
+      "target_chapter": "Alluvial, Black, Red, Laterite, Arid soils; soil erosion; earthquakes, floods, landslides & cyclones in India",
+      "high_yield_keywords": [
+        "Regur Soil",
+        "Leaching in Laterite",
+        "NDMA Guidelines",
+        "IMD Cyclone Scale"
+      ]
+    },
+    {
+      "id": "SCI_03",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "General Science",
+      "topic": "Genetics, Microorganisms, Immunity & Human Diseases",
+      "skill_focus": "Medical Science Concept Mapping",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 12 Biology / Science Basics",
+      "target_chapter": "DNA/RNA, Mendelian inheritance, bacteria vs virus vs protozoa diseases, innate & adaptive immunity, vaccines",
+      "high_yield_keywords": [
+        "Antigen-Antibody",
+        "Vector-Borne Diseases",
+        "Antibiotic Resistance",
+        "CRISPR Basics"
+      ]
+    },
+    {
+      "id": "ECO_04",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Indian Economy",
+      "topic": "Money, Banking Basics & RBI Functions",
+      "skill_focus": "Monetary Transmission Tracing",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 12 Macroeconomics (Ch 3)",
+      "target_chapter": "Functions of money, M1/M3 money supply, money multiplier, CRR, SLR, Repo, Reverse Repo & RBI role",
+      "high_yield_keywords": [
+        "High-Powered Money",
+        "Money Multiplier",
+        "Repo vs Bank Rate",
+        "CRR & SLR"
+      ]
+    },
+    {
+      "id": "ECO_05",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Indian Economy",
+      "topic": "Government Budget, Fiscal Deficit & Balance of Payments",
+      "skill_focus": "Macro-Fiscal Accounting Skill",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 12 Macroeconomics (Ch 5-6)",
+      "target_chapter": "Revenue vs Capital Receipts/Expenditure, Fiscal/Primary/Revenue deficit, Current vs Capital account in BoP",
+      "high_yield_keywords": [
+        "Fiscal Deficit",
+        "Primary Deficit",
+        "Current Account Deficit",
+        "Forex Reserves"
+      ]
+    },
+    {
+      "id": "HIS_07",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Modern Indian History",
+      "topic": "Socio-Religious Reform Movements of 19th Century",
+      "skill_focus": "Reformer-Contribution Matrix",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Spectrum - Modern India / NCERT",
+      "target_chapter": "Brahmo Samaj, Arya Samaj, Satyashodhak Samaj, Ramakrishna Mission, Aligarh & Self-Respect Movement",
+      "high_yield_keywords": [
+        "Raja Ram Mohan Roy",
+        "Jyotiba Phule",
+        "Periyar",
+        "Sree Narayana Guru"
+      ]
+    },
+    {
+      "id": "CSAT_04",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "CSAT Quantitative Basics",
+      "topic": "Percentages, Ratios, Averages & Profit-Loss",
+      "skill_focus": "Ratio-Method Speed Calculation",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC CSAT Manual",
+      "target_chapter": "Fraction-to-percentage table, successive percentage change, weighted averages, mixture & alligation",
+      "high_yield_keywords": [
+        "Fraction Equivalents",
+        "Successive Change",
+        "Weighted Average",
+        "Alligation"
+      ]
+    },
+    {
+      "id": "SKILL_04",
+      "phase": "Phase 1: Foundation & NCERT Core (Days 1-60)",
+      "subject": "Critical Thinking & Ethics Prep",
+      "topic": "Structured Argumentation & Balanced Viewpoint Skill",
+      "skill_focus": "PESTLE & Multi-Stakeholder Framing",
+      "importance": "Phase 1: Foundation & NCERT Core (Days 1-60) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Foundation Skill Module",
+      "target_chapter": "Analyzing any UPSC issue across Political, Economic, Social, Technological, Legal, and Environmental dimensions",
+      "high_yield_keywords": [
+        "PESTLE Framework",
+        "Stakeholder Matrix",
+        "Balanced Conclusion",
+        "Evidence Citation"
+      ]
+    },
+    {
+      "id": "POL_05",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Polity",
+      "topic": "Fundamental Rights Deep Dive: Articles 12-35 & Writs",
+      "skill_focus": "Constitutional Exception Spotting",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "M. Laxmikanth - Indian Polity (Ch 7)",
+      "target_chapter": "Art 12 State, Art 13 Judicial Review, Art 19 restrictions, Art 20-22 protections, 5 Writs (Art 32 vs 226)",
+      "high_yield_keywords": [
+        "Art 32 vs 226",
+        "Habeas Corpus & Mandamus",
+        "Certiorari vs Prohibition",
+        "Art 21 Expansion"
+      ]
+    },
+    {
+      "id": "POL_06",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Polity",
+      "topic": "DPSP, Fundamental Duties & Basic Structure Amendments",
+      "skill_focus": "Amendment Procedure Differentiation",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "M. Laxmikanth (Ch 8-11)",
+      "target_chapter": "Socialistic/Gandhian/Liberal DPSPs, Art 368 simple vs special vs state-ratified majority, Minerva Mills case",
+      "high_yield_keywords": [
+        "Art 48A & 51A(g)",
+        "Art 368 Procedure",
+        "Kesavananda Bharati",
+        "Minerva Mills"
+      ]
+    },
+    {
+      "id": "POL_07",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Polity",
+      "topic": "Parliamentary System, Federalism & Centre-State Relations",
+      "skill_focus": "Federal Dispute Analysis",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "M. Laxmikanth (Ch 12-15)",
+      "target_chapter": "Legislative, administrative & financial relations, Sarkaria & Punchhi Commissions, Inter-State Council, GST Council",
+      "high_yield_keywords": [
+        "Art 263 Inter-State Council",
+        "Art 249 & 312",
+        "Sarkaria Commission",
+        "Asymmetric Federalism"
+      ]
+    },
+    {
+      "id": "POL_08",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Polity",
+      "topic": "Emergency Provisions (Articles 352, 356, 360)",
+      "skill_focus": "Comparison Matrix & Safeguards",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "M. Laxmikanth (Ch 16)",
+      "target_chapter": "National, President's Rule & Financial Emergency; 44th Amendment safeguards; S.R. Bommai judgment",
+      "high_yield_keywords": [
+        "44th Amendment Safeguards",
+        "S.R. Bommai Case",
+        "Effect on Art 19 & 20-21",
+        "Parliamentary Approval"
+      ]
+    },
+    {
+      "id": "POL_09",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Polity",
+      "topic": "Union Executive: President, Vice-President, PM & CoM",
+      "skill_focus": "Discretionary Power Differentiation",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "M. Laxmikanth (Ch 17-20)",
+      "target_chapter": "Presidential election, veto powers, Art 72 pardoning, Art 123 ordinance, PM & Council of Ministers accountability",
+      "high_yield_keywords": [
+        "Proportional Representation",
+        "Pocket Veto",
+        "Art 72 vs 161",
+        "Art 75 Collective Responsibility"
+      ]
+    },
+    {
+      "id": "POL_10",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Polity",
+      "topic": "Parliament: Sessions, Motions, Bills & Committees",
+      "skill_focus": "Parliamentary Procedure Precision",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "M. Laxmikanth (Ch 22-23)",
+      "target_chapter": "Question Hour, Zero Hour, No-Confidence vs Censure, Money vs Financial Bills, PAC, Estimates & Standing Committees",
+      "high_yield_keywords": [
+        "Art 108 Joint Sitting",
+        "Cut Motions",
+        "Consolidated vs Contingency Fund",
+        "PAC Chairmanship"
+      ]
+    },
+    {
+      "id": "POL_11",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Polity",
+      "topic": "State Executive & State Legislature (Governor & CM)",
+      "skill_focus": "Constitutional Discretion Evaluation",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "M. Laxmikanth (Ch 30-33)",
+      "target_chapter": "Governor appointment, Art 200-201 reservation of bills, Art 213 ordinance, Legislative Council creation (Art 169)",
+      "high_yield_keywords": [
+        "Art 163 Discretion",
+        "Art 200 & 201",
+        "Art 169 Vidhan Parishad",
+        "Governor Pardoning Power"
+      ]
+    },
+    {
+      "id": "POL_12",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Polity",
+      "topic": "Supreme Court, High Courts, Judicial Review & PIL",
+      "skill_focus": "Judicial Precedent Application",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "M. Laxmikanth (Ch 26-29, 34)",
+      "target_chapter": "Collegium system, original/appellate/advisory (Art 143) jurisdiction, Art 142 complete justice, Tribunals",
+      "high_yield_keywords": [
+        "Art 131 Original Jurisdiction",
+        "Art 143 Advisory",
+        "Art 142 Complete Justice",
+        "Art 323A & 323B"
+      ]
+    },
+    {
+      "id": "POL_13",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Polity",
+      "topic": "Constitutional Bodies: ECI, CAG, UPSC, Finance Commission",
+      "skill_focus": "Tenure & Removal Comparison",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "M. Laxmikanth (Ch 42-51)",
+      "target_chapter": "Election Commission, CAG (Art 148), Finance Commission (Art 280), UPSC/SPSC, NCSC/NCST/NCBC, Attorney General",
+      "high_yield_keywords": [
+        "Art 324 ECI",
+        "Art 148 CAG",
+        "Art 280 Finance Commission",
+        "Art 76 Attorney General"
+      ]
+    },
+    {
+      "id": "POL_14",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Polity",
+      "topic": "Non-Constitutional Bodies: NITI Aayog, NHRC, Lokpal, CBI",
+      "skill_focus": "Statutory vs Executive Body Distinction",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "M. Laxmikanth (Ch 52-62)",
+      "target_chapter": "NHRC, Central Vigilance Commission, CBI (DSPE Act), Lokpal & Lokayuktas Act, Information Commission (RTI)",
+      "high_yield_keywords": [
+        "Statutory vs Constitutional",
+        "Lokpal Jurisdiction",
+        "RTI Section 8",
+        "CVC Composition"
+      ]
+    },
+    {
+      "id": "POL_15",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Polity",
+      "topic": "Elections, Anti-Defection Law & Special Provisions",
+      "skill_focus": "Electoral & Anti-Defection Case Analysis",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "M. Laxmikanth (Ch 63-75)",
+      "target_chapter": "RPA 1950 & 1951, Tenth Schedule (52nd & 91st Amendments), Art 371 special state provisions, Official Languages",
+      "high_yield_keywords": [
+        "Tenth Schedule Merger Rule",
+        "RPA 1951 Disqualifications",
+        "Eighth Schedule",
+        "Art 371"
+      ]
+    },
+    {
+      "id": "SKILL_05",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Prelims Strategy Skill",
+      "topic": "Polity Statement-Elimination & Constitutional Traps",
+      "skill_focus": "UPSC Trap Detection Skill",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Polity PYQ Analysis (2013-2024)",
+      "target_chapter": "Mastering 'Constitution mentions vs Statute defines', 'Fixed tenure vs Pleasure of President', and discretionary traps",
+      "high_yield_keywords": [
+        "Defined in Constitution Trap",
+        "Pleasure Doctrine",
+        "Majority Types",
+        "PYQ Patterns"
+      ]
+    },
+    {
+      "id": "HIS_08",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Modern Indian History",
+      "topic": "Early Nationalism, INC 1885 & Moderates vs Extremists",
+      "skill_focus": "Ideological Comparison Skill",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Spectrum - A Brief History of Modern India",
+      "target_chapter": "Pre-Congress associations, Safety Valve debate, Drain Theory, Surat Split 1907, Swadeshi & Boycott Movement",
+      "high_yield_keywords": [
+        "Dadabhai Naoroji",
+        "Swadeshi Movement 1905",
+        "Surat Split 1907",
+        "Morley-Minto 1909"
+      ]
+    },
+    {
+      "id": "HIS_09",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Modern Indian History",
+      "topic": "Revolutionary Extremism, Home Rule & Lucknow Pact",
+      "skill_focus": "Chronological Sequencing Skill",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Spectrum - Modern India",
+      "target_chapter": "Anushilan Samiti, Ghadar Party, Komagata Maru, Tilak & Annie Besant Home Rule Leagues, Lucknow Pact 1916",
+      "high_yield_keywords": [
+        "Ghadar Movement",
+        "Home Rule League",
+        "Lucknow Pact 1916",
+        "Montagu Statement 1917"
+      ]
+    },
+    {
+      "id": "HIS_10",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Modern Indian History",
+      "topic": "Gandhian Arrival: Champaran, Kheda, Rowlatt & NCM",
+      "skill_focus": "Mass Mobilization Analysis",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Spectrum - Modern India",
+      "target_chapter": "South Africa Satyagraha, Champaran/Ahmedabad/Kheda, Rowlatt Satyagraha, Jallianwala Bagh, Khilafat & Non-Cooperation",
+      "high_yield_keywords": [
+        "Tinkathia System",
+        "Rowlatt Act",
+        "Chauri Chaura 1922",
+        "Swarajists vs No-Changers"
+      ]
+    },
+    {
+      "id": "HIS_11",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Modern Indian History",
+      "topic": "Simon Commission, Civil Disobedience & Round Table Conferences",
+      "skill_focus": "Constitutional Negotiation Analysis",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Spectrum - Modern India",
+      "target_chapter": "Simon Commission, Nehru Report 1928, Lahore Purna Swaraj 1929, Dandi March, Gandhi-Irwin Pact, Poona Pact 1932",
+      "high_yield_keywords": [
+        "Nehru Report",
+        "Dandi March",
+        "Karachi Session 1931",
+        "Communal Award & Poona Pact"
+      ]
+    },
+    {
+      "id": "HIS_12",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Modern Indian History",
+      "topic": "GoI Act 1935, Congress Ministries, Quit India & INA",
+      "skill_focus": "Constitutional & Revolutionary Integration",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Spectrum - Modern India",
+      "target_chapter": "GoI Act 1935 Federal features, August Offer, Cripps Mission, Quit India 1942, Subhas Chandra Bose & INA",
+      "high_yield_keywords": [
+        "GoI Act 1935",
+        "Cripps Mission",
+        "Do or Die 1942",
+        "Azad Hind Fauj"
+      ]
+    },
+    {
+      "id": "HIS_13",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Modern Indian History",
+      "topic": "Cabinet Mission, Mountbatten Plan, Partition & Integration",
+      "skill_focus": "Final Transfer-of-Power Sequencing",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Spectrum - Modern India",
+      "target_chapter": "RIN Mutiny, Cabinet Mission 1946, Direct Action Day, Indian Independence Act 1947, Princely States integration",
+      "high_yield_keywords": [
+        "Cabinet Mission Plan",
+        "Interim Government",
+        "Mountbatten Plan",
+        "Sardar Patel"
+      ]
+    },
+    {
+      "id": "HIS_14",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Modern Indian History",
+      "topic": "Peasant, Tribal, Working Class Movements & Press Acts",
+      "skill_focus": "Movement-Leader-Region Matching",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Spectrum - Modern India (Appendices & Thematic Chapters)",
+      "target_chapter": "Indigo Revolt, Pabna, Deccan Riots, Santhal/Munda/Rampa rebellions, AITUC, Vernacular Press Act, Ilbert Bill",
+      "high_yield_keywords": [
+        "Santhal Hul",
+        "Birsa Munda Ulgulan",
+        "Vernacular Press Act",
+        "Factory Acts"
+      ]
+    },
+    {
+      "id": "HIS_15",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Modern Indian History",
+      "topic": "Constitutional Milestones & Education Committees (1773-1947)",
+      "skill_focus": "Act-by-Act Evolution Matrix",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Spectrum - Modern India",
+      "target_chapter": "Regulating Act 1773, Charter Acts (1813/1833/1853), Macaulay Minute, Wood's Despatch, Hunter, Sadler & Wardha Scheme",
+      "high_yield_keywords": [
+        "Charter Act 1833",
+        "Wood's Despatch 1854",
+        "Dyarchy 1919",
+        "Nai Talim"
+      ]
+    },
+    {
+      "id": "GEO_09",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Physical Geography",
+      "topic": "Geomorphic Landforms: Fluvial, Karst, Glacial & Aeolian",
+      "skill_focus": "Landform Recognition & Process Skill",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "GC Leong Certificate Physical & Human Geography",
+      "target_chapter": "Meanders, ox-bow lakes, sinkholes/stalactites, cirques/moraines, barkhans/loess, coastal landforms",
+      "high_yield_keywords": [
+        "Erosional vs Depositional",
+        "Karst Topography",
+        "Drumlins & Eskers",
+        "Barkhans"
+      ]
+    },
+    {
+      "id": "GEO_10",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Climatology",
+      "topic": "Cyclones, Fronts, Thunderstorms & World Climate Types",
+      "skill_focus": "Climatic Graph & Biome Matching",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "GC Leong (Part II - World Climates)",
+      "target_chapter": "Tropical vs Temperate cyclones, Equatorial, Savannah, Mediterranean, Steppe, Laurentian & Tundra climates",
+      "high_yield_keywords": [
+        "Tropical vs Temperate Cyclone",
+        "Mediterranean Winter Rain",
+        "Taiga",
+        "Frontogenesis"
+      ]
+    },
+    {
+      "id": "GEO_11",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian & World Geography",
+      "topic": "Mineral, Energy Resources & Industrial Locations",
+      "skill_focus": "Economic Geography Mapping Skill",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 12 India: People and Economy / Majid Husain",
+      "target_chapter": "Coal, iron ore, bauxite, lithium, petroleum basins, rare earths, industrial corridors & Weber's location factors",
+      "high_yield_keywords": [
+        "Gondwana Coal",
+        "Dharwar Iron Belt",
+        "Lithium Triangle",
+        "Industrial Corridors"
+      ]
+    },
+    {
+      "id": "GEO_12",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Human & Economic Geography",
+      "topic": "Demographics, Migration, Urbanization & Transport",
+      "skill_focus": "Census & Map Trend Interpretation",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 12 Fundamentals of Human Geography",
+      "target_chapter": "Demographic transition theory, Census 2011 indicators, Golden Quadrilateral, Inland Waterways, Dedicated Freight Corridors",
+      "high_yield_keywords": [
+        "Demographic Dividend",
+        "Total Fertility Rate",
+        "National Waterways",
+        "Smart Cities"
+      ]
+    },
+    {
+      "id": "ENV_04",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity Hotspots, IUCN Red List & Protected Areas",
+      "skill_focus": "Species-Habitat-Protected Area Linking",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Shankar IAS Environment (Ch 9-14)",
+      "target_chapter": "4 Indian hotspots, National Parks vs Wildlife Sanctuaries vs Biosphere Reserves vs Conservation Reserves, Ramsar sites",
+      "high_yield_keywords": [
+        "Myers Hotspot Criteria",
+        "MAB Biosphere Reserves",
+        "IUCN Categories",
+        "Ramsar & Montreux"
+      ]
+    },
+    {
+      "id": "ENV_05",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Environment & Ecology",
+      "topic": "Indian Forest Types & Major Environmental Legislation",
+      "skill_focus": "Statutory Clause Differentiation",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "India State of Forest Report (ISFR) & Shankar IAS",
+      "target_chapter": "IFA 1927, WPA 1972 (2022 Amendment), Forest Conservation Act 1980 (2023 Amendment), EPA 1986, FRA 2006, NGT Act",
+      "high_yield_keywords": [
+        "WPA 2022 Schedules",
+        "Van Sanrakshan 2023",
+        "NGT Jurisdiction",
+        "Coastal Regulation Zone"
+      ]
+    },
+    {
+      "id": "ENV_06",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Environment & Ecology",
+      "topic": "Air, Water, Plastic, E-Waste & Noise Pollution Rules",
+      "skill_focus": "Pollutant-Source-Health Matrix",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Shankar IAS / CPCB Guidelines",
+      "target_chapter": "PM2.5/PM10, National AQI (8 pollutants), Acid rain, Photochemical smog, Fly ash, Extended Producer Responsibility (EPR)",
+      "high_yield_keywords": [
+        "AQI 8 Pollutants",
+        "EPR Rules",
+        "Basel & Stockholm",
+        "Bioremediation"
+      ]
+    },
+    {
+      "id": "ENV_07",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Environment & Ecology",
+      "topic": "Climate Change, UNFCCC COPs, Carbon Markets & India NDCs",
+      "skill_focus": "Global Treaty & Target Tracking",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Shankar IAS / Current Affairs",
+      "target_chapter": "Greenhouse gases & GWP, Paris Agreement Art 6, COP28/29/30 outcomes, Loss & Damage Fund, India's Panchamrit & Net Zero 2070",
+      "high_yield_keywords": [
+        "CBDR-RC",
+        "Carbon Border Adjustment",
+        "Green Credit Program",
+        "Panchamrit Targets"
+      ]
+    },
+    {
+      "id": "ENV_08",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Environment & Ecology",
+      "topic": "International Environmental Conventions & Wildlife Bodies",
+      "skill_focus": "Treaty-Protocol-India Status Matrix",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Shankar IAS (Ch 25-28)",
+      "target_chapter": "CBD (Cartagena & Nagoya), CITES, CMS (Bonn), UNCCD, Minamata, Montreal & Kigali Amendment, IUCN, TRAFFIC, IBWL/NTCA",
+      "high_yield_keywords": [
+        "Nagoya & Cartagena",
+        "Kigali HFC Phase-down",
+        "Project Tiger & NTCA",
+        "International Big Cat Alliance"
+      ]
+    },
+    {
+      "id": "ENV_09",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Environment & Ecology",
+      "topic": "Environmental Impact Assessment (EIA) & Sustainable Practices",
+      "skill_focus": "Policy Appraisal & Case Analysis",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "MoEFCC EIA Notification",
+      "target_chapter": "EIA steps (Screening, Scoping, Public Hearing, Appraisal), Carrying Capacity, Green GDP, Circular Economy",
+      "high_yield_keywords": [
+        "EIA 4 Stages",
+        "Category A vs B",
+        "Carrying Capacity",
+        "Circular Economy"
+      ]
+    },
+    {
+      "id": "GEO_13",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "World Mapping",
+      "topic": "Crucial World Regions: West Asia, Indo-Pacific, Europe & Africa",
+      "skill_focus": "Geopolitical & Chokepoint Map Skill",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Oxford School Atlas / Current Affairs",
+      "target_chapter": "Straits (Hormuz, Malacca, Bab-el-Mandeb, Bosporus), Red Sea, South China Sea, African Rift & Arctic routes",
+      "high_yield_keywords": [
+        "Chokepoints",
+        "Bordering Countries",
+        "Black & Caspian Seas",
+        "Coral Triangle"
+      ]
+    },
+    {
+      "id": "SKILL_06",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Prelims Strategy Skill",
+      "topic": "Environment Species & Protected Area Elimination Drills",
+      "skill_focus": "Habitat-Region Cross-Checking",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Environment PYQ Analysis (2013-2024)",
+      "target_chapter": "Eliminating fake endemic claims, matching Tiger Reserves/Ramsar Wetlands with rivers and states",
+      "high_yield_keywords": [
+        "River-Park Matching",
+        "Endemic Species Traps",
+        "Act-Authority Mapping",
+        "Wetland Pairs"
+      ]
+    },
+    {
+      "id": "ECO_06",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Economy",
+      "topic": "Monetary Policy, RBI Tools, Inflation & MPC Framework",
+      "skill_focus": "Macroeconomic Cause-Effect Tracing",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Vivek Singh / Ramesh Singh",
+      "target_chapter": "CPI vs WPI, Headline vs Core inflation, MPC 4%+-2%, SDF, MSF, Repo, OMO, Quantitative Tightening",
+      "high_yield_keywords": [
+        "MPC Mandate",
+        "Standing Deposit Facility",
+        "Cost-Push vs Demand-Pull",
+        "OMO & MSS"
+      ]
+    },
+    {
+      "id": "ECO_07",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Economy",
+      "topic": "Banking Reforms, NPAs, Basel III, NBFCs & Digital Payments",
+      "skill_focus": "Financial Regulation Analysis",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Vivek Singh / RBI Reports",
+      "target_chapter": "Scheduled Commercial Banks, NARCL, IBC 2016, Capital Adequacy Ratio, Priority Sector Lending, UPI & CBDC (e-Rupee)",
+      "high_yield_keywords": [
+        "IBC 2016",
+        "Basel III Norms",
+        "PSL Targets",
+        "Digital Rupee CBDC"
+      ]
+    },
+    {
+      "id": "ECO_08",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Economy",
+      "topic": "Fiscal Policy, FRBM Act, GST & Finance Commission Transfers",
+      "skill_focus": "Fiscal Sustainability Evaluation",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Vivek Singh / Economic Survey",
+      "target_chapter": "FRBM targets, Fiscal glide path, GST Council structure, Vertical & Horizontal devolution criteria (15th/16th FC)",
+      "high_yield_keywords": [
+        "FRBM Escape Clause",
+        "GST Compensation",
+        "16th Finance Commission",
+        "Primary Deficit"
+      ]
+    },
+    {
+      "id": "ECO_09",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Economy",
+      "topic": "Capital Markets, SEBI, Bonds, Derivatives & Crypto/FinTech",
+      "skill_focus": "Financial Instrument Differentiation",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Vivek Singh / SEBI Primer",
+      "target_chapter": "Primary vs Secondary market, Equity vs Debt, G-Secs, T-Bills, Sovereign Green Bonds, REITs, InvITs, Angel Tax",
+      "high_yield_keywords": [
+        "G-Secs & T-Bills",
+        "Yield Curve Inversion",
+        "REITs & InvITs",
+        "Sovereign Green Bonds"
+      ]
+    },
+    {
+      "id": "ECO_10",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Economy",
+      "topic": "External Sector: Exchange Rate, NEER/REER, WTO & FTAs",
+      "skill_focus": "Currency & Trade Impact Analysis",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Vivek Singh / Ramesh Singh",
+      "target_chapter": "NEER vs REER, Currency depreciation vs devaluation, WTO Amber/Blue/Green Box subsidies, CEPA/FTA trends",
+      "high_yield_keywords": [
+        "NEER vs REER",
+        "WTO Peace Clause",
+        "Convertibility",
+        "FEMA vs PMLA"
+      ]
+    },
+    {
+      "id": "ECO_11",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Economy",
+      "topic": "Agriculture Economics: MSP, PDS, Subsidies & Food Processing",
+      "skill_focus": "Agri-Policy Evaluation Skill",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Economic Survey / Vivek Singh",
+      "target_chapter": "CACP cost concepts (A2, A2+FL, C2), PM-KISAN, e-NAM, FCI buffer stocks, Nutrient Based Subsidy, Micro-irrigation",
+      "high_yield_keywords": [
+        "A2+FL vs C2",
+        "NBS Fertilizer Policy",
+        "NFSA 2013",
+        "PMKSY"
+      ]
+    },
+    {
+      "id": "ECO_12",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Economy",
+      "topic": "Infrastructure, Energy Transition,PLI Schemes & Manufacturing",
+      "skill_focus": "Industrial Policy Assessment",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Economic Survey / NITI Aayog",
+      "target_chapter": "PPP models (BOT, HAM, EPC), PM Gati Shakti, National Logistics Policy, PLI sectors, Green Hydrogen Mission",
+      "high_yield_keywords": [
+        "HAM vs BOT",
+        "PM Gati Shakti",
+        "PLI Scheme",
+        "Green Hydrogen"
+      ]
+    },
+    {
+      "id": "ECO_13",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Economy",
+      "topic": "International Financial Institutions: IMF, World Bank, ADB, AIIB",
+      "skill_focus": "Global Governance Institution Mapping",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Ramesh Singh / Current Affairs",
+      "target_chapter": "IMF SDR & Quotas, World Bank 5 arms (IBRD/IDA/IFC/MIGA/ICSID), NDB (BRICS), AIIB, FATF Grey/Black list",
+      "high_yield_keywords": [
+        "IMF SDR Basket",
+        "IDA Concessional Loans",
+        "FATF",
+        "G20 MDB Reforms"
+      ]
+    },
+    {
+      "id": "ECO_14",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Economy",
+      "topic": "Union Budget & Economic Survey Synthesis Skill",
+      "skill_focus": "Budget Document & Trend Reading",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Latest Union Budget & Economic Survey Highlights",
+      "target_chapter": "Reading Fiscal Deficit trends, Capex multiplier, Tax-to-GDP ratio, Social sector allocation & GDP projections",
+      "high_yield_keywords": [
+        "Capex Multiplier",
+        "Tax Buoyancy",
+        "Revenue Receipts",
+        "Economic Survey Themes"
+      ]
+    },
+    {
+      "id": "SKILL_07",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Data & Graph Skill",
+      "topic": "Economic Chart Reading & Prelims Assumption Busting",
+      "skill_focus": "Trend-Line Verification Skill",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Economy PYQs (2015-2024)",
+      "target_chapter": "Solving 'steadily increased in last 5 years' UPSC Prelims questions by checking structural macro realities",
+      "high_yield_keywords": [
+        "Steadily Increased Trap",
+        "Policy Direction Checks",
+        "Bond Yield vs Price",
+        "Inflation Impact"
+      ]
+    },
+    {
+      "id": "SCI_04",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Science & Technology",
+      "topic": "Space Technology: Orbits, Launch Vehicles & ISRO Missions",
+      "skill_focus": "Technical Parameter Differentiation",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "ISRO Updates / The Hindu S&T",
+      "target_chapter": "LEO/MEO/GEO/SSO orbits, PSLV vs GSLV Mk-III (LVM3) vs SSLV, Cryogenic engines, Aditya-L1, Gaganyaan, NavIC",
+      "high_yield_keywords": [
+        "Lagrange Points",
+        "Cryogenic vs Semi-Cryogenic",
+        "Sun-Synchronous Orbit",
+        "NavIC"
+      ]
+    },
+    {
+      "id": "SCI_05",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Science & Technology",
+      "topic": "Biotechnology: Gene Editing, Stem Cells & Synthetic Biology",
+      "skill_focus": "Bio-Tech Ethical & Technical Analysis",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 12 Biotech / Current Affairs",
+      "target_chapter": "Recombinant DNA, CRISPR-Cas9, CAR-T therapy, mRNA vs viral vector vaccines, GM crops (DMH-11, Bt Cotton)",
+      "high_yield_keywords": [
+        "CRISPR-Cas9",
+        "CAR-T Cell Therapy",
+        "GM Mustard DMH-11",
+        "Genome India Project"
+      ]
+    },
+    {
+      "id": "SCI_06",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Science & Technology",
+      "topic": "IT, AI, Quantum Computing, 5G/6G & Cybersecurity",
+      "skill_focus": "Emerging Tech Governance Framing",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "MeitY Reports / Current Affairs",
+      "target_chapter": "LLMs & Generative AI, Deepfakes, Quantum bits & QKD, Web 3.0, Blockchain, Digital Public Infrastructure (DPI)",
+      "high_yield_keywords": [
+        "Quantum Key Distribution",
+        "DPI & India Stack",
+        "Zero-Trust Security",
+        "AI Regulation"
+      ]
+    },
+    {
+      "id": "SCI_07",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Science & Technology",
+      "topic": "Defense Technology, Missiles, Submarines & Nuclear Program",
+      "skill_focus": "Platform-Capability Classification",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "DRDO / PIB Releases",
+      "target_chapter": "IGMDP missiles, Ballistic vs Cruise (BrahMos), Nuclear triad, Arihant class, S-400, India's 3-Stage Nuclear Program",
+      "high_yield_keywords": [
+        "Ballistic vs Cruise",
+        "3-Stage Nuclear Program",
+        "Thorium Cycle",
+        "INS Arihant"
+      ]
+    },
+    {
+      "id": "SCI_08",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Science & Technology",
+      "topic": "IPR, Patents, Traditional Knowledge & Nobel/Recent Breakthroughs",
+      "skill_focus": "IP Law & Innovation Analysis",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "WIPO / Indian Patents Act",
+      "target_chapter": "Patents vs Copyright vs GI Tags, Evergreening (Section 3(d)), Compulsory Licensing, TKDL, recent Nobel discoveries",
+      "high_yield_keywords": [
+        "Section 3(d) Evergreening",
+        "Compulsory License",
+        "GI Tag",
+        "TRIPS Flexibility"
+      ]
+    },
+    {
+      "id": "ART_03",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Art & Culture",
+      "topic": "Indian Paintings, Handicrafts, Theatre & Puppetry",
+      "skill_focus": "Regional Tradition Classification",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Nitin Singhania / CCRT",
+      "target_chapter": "Madhubani, Warli, Pattachitra, Kalamkari, Bhavai/Yakshagana/Kutiyattam, String/Shadow/Glove puppets",
+      "high_yield_keywords": [
+        "UNESCO Intangible Heritage",
+        "Koodiyattam",
+        "Pattachitra",
+        "Kalamkari"
+      ]
+    },
+    {
+      "id": "ART_04",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Art & Culture",
+      "topic": "Literature, Philosophical Schools (Shad-Darshana) & Coins",
+      "skill_focus": "Philosophical School Comparison",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Nitin Singhania / Ancient Texts",
+      "target_chapter": "Vedas, Upanishads, Sangam literature, 6 Orthodox schools (Samkhya, Yoga, Nyaya, Vaisheshika, Mimamsa, Vedanta), Charvaka",
+      "high_yield_keywords": [
+        "Advaita vs Vishishtadvaita",
+        "Sangam Tolkappiyam",
+        "Charvaka Materialism",
+        "Numismatics"
+      ]
+    },
+    {
+      "id": "ART_05",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Indian Art & Culture",
+      "topic": "UNESCO World Heritage Sites & Cultural Institutions in India",
+      "skill_focus": "Heritage-Location-Criteria Mapping",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UNESCO / Ministry of Culture",
+      "target_chapter": "Tangible Cultural/Natural/Mixed sites (Dholavira, Hoysala, Moidams, Western Ghats), ASI, INTACH",
+      "high_yield_keywords": [
+        "43+ UNESCO Sites",
+        "Mixed Site Khangchendzonga",
+        "Moidams",
+        "Ramappa Temple"
+      ]
+    },
+    {
+      "id": "CSAT_05",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "CSAT Quantitative Aptitude",
+      "topic": "Number Theory, Factorials, Permutations & Combinations",
+      "skill_focus": "Counting & Case-Split Method",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC CSAT Previous Papers (2020-2024)",
+      "target_chapter": "Fundamental counting principle, nPr vs nCr, circular permutations, distribution, digit-sum problems",
+      "high_yield_keywords": [
+        "nCr Identities",
+        "Case Enumeration",
+        "No Repetition vs Repetition",
+        "Parity Checks"
+      ]
+    },
+    {
+      "id": "CSAT_06",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "CSAT Quantitative Aptitude",
+      "topic": "Probability, Time-Work-Pipes & Time-Speed-Distance",
+      "skill_focus": "Equation-Free Ratio Solving",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC CSAT Manual",
+      "target_chapter": "Conditional probability basics, relative speed, circular track meetings, work efficiency ratios",
+      "high_yield_keywords": [
+        "Relative Speed",
+        "Circular Track",
+        "Efficiency Ratio",
+        "Complementary Probability"
+      ]
+    },
+    {
+      "id": "CSAT_07",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "CSAT Data Interpretation",
+      "topic": "Data Sufficiency, Charts, Tables & Venn Diagrams",
+      "skill_focus": "Sufficiency Elimination Logic",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC CSAT Previous Papers",
+      "target_chapter": "Statement-I & II sufficiency traps (avoiding solving unnecessarily), multi-variable Venn diagrams, pie/bar graphs",
+      "high_yield_keywords": [
+        "Data Sufficiency Traps",
+        "Minimum/Maximum Overlap",
+        "Percentage Point vs %",
+        "Approximation"
+      ]
+    },
+    {
+      "id": "CSAT_08",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "CSAT Comprehension & Logic",
+      "topic": "Inference, Corollary, Assumption & Critical Reasoning",
+      "skill_focus": "Option Elimination Precision",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC CSAT Comprehension PYQs",
+      "target_chapter": "Distinguishing valid logical corollary from out-of-scope extrapolation; ethical & policy passage interpretation",
+      "high_yield_keywords": [
+        "Out-of-Scope Elimination",
+        "Author Intent",
+        "Necessary Assumption",
+        "Logical Inference"
+      ]
+    },
+    {
+      "id": "SKILL_08",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Prelims Exam Craft",
+      "topic": "CSAT 2-Hour Time Management & 33%+ Guarantee Strategy",
+      "skill_focus": "Question Selection & Skip Discipline",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "CSAT Mock Analysis",
+      "target_chapter": "Round-1/Round-2 selection strategy, avoiding time-sink quant questions, balancing RCs and quant safely",
+      "high_yield_keywords": [
+        "Round-1 Easy Picks",
+        "66+ Score Buffer",
+        "Time Budgeting",
+        "Skip Discipline"
+      ]
+    },
+    {
+      "id": "SKILL_09",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Prelims Exam Craft",
+      "topic": "GS Paper-1 Elimination Techniques & Intelligent Guessing",
+      "skill_focus": "Risk-Reward Calibration (-0.66)",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC GS Prelims PYQs",
+      "target_chapter": "Pair-based ('How many pairs are correctly matched?') probability math, extreme-statement detection, scientific plausibility",
+      "high_yield_keywords": [
+        "Only One/Two Pairs Math",
+        "Attempt Count Optimization",
+        "Extreme Word Red Flags",
+        "Anchor Elimination"
+      ]
+    },
+    {
+      "id": "POL_16",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Governance & Social Justice",
+      "topic": "Citizen Charters, E-Governance, Sevottam & Social Audit",
+      "skill_focus": "Governance Reform Evaluation",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "2nd ARC Reports / M. Laxmikanth",
+      "target_chapter": "Good Governance pillars, RTI Act 2005, Citizen Charters, DBT, JAM Trinity, Meghalaya Social Audit model",
+      "high_yield_keywords": [
+        "2nd ARC",
+        "Sevottam Model",
+        "Social Audit",
+        "Digital Governance"
+      ]
+    },
+    {
+      "id": "ECO_15",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Current Economy & Schemes",
+      "topic": "Flagship Welfare Schemes: Health, Education, Rural & Women",
+      "skill_focus": "Scheme-Ministry-Beneficiary Structuring",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "PIB / India Year Book",
+      "target_chapter": "Ayushman Bharat, NEP 2020, MGNREGA, PM Awas, Jal Jeevan Mission, Lakhpati Didi, PM Vishwakarma",
+      "high_yield_keywords": [
+        "Ministry Mapping",
+        "Funding Pattern (CSS/CS)",
+        "Outcome Targets",
+        "NEP 5+3+3+4"
+      ]
+    },
+    {
+      "id": "GEO_14",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Environment & Geography Integration",
+      "topic": "Protected Areas, Rivers & National Parks of India Map Drill",
+      "skill_focus": "State-River-Reserve Triangulation",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Atlas + MoEFCC",
+      "target_chapter": "Mapping 55+ Tiger Reserves, Biosphere Reserves, Major Dams and Inter-State River Disputes across India",
+      "high_yield_keywords": [
+        "55+ Tiger Reserves",
+        "Inter-State Water Tribunals",
+        "Biosphere Reserves",
+        "Ramsar Density"
+      ]
+    },
+    {
+      "id": "SKILL_10",
+      "phase": "Phase 2: Standard Books & Prelims Depth (Days 61-150)",
+      "subject": "Revision & Recall Skill",
+      "topic": "Prelims Error-Log Creation & Mistake Auditing",
+      "skill_focus": "Root-Cause Mistake Categorization",
+      "importance": "Phase 2: Standard Books & Prelims Depth (Days 61-150) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Test Performance Analytics",
+      "target_chapter": "Categorizing wrong MCQs into Conceptual Gap, Misreading Question, Over-thinking, or Recall Failure",
+      "high_yield_keywords": [
+        "Error Notebook",
+        "Misread-NOT Trap",
+        "Accuracy Ratio",
+        "Targeted Revision"
+      ]
+    },
+    {
+      "id": "GS1_01",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-1 (Culture & History)",
+      "topic": "Mauryan, Gupta & Chola Art, Architecture & Literature Synthesis",
+      "skill_focus": "Mains Descriptive Structuring (150w)",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Nitin Singhania / Mains PYQs",
+      "target_chapter": "Answering analytical culture questions using labeled architectural sketches, dynasty timelines & cultural continuity",
+      "high_yield_keywords": [
+        "Line Diagrams",
+        "Continuity & Change",
+        "Dynastic Patronage",
+        "150-Word Timing"
+      ]
+    },
+    {
+      "id": "GS1_02",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-1 (Modern History)",
+      "topic": "1857 to 1947: Ideological Streams & Subaltern Perspectives",
+      "skill_focus": "Historiographical Balance Skill",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Bipan Chandra / Spectrum",
+      "target_chapter": "Analyzing roles of women, tribals, workers, revolutionaries, Gandhi, Ambedkar, Nehru & Bose in freedom struggle",
+      "high_yield_keywords": [
+        "Multi-Dimensional Intro",
+        "Subaltern Voices",
+        "Ideological Debate",
+        "250-Word Structure"
+      ]
+    },
+    {
+      "id": "GS1_03",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-1 (Post-Independence)",
+      "topic": "Integration of States, Linguistic Reorganization & Green Revolution",
+      "skill_focus": "Historical-to-Contemporary Linking",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Bipan Chandra - India Since Independence",
+      "target_chapter": "Princely states accession, States Reorganization Act 1956, 1962/1965/1971 wars, Green & White Revolutions, Emergency 1975",
+      "high_yield_keywords": [
+        "Instrument of Accession",
+        "Fazl Ali Commission",
+        "Operation Flood",
+        "1971 Liberation"
+      ]
+    },
+    {
+      "id": "GS1_04",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-1 (World History)",
+      "topic": "Industrial Revolution, World Wars, Decolonization & Cold War",
+      "skill_focus": "Global Cause-Effect Essay Writing",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Arjun Dev / Norman Lowe",
+      "target_chapter": "Industrialization, Imperialism, WWI & Treaty of Versailles, Rise of Fascism, WWII, Cold War & Fall of USSR",
+      "high_yield_keywords": [
+        "Versailles Flaws",
+        "Decolonization",
+        "NAM",
+        "Bipolar to Multipolar"
+      ]
+    },
+    {
+      "id": "GS1_05",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-1 (Indian Society)",
+      "topic": "Salient Features of Indian Society, Diversity & Unity",
+      "skill_focus": "Sociological Evidence & Data Framing",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT Class 12 Indian Society / Ram Ahuja",
+      "target_chapter": "Caste, kinship, linguistic & religious diversity, assimilation vs integration, Sanskritization & regionalism",
+      "high_yield_keywords": [
+        "Unity in Diversity",
+        "Caste Dynamics",
+        "Regionalism",
+        "Constitutional Morality"
+      ]
+    },
+    {
+      "id": "GS1_06",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-1 (Indian Society)",
+      "topic": "Role of Women, Women's Organizations & Empowerment Issues",
+      "skill_focus": "Gender-Lens Policy Analysis",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Mains GS-1 PYQs / NITI Reports",
+      "target_chapter": "Female labour force participation (FLFPR), SHGs, Care economy, Women's Reservation Act (Nari Shakti Vandan), safety",
+      "high_yield_keywords": [
+        "FLFPR Gap",
+        "Care Economy",
+        "106th Amendment",
+        "SHG Empowerment"
+      ]
+    },
+    {
+      "id": "GS1_07",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-1 (Indian Society)",
+      "topic": "Urbanization, Population Dynamics, Poverty & Globalization",
+      "skill_focus": "Problem-Solution Matrix Writing",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT / Census & UN Reports",
+      "target_chapter": "Slums, urban heat islands, peri-urban sprawl, aging demographic shift, globalization's impact on youth & elderly",
+      "high_yield_keywords": [
+        "Urban Heat Island",
+        "Transit-Oriented Dev",
+        "Silver Economy",
+        "Cultural Homogenization"
+      ]
+    },
+    {
+      "id": "GS1_08",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-1 (Indian Society)",
+      "topic": "Communalism, Secularism & Social Empowerment (SC/ST/OBC)",
+      "skill_focus": "Balanced Constitutional Reasoning",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT / Mains GS-1 PYQs",
+      "target_chapter": "Indian vs Western secularism, roots of communalism, affirmative action, tribal Panchsheel & forest rights integration",
+      "high_yield_keywords": [
+        "Principled Distance",
+        "Nehru Tribal Panchsheel",
+        "Social Harmony",
+        "Inclusive Institutions"
+      ]
+    },
+    {
+      "id": "GS1_09",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-1 (Geography)",
+      "topic": "Distribution of Key Natural Resources & Industrial Shifts",
+      "skill_focus": "World-India Map Drawing in 30 Seconds",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT / Majid Husain",
+      "target_chapter": "Critical minerals, water stress, agro-climatic zones, shift of sugar/textile/IT industries across India & world",
+      "high_yield_keywords": [
+        "30-Second India Map",
+        "Critical Minerals",
+        "Footloose Industries",
+        "Water Stress"
+      ]
+    },
+    {
+      "id": "GS1_10",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-1 (Geography)",
+      "topic": "Geophysical Phenomena: Earthquakes, Tsunamis, Glaciers & Monsoon Shifts",
+      "skill_focus": "Scientific Diagram Integration",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "GC Leong / IPCC Reports",
+      "target_chapter": "Himalayan seismicity, GLOFs (Glacial Lake Outburst Floods), El Nino impact on Indian monsoon, Arctic amplification",
+      "high_yield_keywords": [
+        "GLOFs",
+        "Cryosphere Melting",
+        "Himalayan Tectonics",
+        "Urban Flooding"
+      ]
+    },
+    {
+      "id": "SKILL_11",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains Writing Skill",
+      "topic": "7-Minute 150-Word & 10-Minute 250-Word Answer Mechanics",
+      "skill_focus": "Timed Mains Writing Sprint",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Mains Answer Writing Workshop",
+      "target_chapter": "Crafting 2-line crisp introductions (data/definition/context), bulleted subheadings, flowcharts & forward-looking conclusions",
+      "high_yield_keywords": [
+        "2-Line Intro",
+        "Sub-Headings",
+        "Hub-and-Spoke Diagram",
+        "SDG/Constitutional Conclusion"
+      ]
+    },
+    {
+      "id": "SKILL_12",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains Writing Skill",
+      "topic": "Decoding UPSC Directive Words (Critically Analyze, Elucidate, Discuss)",
+      "skill_focus": "Question Demand Decoding",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC Mains Question Analysis",
+      "target_chapter": "Exact structural differences between 'Discuss', 'Critically Examine', 'Comment', 'Evaluate', and 'Substantiate'",
+      "high_yield_keywords": [
+        "Critically Examine = Pros+Cons",
+        "Elucidate = Simplify",
+        "Substantiate = Proof",
+        "Micro-Parts"
+      ]
+    },
+    {
+      "id": "GS2_01",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-2 (Polity)",
+      "topic": "Constitutionalism, Separation of Powers & Checks and Balances",
+      "skill_focus": "Supreme Court Judgment Citation",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "M. Laxmikanth / Current Affairs",
+      "target_chapter": "Judicial activism vs overreach, tribunalization, collegium vs NJAC debate, Governor-CM friction & cooperative federalism",
+      "high_yield_keywords": [
+        "Checks & Balances",
+        "Judicial Restraint",
+        "Federal Friction",
+        "NJAC Debate"
+      ]
+    },
+    {
+      "id": "GS2_02",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-2 (Polity)",
+      "topic": "Parliamentary Functioning, Anti-Defection & Electoral Reforms",
+      "skill_focus": "Reform-Oriented Solution Drafting",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Law Commission Reports / ADR Data",
+      "target_chapter": "Declining parliamentary sittings, criminalization of politics, simultaneous elections (ONOE), electoral bonds verdict",
+      "high_yield_keywords": [
+        "Declining Sittings",
+        "ONOE Committee",
+        "Tenth Schedule Reform",
+        "Internal Party Democracy"
+      ]
+    },
+    {
+      "id": "GS2_03",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-2 (Polity)",
+      "topic": "Decentralization: 73rd/74th Amendments & Fiscal Devolution Challenges",
+      "skill_focus": "3Fs (Funds, Functions, Functionaries) Framework",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "2nd ARC 6th Report",
+      "target_chapter": "Why Panchayats & Municipalities remain under-empowered, State Finance Commissions, municipal bonds, urban local governance",
+      "high_yield_keywords": [
+        "3Fs Deficit",
+        "Municipal Bonds",
+        "Mayoral Tenure",
+        "SFC Reform"
+      ]
+    },
+    {
+      "id": "GS2_04",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-2 (Governance)",
+      "topic": "Civil Services Reforms, Capacity Building & Accountability",
+      "skill_focus": "Administrative Reform Framing",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "2nd ARC / Mission Karmayogi",
+      "target_chapter": "Lateral entry, Mission Karmayogi (iGOT), performance appraisal, citizen-centric administration & e-governance bottlenecks",
+      "high_yield_keywords": [
+        "Mission Karmayogi",
+        "Lateral Entry",
+        "CPGRAMS",
+        "Outcome Budgeting"
+      ]
+    },
+    {
+      "id": "GS2_05",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-2 (Governance)",
+      "topic": "Role of NGOs, SHGs, Pressure Groups & Regulatory Bodies",
+      "skill_focus": "Multi-Actor Governance Analysis",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "2nd ARC / Current Affairs",
+      "target_chapter": "FCRA regulation vs civil society space, Microfinance & SHGs, independent regulators (TRAI, SEBI, CCI) accountability",
+      "high_yield_keywords": [
+        "SHG-Bank Linkage",
+        "FCRA Compliance",
+        "Regulatory Capture",
+        "Civil Society"
+      ]
+    },
+    {
+      "id": "GS2_06",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-2 (Social Justice)",
+      "topic": "Health, Education & Skill Development Policy Architecture",
+      "skill_focus": "Human Capital Policy Evaluation",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Economic Survey / NITI Aayog",
+      "target_chapter": "National Health Policy, Out-of-Pocket Expenditure, Primary healthcare, NEP 2020 implementation, foundational literacy & skilling",
+      "high_yield_keywords": [
+        "OOPE Reduction",
+        "NEP 2020",
+        "ASHA & Anganwadi",
+        "Vocationalization"
+      ]
+    },
+    {
+      "id": "GS2_07",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-2 (Social Justice)",
+      "topic": "Welfare of Vulnerable Sections & Hunger/Malnutrition Issues",
+      "skill_focus": "Rights-Based vs Welfare-Based Analysis",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NFHS-5 / Global Hunger Index",
+      "target_chapter": "Stunting/wasting, hidden hunger, Poshan 2.0, Disability Rights Act 2016, Elderly & Tribal welfare schemes",
+      "high_yield_keywords": [
+        "NFHS-5 Indicators",
+        "RPwD Act 2016",
+        "Poshan Abhiyaan",
+        "Hidden Hunger"
+      ]
+    },
+    {
+      "id": "GS2_08",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-2 (International Relations)",
+      "topic": "India & Its Neighborhood: China, Pakistan, Bangladesh, Sri Lanka, Nepal",
+      "skill_focus": "Bilateral Geopolitics Matrix",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "MEA Annual Report / The Hindu IR",
+      "target_chapter": "Neighborhood First policy, String of Pearls, LAC border dynamics, Teesta/river treaties, economic diplomacy in South Asia",
+      "high_yield_keywords": [
+        "Neighborhood First",
+        "SAGAR Doctrine",
+        "LAC Dynamics",
+        "Connectivity Diplomacy"
+      ]
+    },
+    {
+      "id": "GS2_09",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-2 (International Relations)",
+      "topic": "India & Major Powers: USA, Russia, EU, Japan & Australia",
+      "skill_focus": "Strategic Autonomy Analysis",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "MEA / Think Tank Briefs",
+      "target_chapter": "Multi-alignment, iCET & Quad with US, Russia defense-energy ties, India-EU FTA, Indo-Pacific security architecture",
+      "high_yield_keywords": [
+        "Strategic Autonomy",
+        "QUAD & iCET",
+        "2+2 Dialogue",
+        "Indo-Pacific"
+      ]
+    },
+    {
+      "id": "GS2_10",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-2 (International Relations)",
+      "topic": "West Asia, IMEC, Africa, Global South & Indian Diaspora",
+      "skill_focus": "Geo-Economic Corridor Mapping",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Current Affairs / MEA",
+      "target_chapter": "I2U2, India-Middle East-Europe Economic Corridor (IMEC), Voice of Global South, AU in G20, Diaspora soft power",
+      "high_yield_keywords": [
+        "IMEC Corridor",
+        "Voice of Global South",
+        "I2U2",
+        "Diaspora Remittances"
+      ]
+    },
+    {
+      "id": "GS2_11",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-2 (International Relations)",
+      "topic": "Multilateral Reforms: UNSC, WTO, BRICS, SCO & Climate Diplomacy",
+      "skill_focus": "Multilateral Reform Argumentation",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Current Affairs",
+      "target_chapter": "UNSC permanent seat push, WTO Appellate Body paralysis, BRICS expansion, SCO balance, Global Digital Compact",
+      "high_yield_keywords": [
+        "UNSC Reforms (G4)",
+        "WTO Dispute Crisis",
+        "BRICS+",
+        "Reformed Multilateralism"
+      ]
+    },
+    {
+      "id": "GS2_12",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-2 (Integration)",
+      "topic": "Comparative Constitutions: India vs UK, USA, France & Germany",
+      "skill_focus": "Cross-Constitutional Comparison",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "M. Laxmikanth / Mains GS-2 PYQs",
+      "target_chapter": "Judicial supremacy vs Parliamentary sovereignty, Presidential vs Parliamentary executive, secularism & federalism models",
+      "high_yield_keywords": [
+        "Due Process vs Procedure",
+        "Laicite",
+        "Dual Federalism",
+        "Cabinet System"
+      ]
+    },
+    {
+      "id": "GS2_13",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-2 (Integration)",
+      "topic": "GS-2 Current Affairs & Landmark Supreme Court Judgments Compendium",
+      "skill_focus": "Judgment-Principle-Article Linking",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Recent Constitutional Bench Rulings",
+      "target_chapter": "Integrating recent SC rulings on federalism, privacy, electoral transparency, reservations, and environmental rights",
+      "high_yield_keywords": [
+        "Article 142",
+        "Constitutional Morality",
+        "Proportionality Test",
+        "Manifest Arbitrariness"
+      ]
+    },
+    {
+      "id": "SKILL_13",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains Writing Skill",
+      "topic": "Writing High-Scoring GS-2 Answers with Articles & Committees",
+      "skill_focus": "Legal & Committee Citation Drill",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "GS-2 Topper Copies",
+      "target_chapter": "Weaving exact Articles, 2nd ARC / Punchhi / Law Commission recommendations naturally into every 10 & 15 marker",
+      "high_yield_keywords": [
+        "Article Citations",
+        "Committee Backing",
+        "IR Strategic Keywords",
+        "Balanced Tone"
+      ]
+    },
+    {
+      "id": "GS3_01",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-3 (Economy)",
+      "topic": "Inclusive Growth, Employment Generation & Informal Sector Formalization",
+      "skill_focus": "Data-Backed Economic Argumentation",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Economic Survey / NITI Aayog",
+      "target_chapter": "Jobless growth debate, manufacturing vs services leapfrog, gig economy social security, MSME credit & formalization",
+      "high_yield_keywords": [
+        "Labour Codes",
+        "Gig Workers",
+        "MSME Credit Gap",
+        "Formalization"
+      ]
+    },
+    {
+      "id": "GS3_02",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-3 (Economy)",
+      "topic": "Public Investment, Infrastructure Financing & Logistics Efficiency",
+      "skill_focus": "Infrastructure Viability Analysis",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Economic Survey",
+      "target_chapter": "NIIF, NaBFID, Asset Monetization (NMP), Railway modernization, renewable grid integration & port turnaround",
+      "high_yield_keywords": [
+        "National Monetization Pipeline",
+        "NaBFID",
+        "Multimodal Logistics",
+        "Energy Storage"
+      ]
+    },
+    {
+      "id": "GS3_03",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-3 (Agriculture)",
+      "topic": "Cropping Patterns, Irrigation Efficiency & Climate-Resilient Farming",
+      "skill_focus": "Agro-Ecological Solution Drafting",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Ashok Dalwai Committee / Economic Survey",
+      "target_chapter": "Cereal-centric bias vs millets/pulses/oilseeds, water-use efficiency (Per Drop More Crop), Zero Budget Natural Farming",
+      "high_yield_keywords": [
+        "Shree Anna (Millets)",
+        "Crop Diversification",
+        "Micro-Irrigation",
+        "Soil Health Card"
+      ]
+    },
+    {
+      "id": "GS3_04",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-3 (Agriculture)",
+      "topic": "Agricultural Marketing, e-NAM, FPOs, Buffer Stocks & Food Processing",
+      "skill_focus": "Supply-Chain Bottleneck Analysis",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Shanta Kumar Committee / Economic Survey",
+      "target_chapter": "APMC reforms, Farmer Producer Organizations (10,000 FPOs), cold-chain losses, Mega Food Parks, WTO subsidy limits",
+      "high_yield_keywords": [
+        "FPO Aggregation",
+        "Shanta Kumar Committee",
+        "Cold Chain",
+        "Food Processing"
+      ]
+    },
+    {
+      "id": "GS3_05",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-3 (Science & Tech)",
+      "topic": "Indigenization of Technology, R&D Spending & Deep-Tech Startups",
+      "skill_focus": "Innovation Ecosystem Evaluation",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Anusandhan NRF / Economic Survey",
+      "target_chapter": "India's 0.64% GERD challenge, Anusandhan National Research Foundation, Semiconductor Mission, Space privatization (IN-SPACe)",
+      "high_yield_keywords": [
+        "GERD vs GDP",
+        "Anusandhan NRF",
+        "Semiconductor Fab",
+        "IN-SPACe"
+      ]
+    },
+    {
+      "id": "GS3_06",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-3 (Environment)",
+      "topic": "Conservation vs Development Dilemma, EIA & Green Growth",
+      "skill_focus": "Sustainable Development Synthesis",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "MoEFCC / Gadgil & Kasturirangan Reports",
+      "target_chapter": "Western Ghats ecology vs infrastructure, Compensatory Afforestation (CAMPA) critiques, Net Zero transition finance",
+      "high_yield_keywords": [
+        "Green Hydrogen",
+        "Just Transition",
+        "CAMPA Audit",
+        "Eco-Sensitive Zones"
+      ]
+    },
+    {
+      "id": "GS3_07",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-3 (Disaster Mgmt)",
+      "topic": "Disaster Risk Reduction: Sendai Framework, Urban Floods & Heatwaves",
+      "skill_focus": "Pre-During-Post Disaster Framework",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NDMA Guidelines / Sendai Framework",
+      "target_chapter": "3-phase disaster management cycle, Chennai/Mumbai urban flood resilience, Heat Action Plans, Landslide early warning",
+      "high_yield_keywords": [
+        "Sendai Framework",
+        "Sponge Cities",
+        "Heat Action Plans",
+        "Coalition for Disaster Resilient Infra"
+      ]
+    },
+    {
+      "id": "GS3_08",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-3 (Internal Security)",
+      "topic": "Left-Wing Extremism (LWE), North-East Insurgency & J&K Security",
+      "skill_focus": "Security + Development Dual-Track Framing",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "MHA Annual Report",
+      "target_chapter": "SAMADHAN doctrine, aspirational districts, AFSPA debates, border development (Vibrant Villages), peace accords",
+      "high_yield_keywords": [
+        "SAMADHAN Doctrine",
+        "Vibrant Villages",
+        "Development-Security Nexus",
+        "Civic Action"
+      ]
+    },
+    {
+      "id": "GS3_09",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-3 (Internal Security)",
+      "topic": "Cross-Border Terrorism, Money Laundering & Narco-Terrorism",
+      "skill_focus": "Counter-Terror Legal & Financial Mapping",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UAPA / PMLA / FATF",
+      "target_chapter": "Golden Crescent & Golden Triangle narco routes, hawala & crypto laundering, UAPA, NIA, coastal security post-26/11",
+      "high_yield_keywords": [
+        "Golden Crescent/Triangle",
+        "PMLA & FIU-IND",
+        "Drone Threats",
+        "Coastal Security"
+      ]
+    },
+    {
+      "id": "GS3_10",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-3 (Internal Security)",
+      "topic": "Cybersecurity, Critical Information Infrastructure & Border Management",
+      "skill_focus": "Hybrid Warfare Analysis",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "CERT-In / NCIIPC",
+      "target_chapter": "Ransomware on power/health grids, NCIIPC, Digital Personal Data Protection Act, smart border fencing (CIBMS)",
+      "high_yield_keywords": [
+        "NCIIPC & CERT-In",
+        "DPDP Act 2023",
+        "CIBMS",
+        "Information Warfare"
+      ]
+    },
+    {
+      "id": "GS3_11",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-3 (Internal Security)",
+      "topic": "Mandate & Coordination of Security Forces (CAPFs, Intelligence, Police)",
+      "skill_focus": "Institutional Coordination Analysis",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Prakash Singh Case / MHA",
+      "target_chapter": "Assam Rifles, BSF, CRPF, CISF, ITBP, SSB roles; NATGRID; Prakash Singh police reforms; forensic modernization (BNS/BNSS)",
+      "high_yield_keywords": [
+        "CAPF Mandates",
+        "Prakash Singh Directives",
+        "NATGRID",
+        "BNS/BNSS/BSA"
+      ]
+    },
+    {
+      "id": "GS3_12",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-3 (Integration)",
+      "topic": "GS-3 Data Bank: Macro Stats, Agri Figures & Security Doctrines",
+      "skill_focus": "1-Page GS-3 Fact-Sheet Mastery",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Economic Survey & MHA Stats",
+      "target_chapter": "Memorizing 25 sharp, verifiable statistics across GDP, agriculture, R&D, renewables & disasters for Mains answers",
+      "high_yield_keywords": [
+        "Verified Stats",
+        "Renewables GW Target",
+        "Agri GVA Share",
+        "Logistics Cost"
+      ]
+    },
+    {
+      "id": "SKILL_14",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains Writing Skill",
+      "topic": "GS-3 Quantitative & Flowchart Answer Enhancement",
+      "skill_focus": "Flowchart & Value-Chain Sketching",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "GS-3 Topper Copies",
+      "target_chapter": "Drawing supply chains, security matrices, and data callout boxes in 20 seconds to boost GS-3 scores",
+      "high_yield_keywords": [
+        "Supply-Chain Flow",
+        "Data Boxes",
+        "3-Phase DM Box",
+        "Actionable Way Forward"
+      ]
+    },
+    {
+      "id": "SKILL_15",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Analytical Reading Skill",
+      "topic": "Synthesis of Official Reports (NITI Aayog, IPCC, Economic Survey)",
+      "skill_focus": "Executive Summary Extraction",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Official Policy Reports",
+      "target_chapter": "Extracting problem statements, data evidence, and actionable recommendations from 200-page reports in 20 minutes",
+      "high_yield_keywords": [
+        "NITI Recommendations",
+        "IPCC AR6 Key Takeaways",
+        "Data Triangulation",
+        "Policy Gaps"
+      ]
+    },
+    {
+      "id": "GS4_01",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-4 (Ethics Theory)",
+      "topic": "Ethics & Human Interface: Essence, Determinants & Consequences",
+      "skill_focus": "Ethical Concept Definition & Example Skill",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Lexicon for Ethics / Subbarao",
+      "target_chapter": "Ethics vs Morals vs Law, private vs public relationships, sources of ethical guidance (conscience, law, culture)",
+      "high_yield_keywords": [
+        "Ethical Relativity",
+        "Crisis of Conscience",
+        "Public vs Private Ethics",
+        "Real-Life Examples"
+      ]
+    },
+    {
+      "id": "GS4_02",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-4 (Ethics Theory)",
+      "topic": "Attitude, Aptitude, Foundational Values & Emotional Intelligence",
+      "skill_focus": "EI Application in Administration",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Lexicon / Daniel Goleman",
+      "target_chapter": "Nolan Committee's 7 Principles (Selflessness, Integrity, Objectivity, Accountability, Openness, Honesty, Leadership), EI in conflict resolution",
+      "high_yield_keywords": [
+        "Nolan 7 Principles",
+        "Emotional Intelligence",
+        "Integrity vs Honesty",
+        "Compassion"
+      ]
+    },
+    {
+      "id": "GS4_03",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-4 (Ethics Theory)",
+      "topic": "Moral Thinkers & Philosophers (Indian & Western)",
+      "skill_focus": "Quote-to-Governance Application",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Ethics Thinkers Compendium",
+      "target_chapter": "Socrates, Plato, Aristotle (Virtue Ethics), Kant (Deontology), Mill (Utilitarianism), Gandhi (7 Sins), Buddha, Vivekananda, Kautilya",
+      "high_yield_keywords": [
+        "Categorical Imperative",
+        "Golden Mean",
+        "Gandhi Talisman",
+        "Nishkama Karma"
+      ]
+    },
+    {
+      "id": "GS4_04",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-4 (Ethics Theory)",
+      "topic": "Probity in Governance, RTI, Citizen Charters, Work Culture & Corruption",
+      "skill_focus": "Anti-Corruption Institutional Design",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "2nd ARC 4th Report (Ethics in Governance)",
+      "target_chapter": "Conflict of interest, Code of Conduct vs Code of Ethics, Whistleblower protection, Social capital, coercive vs collusive corruption",
+      "high_yield_keywords": [
+        "2nd ARC 4th Report",
+        "Code of Ethics vs Conduct",
+        "Collusive Corruption",
+        "Citizen Charter"
+      ]
+    },
+    {
+      "id": "GS4_05",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-4 (Case Studies)",
+      "topic": "Case Study Framework: Stakeholders, Ethical Dilemmas & Options Analysis",
+      "skill_focus": "20-Minute Case Study Execution",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC GS-4 Case Study PYQs",
+      "target_chapter": "Systematic 6-step case study structure: Facts, Stakeholders, Ethical Values at Stake, Options (Pros/Cons), Chosen Course, Justification",
+      "high_yield_keywords": [
+        "Stakeholder Matrix",
+        "Option Evaluation",
+        "Short vs Long-Term",
+        "Rule of Law + Empathy"
+      ]
+    },
+    {
+      "id": "GS4_06",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-4 (Case Studies)",
+      "topic": "Case Studies: Environmental Conflict, Disaster Crisis & Whistleblowing",
+      "skill_focus": "Administrative Courage & Practicality",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC GS-4 Case Studies",
+      "target_chapter": "Handling industrial pollution vs local jobs, illegal mining mafia pressure, disaster relief prioritization & media pressure",
+      "high_yield_keywords": [
+        "Conflict Resolution",
+        "Rule of Law",
+        "Sustainable Balance",
+        "Whistleblower Ethics"
+      ]
+    },
+    {
+      "id": "GS4_07",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-4 (Case Studies)",
+      "topic": "Case Studies: Corporate Governance, CSR, AI Ethics & Private Sector Dilemmas",
+      "skill_focus": "Corporate & Tech Ethics Framing",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "GS-4 Modern Case Studies",
+      "target_chapter": "Data privacy vs profit, toxic workplace, CSR greenwashing, algorithmic bias in hiring/policing",
+      "high_yield_keywords": [
+        "Fiduciary Duty",
+        "Algorithmic Fairness",
+        "CSR Impact",
+        "Ethical Leadership"
+      ]
+    },
+    {
+      "id": "ESSAY_01",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "UPSC Essay Paper",
+      "topic": "Philosophical & Abstract Essays: Brainstorming & Thesis Building",
+      "skill_focus": "Multi-Perspective Philosophical Depth",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC Essay PYQs (2018-2024)",
+      "target_chapter": "Decoding abstract quotes (e.g. 'Simplicity is the ultimate sophistication'), temporal-spatial-individual-societal expansion",
+      "high_yield_keywords": [
+        "Anecdote Opening",
+        "Thesis Statement",
+        "Temporal & Spatial Lens",
+        "Counter-Arguments"
+      ]
+    },
+    {
+      "id": "ESSAY_02",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "UPSC Essay Paper",
+      "topic": "Socio-Economic & Governance Essays: PESTLE & Storytelling Flow",
+      "skill_focus": "Coherent Transition & Paragraph Craft",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC Essay PYQs",
+      "target_chapter": "Structuring 1000-1200 word essays on development, education, environment, technology & democracy with smooth transitions",
+      "high_yield_keywords": [
+        "Hook & Anecdote",
+        "PESTLE Expansion",
+        "Smooth Transitions",
+        "Visionary Ending"
+      ]
+    },
+    {
+      "id": "ESSAY_03",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "English & Communication Skill",
+      "topic": "General English: Grammar Precision, Comprehension & Précis Practice",
+      "skill_focus": "Error-Free Professional Writing",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC Compulsory English / IFS English Papers",
+      "target_chapter": "Tense consistency, active/passive precision, Idioms, formal letter/report writing, full 300-word to 100-word précis drill",
+      "high_yield_keywords": [
+        "Grammar Precision",
+        "Formal Drafting",
+        "1/3rd Précis",
+        "Concise Vocabulary"
+      ]
+    },
+    {
+      "id": "SKILL_16",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "GS-4 Example Bank",
+      "topic": "Building a Personal Ethics Example Repository (Administrators & Heroes)",
+      "skill_focus": "Anecdote Curation Skill",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Current Affairs & Biographies",
+      "target_chapter": "Curating 30 real-life Indian civil servants, environmentalists, and everyday ethical exemplars for GS-4 Section A",
+      "high_yield_keywords": [
+        "Role Model Bank",
+        "Gandhi Talisman",
+        "Everyday Integrity",
+        "Service Delivery"
+      ]
+    },
+    {
+      "id": "SKILL_17",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Decision-Making Skill",
+      "topic": "Administrative Problem Solving Under Constraints (Time, Budget, Law)",
+      "skill_focus": "Structured Option Matrix",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Administrative Case Simulation",
+      "target_chapter": "Balancing legality, feasibility, political pressure, and citizen welfare without taking extreme or escapist shortcuts",
+      "high_yield_keywords": [
+        "Legality + Feasibility",
+        "No Escapism",
+        "De-escalation",
+        "Accountable Action"
+      ]
+    },
+    {
+      "id": "SKILL_18",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Quantitative & Policy Skill",
+      "topic": "Cost-Benefit & Impact Assessment for Policy Recommendations",
+      "skill_focus": "Evidence-Based Policy Writing",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Mains Way-Forward Design",
+      "target_chapter": "Replacing generic 'government should raise awareness' conclusions with concrete institutional, fiscal & tech mechanisms",
+      "high_yield_keywords": [
+        "Specific Mechanisms",
+        "KPIs & Monitoring",
+        "Behavioral Nudge",
+        "Institutional Design"
+      ]
+    },
+    {
+      "id": "SKILL_19",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Time & Stress Skill",
+      "topic": "Full 3-Hour Mains Paper Stamina & Word-Count Pacing",
+      "skill_focus": "20-Question Completion Strategy",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Mains Simulation Practice",
+      "target_chapter": "Completing 10 x 10-markers (7 mins each) + 10 x 15-markers (11 mins each) = 180 mins with zero skipped questions",
+      "high_yield_keywords": [
+        "7-Min / 11-Min Split",
+        "No Blank Questions",
+        "Legible Speed",
+        "Micro-Planning"
+      ]
+    },
+    {
+      "id": "GS3_13",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-3 (Agriculture & Forests)",
+      "topic": "Forest Conservation, Agroforestry, Soil Health & Water Management",
+      "skill_focus": "Ecological-Economic Integration",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "ISFR / NITI / Forestry Basics",
+      "target_chapter": "Agroforestry policy, watershed management, mangrove shields (MISHTI), community forest governance (FRA 2006)",
+      "high_yield_keywords": [
+        "National Agroforestry Policy",
+        "MISHTI Mangroves",
+        "Watershed Approach",
+        "Community Governance"
+      ]
+    },
+    {
+      "id": "GS2_14",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-2 (Polity & Rights)",
+      "topic": "Right to Information, Whistleblowers, Consumer & Environmental Rights",
+      "skill_focus": "Citizen-Empowerment Legal Framing",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Governance Compendium",
+      "target_chapter": "RTI challenges & pendency, Digital governance transparency, NGT & Public Trust Doctrine in environmental justice",
+      "high_yield_keywords": [
+        "Public Trust Doctrine",
+        "Polluter Pays",
+        "Precautionary Principle",
+        "RTI Pendency"
+      ]
+    },
+    {
+      "id": "GS1_11",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-1 (Society & Geography)",
+      "topic": "Regional Disparities, Coastal Vulnerability & Blue Economy",
+      "skill_focus": "Regional Policy Synthesis",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Economic Survey / Geography",
+      "target_chapter": "Coastal erosion in India (including Tamil Nadu), Blue Economy policy, Deep Ocean Mission, balanced regional growth",
+      "high_yield_keywords": [
+        "Blue Economy",
+        "Deep Ocean Mission",
+        "Coastal Resilience",
+        "Regional Equity"
+      ]
+    },
+    {
+      "id": "ESSAY_04",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "UPSC Essay Paper",
+      "topic": "Full-Length Essay Outline & Writing Practice (Philosophical + Policy)",
+      "skill_focus": "15-Minute Brainstorming & 90-Minute Draft",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Essay Practice Set",
+      "target_chapter": "Drafting complete multi-dimensional outlines with quotes, historical cases, constitutional anchors & global examples",
+      "high_yield_keywords": [
+        "Quote Integration",
+        "Balanced Synthesis",
+        "Zero Repetition",
+        "Strong Climax"
+      ]
+    },
+    {
+      "id": "GS4_08",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Mains GS-4 (Ethics Synthesis)",
+      "topic": "Rapid Section-A 10-Marker Drill (Quotes, Definitions & Examples)",
+      "skill_focus": "6-Minute Precision Writing",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "GS-4 PYQs (2018-2024)",
+      "target_chapter": "Tackling quote-based questions ('What does this quotation mean to you in the present context?') crisply in 150 words",
+      "high_yield_keywords": [
+        "Quote Deconstruction",
+        "Contemporary Relevance",
+        "Personal Example",
+        "Public Administration Link"
+      ]
+    },
+    {
+      "id": "SKILL_20",
+      "phase": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240)",
+      "subject": "Self-Evaluation Skill",
+      "topic": "Peer-Level Rubric Auditing of Your Own Mains Answers",
+      "skill_focus": "Self-Grading Objectivity",
+      "importance": "Phase 3: Mains GS I-IV, Ethics, Essay & Writing Skills (Days 151-240) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC Topper Copies Comparison",
+      "target_chapter": "Scoring your own written answers against Structure, Relevance, Depth, Data/Articles, and Presentation",
+      "high_yield_keywords": [
+        "Topper Benchmarking",
+        "Keyword Density",
+        "Visual Presentation",
+        "Gap Fixing"
+      ]
+    },
+    {
+      "id": "REV_01",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Revision: Polity",
+      "topic": "High-Yield Constitutional Articles, Amendments (1st-106th) & Schedules",
+      "skill_focus": "Rapid Recall Flashcard Drill",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "M. Laxmikanth Revision Notes",
+      "target_chapter": "1st, 42nd, 44th, 52nd, 61st, 73rd, 74th, 86th, 91st, 101st-106th Amendments + landmark SC cases",
+      "high_yield_keywords": [
+        "101st-106th Amendments",
+        "Landmark Cases",
+        "Schedules 1-12",
+        "Emergency Articles"
+      ]
+    },
+    {
+      "id": "REV_02",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Revision: Environment",
+      "topic": "Complete Protected Areas, Species, Conventions & Acts Marathon",
+      "skill_focus": "High-Accuracy Memory Linking",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Shankar IAS + ISFR",
+      "target_chapter": "Endangered Indian species, Biosphere reserves, Ramsar wetlands, CITES/CMS/CBD/UNFCCC & WPA 2022",
+      "high_yield_keywords": [
+        "IUCN Species",
+        "Biosphere Reserves",
+        "COP Outcomes",
+        "WPA 2022"
+      ]
+    },
+    {
+      "id": "REV_03",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Revision: Modern History",
+      "topic": "1857-1947 Chronology, Governors/Viceroys, Books & Journals",
+      "skill_focus": "Exact Year-Sequence Mastery",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Spectrum Revision Charts",
+      "target_chapter": "Chronological sorting of Acts, Congress sessions, Viceroys, newspapers & freedom struggle events",
+      "high_yield_keywords": [
+        "Congress Sessions",
+        "Viceroys Timeline",
+        "Newspapers & Authors",
+        "Round Table Dates"
+      ]
+    },
+    {
+      "id": "REV_04",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Revision: Ancient & Medieval",
+      "topic": "Terminology Marathon: Administrative, Tax & Cultural Terms",
+      "skill_focus": "Root-Word & Dynasty Decoding",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "NCERT / R.S. Sharma / Satish Chandra",
+      "target_chapter": "High-frequency UPSC Prelims terms: Vishti, Eripatti, Taniyur, Hundis, Diwan-i-Arz, Araghatta, Paragana",
+      "high_yield_keywords": [
+        "Eripatti & Taniyur",
+        "Araghatta",
+        "Diwan-i-Insha",
+        "Hundi"
+      ]
+    },
+    {
+      "id": "REV_05",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Revision: Geography",
+      "topic": "World & Indian Maps, Rivers, Passes, Currents & Minerals Marathon",
+      "skill_focus": "Atlas Rapid-Fire Recall",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Oxford Atlas / NCERT",
+      "target_chapter": "Bordering seas/countries, major mountain passes, Himalayan vs Peninsular tributaries, global ocean currents",
+      "high_yield_keywords": [
+        "Mountain Passes",
+        "Bordering Countries",
+        "River Tributaries",
+        "Ocean Currents"
+      ]
+    },
+    {
+      "id": "REV_06",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Revision: Economy",
+      "topic": "Macro Indicators, RBI Tools, Taxes, Markets & BoP Marathon",
+      "skill_focus": "Concept-to-Impact Verification",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Vivek Singh / Economic Survey",
+      "target_chapter": "Inflation triggers, monetary policy transmission, fiscal math, bond yields, WTO boxes & exchange rates",
+      "high_yield_keywords": [
+        "Yield vs Price",
+        "Monetary Tools",
+        "Fiscal Ratios",
+        "WTO Boxes"
+      ]
+    },
+    {
+      "id": "REV_07",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Revision: Science & Tech",
+      "topic": "Space, Biotech, Quantum, AI, Defense & Nobel Science Marathon",
+      "skill_focus": "Tech Principle Matching",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Science Compendium",
+      "target_chapter": "Latest ISRO/NASA missions, CRISPR/CAR-T, AI/Quantum terms, nuclear & defense systems",
+      "high_yield_keywords": [
+        "ISRO Missions",
+        "Biotech Tools",
+        "Quantum/AI",
+        "Defense Platforms"
+      ]
+    },
+    {
+      "id": "REV_08",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Revision: Art & Culture",
+      "topic": "Temples, Caves, UNESCO Sites, Dances, Music & Philosophy Marathon",
+      "skill_focus": "Visual & Textual Recall",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Nitin Singhania Charts",
+      "target_chapter": "Ajanta/Ellora/Elephanta, Nagara/Dravida/Vesara, UNESCO sites, Buddhist/Jain sects, 6 Darshanas",
+      "high_yield_keywords": [
+        "Cave Architecture",
+        "Buddhist Sects",
+        "UNESCO List",
+        "Shad-Darshana"
+      ]
+    },
+    {
+      "id": "CA_01",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Current Affairs Integration",
+      "topic": "12-Month National Governance, Polity & Legal Updates",
+      "skill_focus": "Static-Current Linking",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Current Affairs Annual Compilation",
+      "target_chapter": "Major Bills/Acts, Constitutional Bench verdicts, Election reforms, Commissions & Committees of past 12 months",
+      "high_yield_keywords": [
+        "New Acts",
+        "SC Rulings",
+        "Committees",
+        "Governance Apps"
+      ]
+    },
+    {
+      "id": "CA_02",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Current Affairs Integration",
+      "topic": "12-Month Economy, Budget, Schemes & Indices Synthesis",
+      "skill_focus": "Index-Publisher-India Rank Recall",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Current Affairs Annual Compilation",
+      "target_chapter": "Union Budget & Economic Survey highlights, RBI updates, Global indices (HDR, GII, MPI, Logistics)",
+      "high_yield_keywords": [
+        "Global Indices",
+        "Budget Highlights",
+        "RBI Initiatives",
+        "Major Schemes"
+      ]
+    },
+    {
+      "id": "CA_03",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Current Affairs Integration",
+      "topic": "12-Month International Relations, Summits & Places in News",
+      "skill_focus": "Summit-Location-Outcome Mapping",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Current Affairs Annual Compilation",
+      "target_chapter": "G20, BRICS, QUAD, COP, SCO, UN summits, conflict zones, new treaties & India's bilateral pacts",
+      "high_yield_keywords": [
+        "Places in News",
+        "Summits",
+        "Bilateral Deals",
+        "Global Organizations"
+      ]
+    },
+    {
+      "id": "CA_04",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Current Affairs Integration",
+      "topic": "12-Month Environment, New Species, Climate Reports & S&T",
+      "skill_focus": "Conservation News Precision",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Current Affairs Annual Compilation",
+      "target_chapter": "New Ramsar sites, Tiger/Leopard/Dolphin census figures, IPCC/UNEP reports, new protected areas & space launches",
+      "high_yield_keywords": [
+        "New Ramsar Sites",
+        "Wildlife Census",
+        "UNEP Reports",
+        "Space Launches"
+      ]
+    },
+    {
+      "id": "SIM_01",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Prelims Full Simulation",
+      "topic": "GS Prelims Mock 1: Polity + History Focus (Timed Drill)",
+      "skill_focus": "Exam Hall Pacing (50 Qs / 55 Mins)",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC PYQ / Mock Bank",
+      "target_chapter": "Solving mixed multi-statement Polity & History questions under strict negative marking pressure",
+      "high_yield_keywords": [
+        "Accuracy > 75%",
+        "Elimination Speed",
+        "OMR Discipline",
+        "Review Loop"
+      ]
+    },
+    {
+      "id": "SIM_02",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Prelims Full Simulation",
+      "topic": "GS Prelims Mock 2: Geography + Environment Focus (Timed Drill)",
+      "skill_focus": "High-Cutoff Precision (IFS/CSE Safe Zone)",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC PYQ / Mock Bank",
+      "target_chapter": "Targeting 85%+ accuracy on Environment, Ecology, Agriculture & Geography questions",
+      "high_yield_keywords": [
+        "High Cutoff Safety",
+        "Map Recall",
+        "Treaty Traps",
+        "Statement Logic"
+      ]
+    },
+    {
+      "id": "SIM_03",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Prelims Full Simulation",
+      "topic": "GS Prelims Mock 3: Economy + Science & Current Affairs",
+      "skill_focus": "Analytical MCQ Solving",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC PYQ / Mock Bank",
+      "target_chapter": "Handling conceptual economy traps and emerging technology application questions cleanly",
+      "high_yield_keywords": [
+        "Macro Chains",
+        "Tech Applications",
+        "Current Linkages",
+        "Calm Elimination"
+      ]
+    },
+    {
+      "id": "SIM_04",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "CSAT Full Simulation",
+      "topic": "CSAT Paper-2 Timed Drill: Comprehension + Quant + Reasoning",
+      "skill_focus": "Safe 85+ Marks Strategy",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC CSAT 2022-2024 Papers",
+      "target_chapter": "Building bulletproof qualifying confidence on UPSC's toughest recent CSAT pattern",
+      "high_yield_keywords": [
+        "Passage Accuracy",
+        "Quant Selection",
+        "Zero Panic",
+        "33%+ Guarantee"
+      ]
+    },
+    {
+      "id": "SIM_05",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Mains Full Simulation",
+      "topic": "Mains GS-1 Timed Challenge: History, Society & Geography",
+      "skill_focus": "3-Hour Writing Endurance",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC GS-1 Recent Papers",
+      "target_chapter": "Completing full GS-1 question sets with maps, historical evidence & sociological balance",
+      "high_yield_keywords": [
+        "Time Split",
+        "Map Usage",
+        "Sociological Depth",
+        "Zero Skips"
+      ]
+    },
+    {
+      "id": "SIM_06",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Mains Full Simulation",
+      "topic": "Mains GS-2 Timed Challenge: Polity, Governance & IR",
+      "skill_focus": "Article & Case Integration at Speed",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC GS-2 Recent Papers",
+      "target_chapter": "Drafting sharp GS-2 answers citing Constitution Articles, SC judgments & diplomatic doctrines",
+      "high_yield_keywords": [
+        "Articles & Cases",
+        "Committee Backing",
+        "IR Balance",
+        "Crisp Conclusions"
+      ]
+    },
+    {
+      "id": "SIM_07",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Mains Full Simulation",
+      "topic": "Mains GS-3 Timed Challenge: Economy, Agri, Env & Security",
+      "skill_focus": "Data & Flowchart Speed Execution",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC GS-3 Recent Papers",
+      "target_chapter": "Integrating Economic Survey stats, agricultural solutions, climate goals & internal security frameworks",
+      "high_yield_keywords": [
+        "Data Recall",
+        "Flowcharts",
+        "Security Nexus",
+        "Sustainable Solutions"
+      ]
+    },
+    {
+      "id": "SIM_08",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Mains Full Simulation",
+      "topic": "Mains GS-4 Timed Challenge: Ethics Theory + 6 Case Studies",
+      "skill_focus": "High-Scoring Ethics Execution",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC GS-4 Recent Papers",
+      "target_chapter": "Balancing speed on Section-A theory and empathetic, lawful practicality on Section-B case studies",
+      "high_yield_keywords": [
+        "Thinker Quotes",
+        "Stakeholder Matrix",
+        "Balanced Decisions",
+        "Time Management"
+      ]
+    },
+    {
+      "id": "SKILL_21",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Essay & Language Skill",
+      "topic": "Final Essay Polish: Opening Hooks, Transitions & Conclusions",
+      "skill_focus": "Narrative Flow & Impact",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Topper Essay Compendium",
+      "target_chapter": "Refining 10 reusable opening anecdotes, 15 philosophical quotes, and strong national-vision conclusions",
+      "high_yield_keywords": [
+        "Opening Hooks",
+        "Quote Bank",
+        "Flow & Coherence",
+        "Visionary Close"
+      ]
+    },
+    {
+      "id": "SKILL_22",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Interview & DAF Skill",
+      "topic": "DAF Mastery: Home State (Tamil Nadu), Education, Hobbies & Service Prefs",
+      "skill_focus": "Personal Profile Articulation",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "UPSC Personality Test Guide",
+      "target_chapter": "Preparing crisp, honest, well-researched answers on hometown, Tamil Nadu economy/ecology, graduation subject & hobbies",
+      "high_yield_keywords": [
+        "DAF Mapping",
+        "Home State Awareness",
+        "Hobby Depth",
+        "Why Civil Services"
+      ]
+    },
+    {
+      "id": "SKILL_23",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Interview & DAF Skill",
+      "topic": "Officer-Like Qualities (OLQs): Diplomacy, Clarity & Integrity Under Stress",
+      "skill_focus": "30-Second Structured Verbal Response",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Mock Interview Drills",
+      "target_chapter": "Handling tricky stress questions, ethical dilemmas & 'I don't know' moments with poise and humility",
+      "high_yield_keywords": [
+        "Poise & Honesty",
+        "30-Sec Structure",
+        "No Bluffing",
+        "Balanced Stance"
+      ]
+    },
+    {
+      "id": "SKILL_24",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Interview & Policy Skill",
+      "topic": "Current National & Global Debates: Balanced Officer Perspective",
+      "skill_focus": "Neutral Constitutional Stance",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Editorial & Policy Debates",
+      "target_chapter": "Articulating balanced views on AI jobs, federalism, climate finance, urbanization, agriculture & foreign policy",
+      "high_yield_keywords": [
+        "Constitutional Lens",
+        "Pro-Con Synthesis",
+        "Constructive Tone",
+        "Data-Backed"
+      ]
+    },
+    {
+      "id": "REV_09",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Comprehensive Revision",
+      "topic": "Polity & Governance Weak-Area Patch + PYQ Audit",
+      "skill_focus": "Targeted Gap Closure",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Personal Error Log",
+      "target_chapter": "Re-drilling frequently missed Polity provisions, Parliamentary rules & Constitutional bodies",
+      "high_yield_keywords": [
+        "Error Audit",
+        "Parliament Traps",
+        "Body Removals",
+        "100% Recall"
+      ]
+    },
+    {
+      "id": "REV_10",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Comprehensive Revision",
+      "topic": "Economy & Budget Weak-Area Patch + PYQ Audit",
+      "skill_focus": "Targeted Gap Closure",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Personal Error Log",
+      "target_chapter": "Re-drilling Banking, BoP, RBI tools, Capital markets & Agriculture subsidies",
+      "high_yield_keywords": [
+        "Error Audit",
+        "RBI Tools",
+        "Fiscal Terms",
+        "Subsidy Traps"
+      ]
+    },
+    {
+      "id": "REV_11",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Comprehensive Revision",
+      "topic": "Geography, Maps & Environment Weak-Area Patch + PYQ Audit",
+      "skill_focus": "Targeted Gap Closure",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Personal Error Log",
+      "target_chapter": "Re-drilling Indian rivers, mountain passes, global chokepoints, species & treaties",
+      "high_yield_keywords": [
+        "Error Audit",
+        "Map Drill",
+        "Species-State",
+        "Treaty Protocols"
+      ]
+    },
+    {
+      "id": "REV_12",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Comprehensive Revision",
+      "topic": "History, Culture & Science Weak-Area Patch + PYQ Audit",
+      "skill_focus": "Targeted Gap Closure",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Personal Error Log",
+      "target_chapter": "Re-drilling ancient terminology, freedom struggle chronology, art forms & biotech/space",
+      "high_yield_keywords": [
+        "Error Audit",
+        "Chronology",
+        "Terminology",
+        "Tech Basics"
+      ]
+    },
+    {
+      "id": "SIM_09",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Integrated Grand Test",
+      "topic": "Grand Prelims Simulator A: Full 100-MCQ Pattern Strategy",
+      "skill_focus": "120-Minute Full Exam Stamina",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Comprehensive Mock Bank",
+      "target_chapter": "Practicing Round 1 (certain), Round 2 (50-50 elimination), and OMR bubbling strategy",
+      "high_yield_keywords": [
+        "Round 1/2/3 Strategy",
+        "85+ Attempts Calibration",
+        "Zero Silly Errors",
+        "Calm Focus"
+      ]
+    },
+    {
+      "id": "SIM_10",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Integrated Grand Test",
+      "topic": "Grand Prelims Simulator B: CSAT + GS Back-to-Back Stamina",
+      "skill_focus": "Full Exam-Day Endurance",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Comprehensive Mock Bank",
+      "target_chapter": "Simulating morning GS Paper-1 followed by afternoon CSAT Paper-2 mental freshness",
+      "high_yield_keywords": [
+        "Full-Day Stamina",
+        "Lunch Break Reset",
+        "CSAT Accuracy",
+        "Mental Composure"
+      ]
+    },
+    {
+      "id": "SIM_11",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Integrated Grand Test",
+      "topic": "Mains Grand Synthesis: Cross-Paper Linking (GS-1 + 2 + 3 + 4)",
+      "skill_focus": "Interdisciplinary Answer Enrichment",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Mains Integration Drills",
+      "target_chapter": "Using geography in GS-2 IR, economy in GS-1 society, and ethics in GS-3 environment answers",
+      "high_yield_keywords": [
+        "Cross-GS Links",
+        "Holistic Framing",
+        "Data + Ethics",
+        "Topper Edge"
+      ]
+    },
+    {
+      "id": "SKILL_25",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Digital & Research Skill",
+      "topic": "Using Economic Data, GIS/Maps & Official Portals (PIB, PRS, NITI) Effectively",
+      "skill_focus": "Primary-Source Verification",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "PRS Legislative Research / PIB / India Budget",
+      "target_chapter": "Quickly pulling authentic Bill summaries from PRS, stats from PIB, and indicators from NITI Aayog dashboards",
+      "high_yield_keywords": [
+        "PRS Bill Briefs",
+        "PIB Verification",
+        "NITI Dashboards",
+        "Fact Discipline"
+      ]
+    },
+    {
+      "id": "SKILL_26",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Leadership & Stress Skill",
+      "topic": "Decision-Making in High-Pressure Public Administration Scenarios",
+      "skill_focus": "Crisis Communication & Leadership",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Administrative Case Simulations",
+      "target_chapter": "Coordinating district administration, police, forest, and disaster teams during crises with clear communication",
+      "high_yield_keywords": [
+        "Inter-Agency Synergy",
+        "Crisis Communication",
+        "Empathy + Firmness",
+        "Accountability"
+      ]
+    },
+    {
+      "id": "SKILL_27",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Memory & Retention Skill",
+      "topic": "7-Day Ultra-Fast Whole-Syllabus Rapid Revision Blueprint",
+      "skill_focus": "High-Speed Memory Indexing",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Master Summary Sheets",
+      "target_chapter": "Compressing all 200 modules into ultra-compact trigger sheets for the final week before Prelims & Mains",
+      "high_yield_keywords": [
+        "Trigger Sheets",
+        "Mnemonic Grids",
+        "High-Yield Lists",
+        "Zero Panic"
+      ]
+    },
+    {
+      "id": "REV_13",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Final Consolidation",
+      "topic": "Prelims Must-Know Lists: Committees, Commissions, Indices & Maps",
+      "skill_focus": "100% Accuracy Fact Lock",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Master Lists",
+      "target_chapter": "Final sweep of constitutional committees, environmental indices, international headquarters & Indian heritage",
+      "high_yield_keywords": [
+        "Committee Lists",
+        "Global HQ",
+        "Indices",
+        "UNESCO & Ramsar"
+      ]
+    },
+    {
+      "id": "REV_14",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Final Consolidation",
+      "topic": "Mains Must-Know Frameworks: Intro Templates, Diagrams & Way-Forwards",
+      "skill_focus": "Instant Answer Recall",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Master Mains Templates",
+      "target_chapter": "Locking in crisp templates for Governance, Federalism, Agriculture, Security, Climate & Ethics",
+      "high_yield_keywords": [
+        "Intro Templates",
+        "Diagram Bank",
+        "SDG Linkages",
+        "Conclusion Bank"
+      ]
+    },
+    {
+      "id": "REV_15",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Final Consolidation",
+      "topic": "CSAT Final Formula & Comprehension Confidence Lock",
+      "skill_focus": "Stress-Free Qualifying",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "CSAT Formula Sheet",
+      "target_chapter": "Final sweep of number rules, PnC/probability shortcuts & calm passage reading mindset",
+      "high_yield_keywords": [
+        "Formula Lock",
+        "RC Precision",
+        "Time Checkpoints",
+        "Calm Mind"
+      ]
+    },
+    {
+      "id": "REV_16",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Final Consolidation",
+      "topic": "Essay & Ethics Final Polish: 20 Quotes, 20 Examples & 5 Case Blueprints",
+      "skill_focus": "Expressive Excellence",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Essay & Ethics Vault",
+      "target_chapter": "Final lock on philosophical quotes, Gandhi's Talisman, real officer examples & case study checklists",
+      "high_yield_keywords": [
+        "20 Quotes",
+        "20 Real Examples",
+        "Case Checklist",
+        "Positive Vision"
+      ]
+    },
+    {
+      "id": "SKILL_28",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "Exam Mindset Skill",
+      "topic": "Mental Resilience, Sleep Hygiene & Exam-Day Execution Playbook",
+      "skill_focus": "Peak Cognitive Performance",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "Performance Psychology",
+      "target_chapter": "Managing anxiety, avoiding last-minute new sources, and trusting 300 days of disciplined preparation",
+      "high_yield_keywords": [
+        "Zero New Sources",
+        "Calm Execution",
+        "Trust Preparation",
+        "Consistency"
+      ]
+    },
+    {
+      "id": "CAP_01",
+      "phase": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300)",
+      "subject": "300-Day Capstone",
+      "topic": "Complete UPSC Readiness Audit & Officer Transition Roadmap",
+      "skill_focus": "End-to-End Mastery Reflection",
+      "importance": "Phase 4: Integrated Revision, Full Simulators & Interview Skills (Days 241-300) — Common UPSC CSE Prelims, Mains & Skill Core",
+      "target_book": "All 4 Phases Portfolio",
+      "target_chapter": "Final audit across Prelims GS, CSAT, Mains GS I-IV, Essay, Skills & Interview readiness — ready to excel!",
+      "high_yield_keywords": [
+        "300-Day Mastery",
+        "Prelims + Mains + Interview",
+        "Skill Readiness",
+        "Victory Mindset"
+      ]
+    }
+  ]
+}

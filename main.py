@@ -96,13 +96,16 @@ def run_mentor_flow(dry_run: bool = False, force_test: bool = False, respect_sch
     is_test_day = plan.get("is_test_day", False)
     cycle_day = plan.get("cycle_day", 1)
 
+    day_num = progress.get("day_number", 1)
+    total_days = progress.get("total_days", 300)
+
     if is_test_day:
-        subject = f"🎯 [UPSC IFS MOCK TEST DAY] Cycle Test: {primary_topic.get('topic')} & {plan['paired_topic'].get('topic')}"
-        log_diag(f"Generating UPSC IFS Practice & Mock Test for Day {cycle_day}...")
+        subject = f"🎯 [UPSC Day {day_num}/{total_days} TEST] {primary_topic.get('topic')} & {plan['paired_topic'].get('topic')}"
+        log_diag(f"Generating UPSC Practice & Skill Test for Day {day_num}/{total_days}...")
         content_markdown = mentor.generate_practice_test(plan, drive_info, progress)
     else:
-        subject = f"🌲 [UPSC IFS Day {cycle_day}] Mission: {primary_topic.get('topic')} ({primary_topic.get('subject')})"
-        log_diag(f"Generating Daily Masterclass Lesson for Day {cycle_day}: {primary_topic.get('topic')}...")
+        subject = f"🏛️ [UPSC Day {day_num}/{total_days}] {primary_topic.get('topic')} + Skill: {primary_topic.get('skill_focus', 'Mastery')}"
+        log_diag(f"Generating Daily Masterclass & Skill Lab for Day {day_num}/{total_days}: {primary_topic.get('topic')}...")
         content_markdown = mentor.generate_daily_lesson(plan, drive_info, progress)
 
     log_diag(f"Subject: {subject}")
@@ -164,17 +167,18 @@ def print_status():
     scheduler = CycleScheduler()
     plan = scheduler.get_current_plan()
     summary = scheduler.get_progress_summary()
-    print("\n--- UPSC IFS PREPARATION STATUS ---")
+    print("\n--- UPSC 300-DAY PREPARATION STATUS ---")
     print(f"Target: {TARGET_EXAM}")
     print(f"Candidate: {ASPIRANT_NAME}")
-    print(f"Current Phase: {plan['phase_title']}")
-    print(f"Cycle Day: {summary['cycle_day']} of 3")
+    print(f"Program Stage: {plan.get('program_phase', '300-Day Plan')}")
+    print(f"Plan Day: Day {summary['day_number']} of {summary['total_days']} ({summary['percentage']}%)")
+    print(f"Cycle: {summary['cycle_number']}/{summary['total_cycles']} (Day {summary['cycle_day']} of 3)")
     print(f"Active Study Streak: {summary['streak']} Days")
-    print(f"Syllabus Mastered: {summary['completed_topics']}/{summary['total_topics']} ({summary['percentage']}%)")
     print(f"Total Tests Taken: {summary['total_tests']}")
     print(f"Next Topic: {plan['primary_topic']['topic']} ({plan['primary_topic']['subject']})")
+    print(f"Skill Focus: {plan['primary_topic'].get('skill_focus', 'Active Recall')}")
     print(f"Target Book: {plan['primary_topic']['target_book']}")
-    print("------------------------------------\n")
+    print("----------------------------------------\n")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="UPSC IFS Autonomous AI Mentor")

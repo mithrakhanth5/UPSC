@@ -42,7 +42,7 @@ jobs:
           GMAIL_USER: ${{ secrets.GMAIL_USER || 'smithrakhanth4@gmail.com' }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD || secrets.APP_PASSWORD || secrets.GMAIL_PASSWORD || secrets.APP_PASS }}
           RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL || 's.mithrakhanth@gmail.com' }}
-          ASPIRANT_NAME: ${{ secrets.ASPIRANT_NAME || 'Mithrakhanth - Future IFS Officer' }}
+          ASPIRANT_NAME: ${{ secrets.ASPIRANT_NAME || 'Mithrakhanth - UPSC Aspirant' }}
         run: |
           if [ -n "${{ github.event.inputs.answers_text }}" ]; then
             echo "Evaluating manual input..."

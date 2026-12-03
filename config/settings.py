@@ -38,9 +38,10 @@ TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
 
 # Aspirant & Target Profile
-ASPIRANT_NAME = os.getenv("ASPIRANT_NAME", "Mithrakhanth - Future IFS Officer")
-TARGET_EXAM = os.getenv("TARGET_EXAM", "UPSC Indian Forest Service (IFS)")
-TARGET_YEAR = os.getenv("TARGET_YEAR", "2025-2026")
+ASPIRANT_NAME = os.getenv("ASPIRANT_NAME", "Mithrakhanth - UPSC Aspirant")
+TARGET_EXAM = os.getenv("TARGET_EXAM", "UPSC Civil Services (300-Day Mastery Plan)")
+TARGET_YEAR = os.getenv("TARGET_YEAR", "2026-2027")
+TOTAL_PLAN_DAYS = 300
 TARGET_TIMEZONE = "Asia/Kolkata (IST - Tamil Nadu, UTC+05:30)"
 DAILY_TRIGGER_TIME_IST = "05:00 AM IST"
 
@@ -52,5 +53,5 @@ STATE_FILE_PATH = DATA_DIR / "state.json"
 HISTORY_FILE_PATH = DATA_DIR / "history.json"
 CHAT_HISTORY_FILE_PATH = DATA_DIR / "chat_history.json"
 TELEGRAM_STATE_FILE_PATH = DATA_DIR / "telegram_state.json"
-SYLLABUS_FILE_PATH = CONFIG_DIR / "syllabus_ifs.json"
+SYLLABUS_FILE_PATH = CONFIG_DIR / "syllabus_upsc_300.json"
 OFFICIAL_SYLLABUS_PATH = SYLLABUS_DIR / "OFFICIAL_UPSC_IFS_SYLLABUS.md"

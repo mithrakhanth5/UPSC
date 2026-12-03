@@ -32,7 +32,7 @@ EMAIL_TEMPLATE = """<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UPSC IFS Daily Mentor</title>
+  <title>UPSC 300-Day Daily Mentor</title>
   <style>
     body {{
       margin: 0;
@@ -196,6 +196,10 @@ EMAIL_TEMPLATE = """<!DOCTYPE html>
 
       <div class="badge-bar">
         <div class="badge-item">
+          <div class="badge-label">300-Day Plan</div>
+          <div class="badge-val">Day {day_number}/{total_days}</div>
+        </div>
+        <div class="badge-item">
           <div class="badge-label">Cycle Stage</div>
           <div class="badge-val">{cycle_badge}</div>
         </div>
@@ -204,12 +208,8 @@ EMAIL_TEMPLATE = """<!DOCTYPE html>
           <div class="badge-val">🔥 {streak} Days</div>
         </div>
         <div class="badge-item">
-          <div class="badge-label">Syllabus Done</div>
-          <div class="badge-val">🌱 {progress_pct}%</div>
-        </div>
-        <div class="badge-item">
-          <div class="badge-label">Tests Taken</div>
-          <div class="badge-val">🎯 {total_tests}</div>
+          <div class="badge-label">Plan Progress</div>
+          <div class="badge-val">📈 {progress_pct}%</div>
         </div>
       </div>
 
@@ -226,10 +226,10 @@ EMAIL_TEMPLATE = """<!DOCTYPE html>
       </div>
 
       <div class="footer">
-        <p><strong>UPSC Indian Forest Service (IFS) Autonomous AI Mentor</strong><br>
-        💬 <em>Hit <strong>Reply</strong> on this email anytime to chat with your Mentor, ask doubts, or submit test answers!</em><br>
-        Powered by Google Gemini &amp; GitHub Actions &bull; 5:00 AM IST Daily Schedule.<br>
-        <em>"Discipline is the bridge between UPSC aspirations and service to the forests of India."</em></p>
+        <p><strong>UPSC Civil Services 300-Day AI Mentor &amp; Skill Coach</strong><br>
+        💬 <em>Chat anytime with your Mentor on Telegram (<strong>@Mithran_ifs_mentor_bot</strong>) or reply to this email!</em><br>
+        Powered by Google Gemini &amp; Vercel Cloud &bull; 5:00 AM IST Daily Schedule.<br>
+        <em>"Discipline and daily skill building turn UPSC preparation into assured mastery."</em></p>
       </div>
     </div>
   </div>
@@ -282,11 +282,12 @@ class EmailService:
             formatted_date=format_ist_timestamp(),
             phase_title=plan.get("phase_title", "Daily Masterclass"),
             aspirant_name=ASPIRANT_NAME,
+            day_number=progress.get("day_number", 1),
+            total_days=progress.get("total_days", 300),
             cycle_badge=cycle_badge,
             streak=progress.get("streak", 0),
             progress_pct=progress.get("percentage", 0.0),
-            total_tests=progress.get("total_tests", 0),
-            book_name=drive_info.get("book_name", "UPSC IFS Reference Library"),
+            book_name=drive_info.get("book_name", "UPSC Reference Library"),
             chapter_name=drive_info.get("chapter", "Current Assigned Reading"),
             drive_link=drive_info.get("drive_link", "https://drive.google.com"),
             body_html=body_html

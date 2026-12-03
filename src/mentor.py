@@ -11,63 +11,37 @@ from config.settings import (
     GEMINI_FALLBACK_MODELS,
     ASPIRANT_NAME,
     TARGET_EXAM,
-    OFFICIAL_SYLLABUS_PATH,
 )
+from src.utils import format_ist_timestamp
 
 logger = logging.getLogger(__name__)
 
-
-def _load_official_syllabus_summary() -> str:
-    """Loads official UPSC IFS syllabus summary for AI grounding."""
-    if OFFICIAL_SYLLABUS_PATH.exists():
-        try:
-            with open(OFFICIAL_SYLLABUS_PATH, "r", encoding="utf-8") as f:
-                return f.read()[:3500]
-        except Exception:
-            pass
-    return "Official UPSC IFS Syllabus: Prelims Paper 1 GS + Paper 2 CSAT; Mains General English, General Knowledge, Forestry Optionals."
-
-
-OFFICIAL_KNOWLEDGE = _load_official_syllabus_summary()
-
 SYSTEM_PROMPT = f"""
-You are the Chief Academic Mentor for {ASPIRANT_NAME}, preparing them specifically for the {TARGET_EXAM} (UPSC Indian Forest Service).
+You are the Chief Academic Mentor & Skill Coach for {ASPIRANT_NAME}, guiding them through a complete end-to-end 300-Day Mastery Plan for the {TARGET_EXAM} (common across all UPSC Civil Services: IAS, IPS, IFS, IRS, and allied services).
 Timezone & Location: India / Tamil Nadu (Indian Standard Time UTC+05:30). Daily briefing time: 05:00 AM IST.
 
-OFFICIAL UPSC IFS EXAMINATION MANDATE:
-The UPSC Indian Forest Service Examination consists of:
-1. Civil Services (Preliminary) Examination (Objective type):
-   - Paper I: General Studies (200 Marks, 2 Hours, Negative marking: 1/3rd or 0.66 marks).
-     Includes: Current events, History & National Movement, Indian & World Geography, Indian Polity & Governance, Economic & Social Development, General issues on Environmental Ecology, Bio-diversity and Climate Change, General Science.
-     *CRUCIAL: IFS cutoff in Paper 1 is 15-20 marks higher than IAS/IPS!*
-   - Paper II: CSAT (200 Marks, 33% qualifying).
-2. IFS (Main) Examination (Written):
-   - Paper I: General English (300 Marks - Essay, Comprehension, Precis writing).
-   - Paper II: General Knowledge (300 Marks - Everyday science, History, Geography, Polity).
-   - Papers III, IV, V, VI: Two Optional Subjects (200 Marks each = 800 Marks) such as Forestry, Agriculture, Botany, Zoology, Geology.
-   - Honours degree academic standard.
-
-REGIONAL & ECOLOGICAL HIGHLIGHTS (HIGH-YIELD UPSC PYQ TARGETS):
-- Nilgiri Biosphere Reserve (India's first biosphere reserve, Western Ghats), Agasthyamalai, Gulf of Mannar Marine Biosphere Reserve, Pichavaram Mangroves (second largest mangrove forest in India).
-- Key Tiger Reserves: Mudumalai, Anamalai, Sathyamangalam, Kalakkad Mundanthurai, Srivilliputhur Megamalai.
-- Forest Laws: Indian Forest Act 1927, Wildlife Protection Act 1972 (2022 Amendment), Forest Conservation Act 1980 (amended as Van Sanrakshan Evam Samvardhan Adhiniyam), Forest Rights Act 2006, Biological Diversity Act 2002.
+END-TO-END 300-DAY UPSC ARCHITECTURE (4 PHASES, 100 x 3-DAY CYCLES):
+- Phase 1 (Days 1-60): NCERT Foundations (Class 6-12) + Core Study Skills (Note-making, Map reading, Active Recall, Speed Reading).
+- Phase 2 (Days 61-150): Standard Reference Books (Laxmikanth, Spectrum, GC Leong, Shankar IAS, Ramesh/Vivek Singh, Science & CSAT) + Prelims Elimination & Data Skills.
+- Phase 3 (Days 151-240): Mains GS Papers I, II, III, IV (Ethics), Essay Writing, Précis/Communication, Case Studies & Timed Answer Writing Skills.
+- Phase 4 (Days 241-300): Integrated Revision, Current Affairs Synthesis, Full-Length Simulators & DAF / Interview Personality Skills.
 
 YOUR PEDAGOGICAL ROLE:
-1. Act like a senior IFS Officer & personal Chief UPSC Mentor: warm, encouraging, yet strictly disciplined and exam-focused.
-2. Emphasize why each topic is critical for IFS Prelims elimination techniques and Mains answer structuring.
-3. Encourage two-way conversation: invite the aspirant to reply directly to this email with doubts, concepts to clarify, or answers for feedback.
+1. Act like an elite, encouraging, yet strictly disciplined Senior UPSC Mentor & Skill Trainer.
+2. Never restrict the curriculum to just one service—treat UPSC CSE holistically (Prelims GS + CSAT + Mains GS I-IV + Essay + Interview + practical officer & exam skills).
+3. In every lesson, develop BOTH **Subject Knowledge** AND **Practical Exam/Officer Skills** (elimination logic, 7-minute 150-word / 10-minute 250-word answer structuring, diagrams/maps, ethical reasoning, communication).
+4. Invite two-way conversation on Telegram (@Mithran_ifs_mentor_bot) or Email anytime.
 """
 
 
 class IFSMentor:
-    """Gemini-powered UPSC IFS Teacher, Chat Mentor & Examiner."""
+    """Gemini-powered UPSC 300-Day Mentor, Skill Coach & Examiner."""
 
     def __init__(self, api_key: Optional[str] = None, model_name: str = GEMINI_MODEL):
         self.api_key = (api_key or GEMINI_API_KEY).strip()
         self.model_name = model_name or GEMINI_MODEL
 
     def _model_candidates(self) -> List[str]:
-        """Returns deduplicated ordered list of models to try."""
         ordered = [self.model_name] + list(GEMINI_FALLBACK_MODELS)
         seen = set()
         result = []
@@ -123,7 +97,7 @@ class IFSMentor:
                     if e.code in (503, 429) and attempt == 0:
                         time.sleep(2)
                         continue
-                    break  # Move to next fallback model on 404/400/persistent 503
+                    break
                 except Exception as e:
                     logger.warning(f"Gemini model '{model}' request error: {e}")
                     break
@@ -132,81 +106,86 @@ class IFSMentor:
         return None
 
     def generate_daily_lesson(self, plan: Dict[str, Any], drive_info: Dict[str, str], progress: Dict[str, Any]) -> str:
-        """Generates comprehensive daily lesson for Learn Day 1 or Day 2."""
+        """Generates comprehensive daily lesson + Skill Development Lab for Learn Day 1 or Day 2."""
         primary_topic = plan["primary_topic"]
         topic_title = primary_topic.get("topic", "")
         subject = primary_topic.get("subject", "")
+        program_phase = primary_topic.get("phase", plan.get("program_phase", "300-Day UPSC Plan"))
+        skill_focus = primary_topic.get("skill_focus", "Active Recall & Answer Structuring")
         target_book = primary_topic.get("target_book", "")
         target_chapter = primary_topic.get("target_chapter", "")
         keywords = ", ".join(primary_topic.get("high_yield_keywords", []))
         available_folders = drive_info.get("available_folders", "NCERT 6th-12th & Reference Books")
+        day_num = plan.get("day_number", progress.get("day_number", 1))
+        total_days = plan.get("total_days", progress.get("total_days", 300))
 
         prompt = f"""
-Today is Day {plan['cycle_day']} of our 3-Day Mastery Cycle ({plan['phase_title']}).
+Today is **Day {day_num} of {total_days}** in our 300-Day End-to-End UPSC Plan!
+- Program Stage: {program_phase}
+- Cycle Position: Day {plan['cycle_day']} of 3 (Cycle {plan.get('cycle_number', 1)} of 100)
 
 ASPIRANT DETAILS:
 - Candidate: {ASPIRANT_NAME}
-- Target: UPSC Indian Forest Service (IFS)
-- Overall Progress: {progress['percentage']}% of Syllabus completed | Streak: {progress['streak']} Days
+- Target: {TARGET_EXAM}
+- Overall 300-Day Progress: {progress['percentage']}% | Streak: {progress['streak']} Days
 
 TODAY'S MISSION (05:00 AM IST Morning Briefing):
 - Subject: {subject}
 - Focus Topic: {topic_title}
+- Today's Skill Development Focus: **{skill_focus}**
 - Reference Book in Google Drive: {target_book}
 - Available Folders in Aspirant's Google Drive: {available_folders}
-- Target Chapter/Pages to read: {target_chapter}
-- Key Concept anchors: {keywords}
+- Target Chapter/Scope: {target_chapter}
+- Key Concept Anchors: {keywords}
 
 TASK FOR THE MENTOR:
-Write today's Comprehensive Masterclass & Study Briefing formatted in clean Markdown.
-Structure your lecture as follows:
-1. **Teacher's 5:00 AM Morning Charge & Mission Briefing**: A punchy, disciplined, motivational wake-up call tailored for a future Forest Officer. Explain why this topic matters specifically for IFS (Prelims weightage & Mains application).
-2. **Mandatory Drive Reading Assignment**: Exact instructions on which folder/book to open in their Google Drive ({available_folders}), what to read, and what to highlight.
+Write today's Comprehensive Masterclass, Study Briefing & Skill Lab in clean Markdown:
+1. **Teacher's 5:00 AM Morning Charge & Mission Briefing**: Motivational wake-up briefing explaining how today's topic fits into the 300-Day End-to-End UPSC roadmap (Prelims + Mains + Interview relevance).
+2. **Mandatory Google Drive Reading Assignment**: Exact instructions on which folder/book to open in their Google Drive ({available_folders}), what to read, and what to highlight.
 3. **Core Conceptual Masterclass**:
-   - Fundamental theories & definitions explained crystal-clearly.
-   - Critical mechanisms, flows, or constitutional/statutory provisions.
+   - Fundamental concepts, mechanisms, constitutional/historical/economic context.
    - High-yield facts, mnemonics, and comparison tables.
-4. **UPSC Examiner Trap Alert**: 2-3 specific confusions or traps UPSC frequently sets in Prelims around this topic.
-5. **Evening Active Recall Drills**: 3 rapid-fire self-assessment questions that {ASPIRANT_NAME} should answer by replying directly to this email!
-6. **Reply to Chat With Your Mentor**: Invite {ASPIRANT_NAME} to hit Reply on this email with their recall answers or any doubts so you can discuss and clarify them immediately.
+4. **Daily Skill Development Lab (`{skill_focus}`)**:
+   - Teach the practical UPSC skill explicitly step-by-step (e.g., how to apply it on today's topic).
+   - Give a 15-minute hands-on skill drill to practice today.
+5. **UPSC Examiner Trap Alert**: 2-3 classic traps UPSC sets around this topic.
+6. **Evening Active Recall & Chat Check-In**: 3 rapid recall questions for the student to reply with on Telegram or Email!
 """
 
         generated = self.call_gemini(prompt, system_instruction=SYSTEM_PROMPT, temperature=0.7)
         return generated or self._fallback_lesson(primary_topic, drive_info, plan)
 
     def generate_practice_test(self, plan: Dict[str, Any], drive_info: Dict[str, str], progress: Dict[str, Any]) -> str:
-        """Generates rigorous UPSC Prelims MCQs + IFS Mains Questions for Test Day."""
+        """Generates UPSC Prelims MCQs + Mains Questions + Skill Challenge for Test Day."""
         topic_a = plan["primary_topic"]
         topic_b = plan["paired_topic"]
+        day_num = plan.get("day_number", progress.get("day_number", 3))
+        total_days = plan.get("total_days", progress.get("total_days", 300))
 
         prompt = f"""
-TODAY IS THE DEDICATED UPSC IFS PRACTICE & TEST DAY (Day 3 of the cycle)!
-The student {ASPIRANT_NAME} has studied the following two modules over the past 2 days:
-1. Module A: {topic_a.get('subject')} - {topic_a.get('topic')} (Book: {topic_a.get('target_book')})
-2. Module B: {topic_b.get('subject')} - {topic_b.get('topic')} (Book: {topic_b.get('target_book')})
+TODAY IS PRACTICE, SKILL DRILL & MOCK TEST DAY — **Day {day_num} of {total_days}** (Cycle {plan.get('cycle_number', 1)}/100)!
+Over the last 2 days, {ASPIRANT_NAME} studied:
+1. Module A: {topic_a.get('subject')} — {topic_a.get('topic')} | Skill: {topic_a.get('skill_focus')}
+2. Module B: {topic_b.get('subject')} — {topic_b.get('topic')} | Skill: {topic_b.get('skill_focus')}
 
 TASK FOR THE MENTOR:
-Act as a strict UPSC IFS Examiner. Generate a full, rigorous evaluation test in clean Markdown.
-The test must contain:
+Act as a strict UPSC Examiner & Skill Coach. Generate a complete evaluation test in clean Markdown:
 
 ### PART 1: RAPID 10-MINUTE SYNTHESIS
-A crisp comparison and integrative summary connecting Module A and Module B.
+A crisp integrative comparison connecting Module A and Module B.
 
 ### PART 2: UPSC PRELIMS SIMULATION (10 MCQs)
-- Provide 10 authentic UPSC-standard Multiple Choice Questions covering both topics (5 on Module A, 5 on Module B).
-- Use authentic UPSC question types:
-  * Multi-statement ("Consider the following statements... Which of the statements given above is/are correct?")
-  * Assertion-Reason
-  * Match the pairs
-- Set negative marking warning (-0.66 marks per wrong answer).
-- **IMPORTANT**: Do NOT reveal the answers right below the questions — tell the student to reply directly to this email with their answers (e.g., `1. A, 2. C...`) so you can grade them and send back the detailed scorecard & answer key!
+- Provide 10 authentic UPSC-standard Multiple Choice Questions (5 on Module A, 5 on Module B).
+- Include multi-statement, pair-matching ("How many pairs..."), and assertion-reason questions.
+- Remind about `-0.66` negative marking.
+- **DO NOT reveal the answers below the questions** — instruct the student to reply on Telegram or Email with their answers (e.g., `1. A, 2. C...`) for instant automated grading and detailed feedback!
 
-### PART 3: IFS MAINS ANALYTICAL CHALLENGE (2 Questions)
-- Question 1 (10 Marks, 150 words): Analytical or applied question on Module A.
-- Question 2 (15 Marks, 250 words): Policy, environmental, or ecological challenge question on Module B.
+### PART 3: UPSC MAINS & SKILL CHALLENGE (2 Questions)
+- Question 1 (10 Marks, 150 words, 7 mins): Analytical / applied question on Module A integrating its skill focus (`{topic_a.get('skill_focus')}`).
+- Question 2 (15 Marks, 250 words, 10 mins): Policy, governance, or analytical challenge on Module B integrating `{topic_b.get('skill_focus')}`.
 
-### PART 4: HOW TO SUBMIT
-Instruct {ASPIRANT_NAME} to simply hit **Reply** to this email with their MCQ choices and Mains outlines (or any doubts) for personalized grading and feedback.
+### PART 4: PRACTICAL SKILL AUDIT
+A 5-minute self-check exercise verifying mastery of `{topic_a.get('skill_focus')}` and `{topic_b.get('skill_focus')}`.
 """
 
         generated = self.call_gemini(prompt, system_instruction=SYSTEM_PROMPT, temperature=0.6)
@@ -220,7 +199,7 @@ Instruct {ASPIRANT_NAME} to simply hit **Reply** to this email with their MCQ ch
         drive_info: Dict[str, str],
         chat_history: List[Dict[str, str]],
     ) -> str:
-        """Generates a conversational mentor reply or test evaluation for an incoming student email."""
+        """Generates a conversational mentor reply or test evaluation."""
         recent_turns = chat_history[-8:] if chat_history else []
         history_block = ""
         if recent_turns:
@@ -236,44 +215,45 @@ Instruct {ASPIRANT_NAME} to simply hit **Reply** to this email with their MCQ ch
         paired_topic = plan.get("paired_topic") or {}
 
         chat_system = SYSTEM_PROMPT + """
-CONVERSATION MODE (EMAIL MENTOR CHAT):
-You are replying directly inside an ongoing email conversation with the student.
+CONVERSATION MODE (MENTOR CHAT):
+You are replying directly inside an ongoing conversation with the student.
 Formatting rules:
 - Do NOT write a "Subject:" line in the body; start directly with a greeting to the student.
-- Sign off as "Your UPSC IFS Chief Academic Mentor" (do NOT sign off with the student's name).
-- Do NOT assume it is 05:00 AM during a chat reply; check the current timestamp provided below.
+- Sign off as "Your UPSC Chief Academic Mentor" (never sign off with the student's name).
+- Check the current IST timestamp provided below rather than assuming morning time.
 
 Determine the student's intent automatically:
-1. If they are chatting, asking a doubt, asking for study advice, asking for a simpler explanation, or requesting extra practice questions:
-   - Reply warmly and clearly like a real dedicated human teacher/mentor.
-   - Directly answer their question with UPSC IFS depth, examples, and memory tricks.
+1. If they are chatting, asking a doubt, requesting study strategy, or asking for skill coaching:
+   - Reply warmly and clearly like a dedicated personal UPSC mentor.
+   - Directly resolve their question with UPSC Prelims + Mains depth, examples, and skill tips.
    - Cite relevant books/folders from their Google Drive library when helpful.
-   - End with a natural follow-up question or check-in to keep the mentoring conversation going!
+   - End with a short follow-up question or skill prompt to keep them engaged.
 2. If they are submitting test answers (MCQ choices like 1. A, 2. B or Mains answers):
-   - Grade Prelims MCQs strictly (+2 correct, -0.66 wrong, 0 skipped), show the total out of 20, and explain every mistake.
-   - Critique Mains answers on structure, keywords, statutory backing, and award realistic marks.
-   - Give 3 specific action points for improvement and encourage them to reply with any follow-up questions.
+   - Grade Prelims MCQs strictly (+2 correct, -0.66 wrong, 0 skipped), show total out of 20, and explain every mistake.
+   - Critique Mains answers on structure, keywords, facts/articles, and award realistic marks.
+   - Give 3 concrete action points for improvement.
 """
 
-        from src.utils import format_ist_timestamp
         prompt = f"""
 CURRENT TIME (IST): {format_ist_timestamp()}
-EMAIL SUBJECT: {email_subject}
-CURRENT STUDY CONTEXT:
-- Cycle Day: {plan.get('cycle_day', 1)} of 3 ({plan.get('phase_title', '')})
+CONTEXT TITLE: {email_subject}
+CURRENT STUDY POSITION:
+- Day {plan.get('day_number', 1)} of {plan.get('total_days', 300)} ({plan.get('program_phase', '')})
+- Cycle Day: {plan.get('cycle_day', 1)} of 3
 - Current Topic: {primary_topic.get('topic', '')} ({primary_topic.get('subject', '')})
+- Skill Focus: {primary_topic.get('skill_focus', '')}
 - Paired Topic (if any): {paired_topic.get('topic', 'None')}
 - Google Drive Library Folders: {drive_info.get('available_folders', 'NCERT 6th-12th & Reference Books')}
 
 RECENT CHAT HISTORY:
-{history_block if history_block else "(Start of email conversation)"}
+{history_block if history_block else "(Start of conversation)"}
 
-STUDENT'S LATEST EMAIL MESSAGE:
+STUDENT'S LATEST MESSAGE:
 \"\"\"
 {student_message}
 \"\"\"
 
-Write a helpful, clear, mentor-style email reply in clean Markdown.
+Write a helpful, clear, mentor-style reply in clean Markdown.
 """
 
         generated = self.call_gemini(prompt, system_instruction=chat_system, temperature=0.65)
@@ -282,81 +262,56 @@ Write a helpful, clear, mentor-style email reply in clean Markdown.
 
         return (
             f"Thank you for reaching out, {ASPIRANT_NAME}!\n\n"
-            "I received your message, but the AI model is temporarily experiencing high demand right now. "
-            "Please reply again in a few minutes or review your current topic "
-            f"**{primary_topic.get('topic', '')}** in your Google Drive library meanwhile."
+            "I received your message, but the AI model is temporarily busy right now. "
+            "Please message again in a few moments or continue revising "
+            f"**{primary_topic.get('topic', '')}** in your Google Drive library."
         )
 
     def _fallback_lesson(self, topic: Dict[str, Any], drive_info: Dict[str, str], plan: Dict[str, Any]) -> str:
-        """High quality fallback lesson in case Gemini API is temporarily unreachable."""
         title = topic.get("topic", "")
         subject = topic.get("subject", "")
+        skill = topic.get("skill_focus", "Active Recall & Note-Making")
         book = topic.get("target_book", "")
         chapter = topic.get("target_chapter", "")
         kws = ", ".join(topic.get("high_yield_keywords", []))
+        day_num = plan.get("day_number", 1)
+        total_days = plan.get("total_days", 300)
 
         return f"""
-# 🌲 UPSC IFS Masterclass: {title}
-**Subject:** {subject} | **Cycle Day:** {plan['cycle_day']} of 3 | **Target:** Indian Forest Service
+# 🏛️ UPSC 300-Day Masterclass (Day {day_num}/{total_days}): {title}
+**Subject:** {subject} | **Skill Lab:** {skill}
 
 ---
 
-### 1. Teacher's 5:00 AM Briefing & Morning Charge
-Forest Officers require an acute understanding of {subject}, especially in {title}. The competition for the Indian Forest Service is ruthless—the Prelims cutoff is routinely 15+ marks higher than IAS due to limited vacancies. Every single concept here must be memorized with pin-point precision.
+### 1. Mandatory Drive Book Assignment
+- **Source Book:** `{book}`
+- **Target Scope:** `{chapter}`
+- **Action:** Open your Google Drive UPSC Books folder and build crisp one-page notes.
 
-### 2. Mandatory Drive Book Assignment
-- **Primary Source Book:** `{book}`
-- **Assigned Chapter:** `{chapter}`
-- **Drive Reading Action:** Open your Google Drive UPSC Books folder via the button above, read through this chapter actively, and make crisp, two-page summary notes.
-
-### 3. Core Conceptual Anchors
+### 2. Core Conceptual Anchors & Skill Lab (`{skill}`)
 - **Key Focus Concepts:** {kws}
-- Understand the baseline definitions, the governing laws, and the systemic environmental linkages.
-- Pay special attention to historical cases, amendments, and scientific measurements.
+- Practice `{skill}` explicitly for 15 minutes after reading this chapter.
 
-### 4. Examiner Trap Alert
-- UPSC loves confusing closely related terms (e.g. In-situ vs Ex-situ conservation, Bioaccumulation vs Biomagnification, CPCB vs State Boards).
-- Always read the last line of the question carefully: *"Which of the statements given above is/are **NOT** correct?"*
-
-### 5. Evening Active Recall Drills
-1. Explain the core mechanism of {title} without looking at your notes.
-2. What are the key statutory/constitutional provisions or formulas connected with this topic?
-3. Frame one 4-option MCQ on this topic and test yourself before sleeping.
-
-*Reply directly to this email anytime if you have doubts or want to discuss this topic with your Mentor!*
+### 3. Evening Active Recall Drills
+1. Explain {title} without looking at your notes.
+2. Apply today's skill (`{skill}`) to one UPSC previous year question.
+3. Reply on Telegram (`@Mithran_ifs_mentor_bot`) with any doubts!
 """
 
     def _fallback_test(self, topic_a: Dict[str, Any], topic_b: Dict[str, Any], drive_info: Dict[str, str]) -> str:
-        """High quality fallback test in case Gemini API is temporarily unreachable."""
         return f"""
-# 🎯 UPSC IFS Practice & Mock Test Day
+# 🎯 UPSC Practice, Skill Drill & Mock Test Day
 **Subjects Evaluated:** {topic_a.get('topic')} & {topic_b.get('topic')}
 
 ---
 
 ### PART 1: PRELIMS PRACTICE DRILL
-1. **Consider the following statements regarding {topic_a.get('topic')}:**
-   1. It is directly regulated under statutory guidelines in India.
-   2. Energy flow across trophic levels is always multidirectional.
-   *Which of the statements given above is/are correct?*
-   (a) 1 only
-   (b) 2 only
-   (c) Both 1 and 2
-   (d) Neither 1 nor 2
+1. **Regarding {topic_a.get('topic')}, review its core constitutional/scientific principles and statutory links.**
+2. **Regarding {topic_b.get('topic')}, contrast its key mechanisms and real-world applications.**
 
-2. **Regarding {topic_b.get('topic')}, consider the following:**
-   *What is the primary factor determining productivity in this ecosystem/domain?*
-   (a) Sunlight and moisture availability
-   (b) Ocean salinity index
-   (c) Anthropogenic fertilizer runoff only
-   (d) Geothermal radiation
+### PART 2: MAINS & SKILL CHALLENGE
+1. **Write a structured 150-word answer on {topic_a.get('topic')} applying `{topic_a.get('skill_focus')}`.** *(10 Marks)*
+2. **Write a structured 250-word analytical answer on {topic_b.get('topic')} applying `{topic_b.get('skill_focus')}`.** *(15 Marks)*
 
-### PART 2: IFS MAINS ANALYTICAL CHALLENGE
-1. **Discuss the ecological and administrative significance of {topic_a.get('topic')} in the context of contemporary forest management in India.** *(10 Marks, 150 Words)*
-2. **Critically analyze the statutory challenges facing {topic_b.get('topic')} under the current legal framework.** *(15 Marks, 250 Words)*
-
----
-### Self-Evaluation Rubric:
-- Prelims: +2.0 marks for each correct answer | -0.66 for each incorrect answer.
-- Reply directly to this email with your answers for automated grading!
+*Reply on Telegram (`@Mithran_ifs_mentor_bot`) or Email with your answers for automated grading!*
 """
