@@ -1,5 +1,6 @@
 import gzip
 import json
+import html
 import re
 import logging
 from pathlib import Path
@@ -256,3 +257,95 @@ class BookRAG:
                 f"- Content: {r['excerpt']}"
             )
         return "\n\n".join(blocks)
+
+    def _get_pdf_meta(self, file_name: str) -> Dict[str, Any]:
+        pages_in_pdf = [p for p in self.pages if p.get("fn") == file_name]
+        if not pages_in_pdf:
+            return {"total_pages": 0, "chapter_hint": ""}
+        max_page = max(int(p.get("p", 1)) for p in pages_in_pdf)
+        first_page_txt = ""
+        for p in sorted(pages_in_pdf, key=lambda x: int(x.get("p", 1))):
+            if p.get("t"):
+                first_page_txt = p["t"]
+                break
+        # Pull concise opening heading from page 1 (avoid noisy NCERT boilerplate)
+        cleaned = re.sub(r"Reprint\s+20\d{2}-\d{2}|Rationalised\s+20\d{2}-\d{2}", "", first_page_txt, flags=re.IGNORECASE)
+        cleaned = re.sub(r"\s+", " ", cleaned).strip()
+        chapter_hint = cleaned[:95].rstrip(" ,;:-")
+        return {"total_pages": max_page, "chapter_hint": chapter_hint}
+
+    def get_reading_plan(self, topic_dict: Dict[str, Any], top_lessons: int = 3) -> List[Dict[str, Any]]:
+        """Builds an ordered lesson + exact page number reading plan for a syllabus module."""
+        topic_name = topic_dict.get("topic", "")
+        subject = topic_dict.get("subject", "")
+        target_chapter = topic_dict.get("target_chapter", "")
+        keywords = " ".join(topic_dict.get("high_yield_keywords", []))
+        query = f"{topic_name} {target_chapter} {keywords}".strip()
+        hits = self.search(query=query, subject_hint=subject, top_k=14)
+        if not hits:
+            return []
+
+        grouped: Dict[str, Dict[str, Any]] = {}
+        order: List[str] = []
+        for h in hits:
+            fn = h["file_name"]
+            if fn not in grouped:
+                meta = self._get_pdf_meta(fn)
+                grouped[fn] = {
+                    "grade": h["grade"],
+                    "folder": h["folder"],
+                    "book_title": h["book_title"],
+                    "file_name": fn,
+                    "drive_url": h["drive_url"],
+                    "focus_pages": [],
+                    "total_pages": meta["total_pages"],
+                    "chapter_hint": meta["chapter_hint"],
+                }
+                order.append(fn)
+            if h["page"] not in grouped[fn]["focus_pages"]:
+                grouped[fn]["focus_pages"].append(h["page"])
+
+        plan_items: List[Dict[str, Any]] = []
+        for fn in order[:top_lessons]:
+            item = grouped[fn]
+            item["focus_pages"].sort()
+            plan_items.append(item)
+        return plan_items
+
+    def format_reading_plan_markdown(self, topic_dict: Dict[str, Any], top_lessons: int = 3) -> str:
+        lessons = self.get_reading_plan(topic_dict, top_lessons=top_lessons)
+        if not lessons:
+            return f"- Reference: {topic_dict.get('target_book', 'NCERT & Standard Books')} ({topic_dict.get('target_chapter', '')})"
+        lines = []
+        for idx, ls in enumerate(lessons, 1):
+            pages_str = ", ".join(f"Page {p}" for p in ls["focus_pages"])
+            span = f"1–{ls['total_pages']}" if ls["total_pages"] else "All pages"
+            lines.append(
+                f"{idx}. **{ls['book_title']}** (`{ls['grade']} source` / `{ls['file_name']}` • {span} pages)\n"
+                f"   - **Priority Pages to Read:** {pages_str}\n"
+                f"   - **Lesson Preview:** {ls['chapter_hint']}...\n"
+                f"   - **Direct PDF Link:** {ls['drive_url']}"
+            )
+        return "\n".join(lines)
+
+    def format_reading_plan_html(self, topic_dict: Dict[str, Any], top_lessons: int = 3) -> str:
+        lessons = self.get_reading_plan(topic_dict, top_lessons=top_lessons)
+        if not lessons:
+            return (
+                f"📚 <b>Lesson / Book:</b> {html.escape(topic_dict.get('target_book', 'NCERT & Standard Books'))}\n"
+                f"📝 <b>Topics to Cover:</b> {html.escape(topic_dict.get('target_chapter', ''))}"
+            )
+        lines = [
+            f"📝 <b>Topics to Cover:</b> {html.escape(topic_dict.get('target_chapter', ''))}",
+            "📖 <b>Prescribed Lessons &amp; Exact Page Numbers:</b>",
+        ]
+        for idx, ls in enumerate(lessons, 1):
+            pages_str = ", ".join(f"p.{p}" for p in ls["focus_pages"])
+            total_p = f" (Total {ls['total_pages']} pages)" if ls["total_pages"] else ""
+            lines.append(
+                f"  {idx}. <b>{html.escape(ls['book_title'])}</b> — "
+                f"<code>{html.escape(ls['file_name'])}</code>{html.escape(total_p)} | "
+                f"<b>Focus Pages: {html.escape(pages_str)}</b>\n"
+                f"     🔗 {html.escape(ls['drive_url'])}"
+            )
+        return "\n".join(lines)

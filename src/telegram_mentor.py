@@ -24,6 +24,7 @@ from src.utils import load_json, save_json, format_ist_timestamp
 from src.scheduler import CycleScheduler
 from src.drive_manager import DriveManager
 from src.mentor import IFSMentor
+from src.book_rag import BookRAG
 
 logger = logging.getLogger(__name__)
 
@@ -206,6 +207,7 @@ class TelegramMentorBot:
             return False
 
         topic = plan.get("primary_topic", {})
+        reading_plan_html = BookRAG().format_reading_plan_html(topic, top_lessons=3)
         header_html = (
             f"🌅 <b>05:00 AM IST • UPSC DAILY BRIEFING</b>\n"
             f"━━━━━━━━━━━━━━━━━━━━\n"
@@ -216,7 +218,7 @@ class TelegramMentorBot:
             f"🔥 <b>Streak:</b> <b>{progress.get('streak', 0)} Days</b> | "
             f"🔄 <b>Cycle:</b> {progress.get('cycle_number', 1)}/{progress.get('total_cycles', 100)}\n"
             f"🛠️ <b>Skill Lab:</b> <b>{html.escape(topic.get('skill_focus', 'Active Recall'))}</b>\n"
-            f"📚 <b>Reference:</b> {html.escape(drive_info.get('book_name', 'NCERT & Standard Books'))}\n"
+            f"{reading_plan_html}\n"
             f"📂 <b>Drive Library:</b> {html.escape(drive_info.get('drive_link', ''))}\n"
             f"━━━━━━━━━━━━━━━━━━━━\n"
             f"<i>📩 Full formatted copy also sent to s.mithrakhanth@gmail.com</i>\n\n"
@@ -237,6 +239,7 @@ class TelegramMentorBot:
         plan = scheduler.get_current_plan()
         summary = scheduler.get_progress_summary()
         topic = plan["primary_topic"]
+        reading_plan_html = BookRAG().format_reading_plan_html(topic, top_lessons=3)
         return (
             f"🏛️ <b>UPSC 300-DAY MASTERY &amp; SKILL STATUS</b>\n"
             f"━━━━━━━━━━━━━━━━━━━━\n"
@@ -252,7 +255,7 @@ class TelegramMentorBot:
             f"📖 <b>Today's Topic:</b> <b>{html.escape(topic['topic'])}</b>\n"
             f"📚 <b>Subject:</b> {html.escape(topic['subject'])}\n"
             f"🛠️ <b>Skill Lab:</b> <b>{html.escape(topic.get('skill_focus', 'Active Recall'))}</b>\n"
-            f"🔖 <b>Book / NCERT:</b> <code>{html.escape(topic['target_book'])}</code>\n"
+            f"{reading_plan_html}\n"
             f"📂 <b>Drive Library:</b> {html.escape(drive_mgr.get_accessible_folder_url())}\n"
             f"━━━━━━━━━━━━━━━━━━━━\n"
             f"💡 Type <b>/lesson</b> for today's lecture or <b>/test</b> for a 5-MCQ drill!"

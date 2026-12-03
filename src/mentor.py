@@ -134,8 +134,9 @@ class IFSMentor:
         book_context = self.rag.format_context_for_prompt(
             query=f"{topic_title} {target_chapter} {keywords}",
             subject_hint=subject,
-            top_k=5,
+            top_k=6,
         )
+        reading_plan_md = self.rag.format_reading_plan_markdown(primary_topic, top_lessons=3)
 
         prompt = f"""
 Today is **Day {day_num} of {total_days}** in our 300-Day End-to-End UPSC Plan!
@@ -154,27 +155,30 @@ TODAY'S MISSION (05:00 AM IST Morning Briefing):
 - Today's Skill Development Focus: **{skill_focus}**
 - Reference Book in Google Drive: {target_book}
 - Available Folders in Aspirant's Google Drive: {available_folders}
-- Target Chapter/Scope: {target_chapter}
+- Target Chapter/Scope (Exact Sub-Topics to Cover): {target_chapter}
 - Key Concept Anchors: {keywords}
+
+TODAY'S VERIFIED NCERT LESSONS & EXACT PAGE NUMBERS (FROM YOUR INDEXED LIBRARY):
+{reading_plan_md}
 
 RETRIEVED BOOK EXCERPTS FROM YOUR LIBRARY (WITH EXACT PAGE NUMBERS):
 {book_context}
 
 TASK FOR THE MENTOR:
-Write today's Comprehensive Masterclass, Study Briefing & Skill Lab in clean Markdown (use **bold** for key concepts, Articles, and terms so they stand out cleanly):
-1. **Teacher's 5:00 AM Morning Charge & Mission Briefing**: Motivational wake-up briefing explaining how today's topic fits into the 300-Day End-to-End UPSC roadmap (Prelims + Mains + Interview relevance).
-2. **NCERT Grade-Wise Mapping & Exact Page References**:
-   - Recommend the exact **NCERT Grade/Class (Class 6 to 12)** and Drive folder (`6th source` to `12th source` / `Others`) to read for this topic (`{available_folders}`).
-   - Cite the **exact PDF filenames & Page Numbers** from the retrieved library excerpts above whenever available!
-   - Mention any **current NCERT rationalization/NCF-SE 2023 update** relevant to this subject and whether to supplement with full chapters or standard reference books.
-3. **Core Conceptual Masterclass**:
-   - Fundamental concepts, mechanisms, constitutional/historical/economic context.
+Write today's Comprehensive Masterclass, Study Briefing & Skill Lab in clean Markdown (use **bold** for key concepts, Articles, lesson names, and page numbers so they stand out cleanly):
+1. **📋 Today's Study Target (Subject, Topic, NCERT Lessons & Exact Page Numbers)**:
+   - Open cleanly by listing the **Subject**, **Topic**, **Exact Sub-Topics to Cover**, and a crisp table/list of the **Prescribed Lessons (Book Title + PDF Filename + Exact Page Numbers + Total Pages + Direct Link)** from `TODAY'S VERIFIED NCERT LESSONS & EXACT PAGE NUMBERS` above.
+   - Include a 2-line **5:00 AM Motivation & UPSC Relevance** charge explaining why today's topic matters for Prelims, Mains, and Personality Test.
+2. **📚 Grade-Wise NCERT Path & Current Regulation Update (NEP 2020 / NCF-SE 2023)**:
+   - State the recommended NCERT Grade/Class (`6th source` to `12th source`) in the aspirant's Drive (`{available_folders}`), noting any current NCERT rationalization updates and whether standard reference supplementation is needed.
+3. **🧠 Core Conceptual Masterclass (With Page Citations)**:
+   - Teach all key sub-topics clearly, citing exact `(PDF filename, Page X)` from the excerpts for every major NCERT concept.
    - High-yield facts, mnemonics, and crisp comparisons.
-4. **Daily Skill Development Lab (`{skill_focus}`)**:
+4. **🛠️ Daily Skill Development Lab (`{skill_focus}`)**:
    - Teach the practical UPSC skill explicitly step-by-step applied to today's topic.
    - Give a 15-minute hands-on skill drill to practice today.
-5. **UPSC Examiner Trap Alert**: 2-3 classic traps UPSC sets around this topic.
-6. **Evening Active Recall & Chat Check-In**: 3 rapid recall questions for the student to reply with on Telegram (`@Mithran_ifs_mentor_bot`) or Email!
+5. **⚠️ UPSC Examiner Trap Alert**: 2-3 classic traps UPSC sets around this topic.
+6. **⚡ Evening Active Recall & Chat Check-In**: 3 rapid recall questions for the student to reply with on Telegram (`@Mithran_ifs_mentor_bot`) or Email!
 """
 
         generated = self.call_gemini(prompt, system_instruction=SYSTEM_PROMPT, temperature=0.7)
