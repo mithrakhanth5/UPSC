@@ -18,5 +18,15 @@
     "primary_topic_name": "Making of the Constitution & Preamble",
     "subject": "Indian Polity & Constitution",
     "email_sent": true
+  },
+  {
+    "timestamp": "2026-12-05T10:00:46.735329+05:30",
+    "date_formatted": "Saturday, 05 Dec 2026",
+    "cycle_day": 3,
+    "is_test_day": true,
+    "primary_topic_id": "ENV_01",
+    "primary_topic_name": "Ecology & Ecosystem Fundamentals",
+    "subject": "Environment & Ecology",
+    "email_sent": true
   }
 ]

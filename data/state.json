@@ -1,16 +1,16 @@
 {
-  "current_topic_index": 0,
-  "cycle_day": 3,
-  "streak_days": 2,
-  "total_study_days": 2,
-  "total_tests_conducted": 0,
-  "last_run_date": "2026-12-04",
-  "last_email_sent_date": "2026-12-04",
-  "current_cycle_topics": [
+  "current_topic_index": 2,
+  "cycle_day": 1,
+  "streak_days": 3,
+  "total_study_days": 3,
+  "total_tests_conducted": 1,
+  "last_run_date": "2026-12-05",
+  "last_email_sent_date": "2026-12-05",
+  "current_cycle_topics": [],
+  "completed_topic_ids": [
     "ENV_01",
     "POL_01"
   ],
-  "completed_topic_ids": [],
   "test_scores": [],
   "current_test": null
 }
