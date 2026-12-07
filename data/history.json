@@ -38,5 +38,15 @@
     "primary_topic_name": "Solar System, Earth Motions, Latitudes & Time Zones",
     "subject": "Physical Geography",
     "email_sent": true
+  },
+  {
+    "timestamp": "2026-12-07T09:51:53.570201+05:30",
+    "date_formatted": "Monday, 07 Dec 2026",
+    "cycle_day": 2,
+    "is_test_day": false,
+    "primary_topic_id": "HIS_01",
+    "primary_topic_name": "Indus Valley Civilization & Vedic Period",
+    "subject": "Ancient Indian History",
+    "email_sent": true
   }
 ]
