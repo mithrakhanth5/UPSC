@@ -58,5 +58,15 @@
     "primary_topic_name": "Solar System, Earth Motions, Latitudes & Time Zones",
     "subject": "Physical Geography",
     "email_sent": true
+  },
+  {
+    "timestamp": "2026-12-09T13:16:22.702307+05:30",
+    "date_formatted": "Wednesday, 09 Dec 2026",
+    "cycle_day": 1,
+    "is_test_day": false,
+    "primary_topic_id": "ECO_01",
+    "primary_topic_name": "Basic Economic Concepts, Sectors & GDP Fundamentals",
+    "subject": "Indian Economy",
+    "email_sent": true
   }
 ]
