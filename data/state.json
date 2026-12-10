@@ -1,13 +1,14 @@
 {
   "current_topic_index": 4,
-  "cycle_day": 2,
-  "streak_days": 7,
-  "total_study_days": 7,
+  "cycle_day": 3,
+  "streak_days": 8,
+  "total_study_days": 8,
   "total_tests_conducted": 2,
-  "last_run_date": "2026-12-09",
-  "last_email_sent_date": "2026-12-09",
+  "last_run_date": "2026-12-10",
+  "last_email_sent_date": "2026-12-10",
   "current_cycle_topics": [
-    "ECO_01"
+    "ECO_01",
+    "SCI_01"
   ],
   "completed_topic_ids": [
     "ENV_01",
