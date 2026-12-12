@@ -1,12 +1,14 @@
 {
   "current_topic_index": 6,
-  "cycle_day": 1,
-  "streak_days": 9,
-  "total_study_days": 9,
+  "cycle_day": 2,
+  "streak_days": 10,
+  "total_study_days": 10,
   "total_tests_conducted": 3,
-  "last_run_date": "2026-12-11",
-  "last_email_sent_date": "2026-12-11",
-  "current_cycle_topics": [],
+  "last_run_date": "2026-12-12",
+  "last_email_sent_date": "2026-12-12",
+  "current_cycle_topics": [
+    "CSAT_01"
+  ],
   "completed_topic_ids": [
     "ENV_01",
     "POL_01",
