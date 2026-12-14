@@ -1,22 +1,21 @@
 {
-  "current_topic_index": 6,
-  "cycle_day": 3,
-  "streak_days": 11,
-  "total_study_days": 11,
-  "total_tests_conducted": 3,
-  "last_run_date": "2026-12-13",
-  "last_email_sent_date": "2026-12-13",
-  "current_cycle_topics": [
-    "CSAT_01",
-    "SKILL_01"
-  ],
+  "current_topic_index": 8,
+  "cycle_day": 1,
+  "streak_days": 12,
+  "total_study_days": 12,
+  "total_tests_conducted": 4,
+  "last_run_date": "2026-12-14",
+  "last_email_sent_date": "2026-12-14",
+  "current_cycle_topics": [],
   "completed_topic_ids": [
     "ENV_01",
     "POL_01",
     "GEO_01",
     "HIS_01",
     "ECO_01",
-    "SCI_01"
+    "SCI_01",
+    "CSAT_01",
+    "SKILL_01"
   ],
   "test_scores": [],
   "current_test": null
