@@ -158,5 +158,15 @@
     "primary_topic_name": "Salient Features, Citizenship & Union Territory",
     "subject": "Indian Polity & Constitution",
     "email_sent": true
+  },
+  {
+    "timestamp": "2026-12-19T07:52:08.588655+05:30",
+    "date_formatted": "Saturday, 19 Dec 2026",
+    "cycle_day": 2,
+    "is_test_day": false,
+    "primary_topic_id": "HIS_03",
+    "primary_topic_name": "Mauryan Empire, Ashoka Dhamma & Gupta Golden Age",
+    "subject": "Ancient & Post-Mauryan History",
+    "email_sent": true
   }
 ]
