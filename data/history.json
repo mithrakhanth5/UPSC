@@ -178,5 +178,15 @@
     "primary_topic_name": "Salient Features, Citizenship & Union Territory",
     "subject": "Indian Polity & Constitution",
     "email_sent": true
+  },
+  {
+    "timestamp": "2026-12-21T07:52:13.961196+05:30",
+    "date_formatted": "Monday, 21 Dec 2026",
+    "cycle_day": 1,
+    "is_test_day": false,
+    "primary_topic_id": "GEO_03",
+    "primary_topic_name": "Atmosphere Structure, Insolation & Heat Budget",
+    "subject": "Physical Geography",
+    "email_sent": true
   }
 ]
