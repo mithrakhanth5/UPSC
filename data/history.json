@@ -208,5 +208,15 @@
     "primary_topic_name": "Atmosphere Structure, Insolation & Heat Budget",
     "subject": "Physical Geography",
     "email_sent": true
+  },
+  {
+    "timestamp": "2026-12-24T08:59:50.799933+05:30",
+    "date_formatted": "Thursday, 24 Dec 2026",
+    "cycle_day": 1,
+    "is_test_day": false,
+    "primary_topic_id": "ENV_02",
+    "primary_topic_name": "Terrestrial Biomes & Aquatic Ecosystems",
+    "subject": "Environment & Ecology",
+    "email_sent": true
   }
 ]
