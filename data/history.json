@@ -218,5 +218,15 @@
     "primary_topic_name": "Terrestrial Biomes & Aquatic Ecosystems",
     "subject": "Environment & Ecology",
     "email_sent": true
+  },
+  {
+    "timestamp": "2026-12-25T08:44:28.176240+05:30",
+    "date_formatted": "Friday, 25 Dec 2026",
+    "cycle_day": 2,
+    "is_test_day": false,
+    "primary_topic_id": "CSAT_02",
+    "primary_topic_name": "Number System, Divisibility & Remainder Theorems",
+    "subject": "CSAT Quantitative Basics",
+    "email_sent": true
   }
 ]

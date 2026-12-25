@@ -1,13 +1,14 @@
 {
   "current_topic_index": 14,
-  "cycle_day": 2,
-  "streak_days": 22,
-  "total_study_days": 22,
+  "cycle_day": 3,
+  "streak_days": 23,
+  "total_study_days": 23,
   "total_tests_conducted": 7,
-  "last_run_date": "2026-12-24",
-  "last_email_sent_date": "2026-12-24",
+  "last_run_date": "2026-12-25",
+  "last_email_sent_date": "2026-12-25",
   "current_cycle_topics": [
-    "ENV_02"
+    "ENV_02",
+    "CSAT_02"
   ],
   "completed_topic_ids": [
     "ENV_01",
