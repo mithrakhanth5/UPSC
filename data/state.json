@@ -1,12 +1,14 @@
 {
   "current_topic_index": 16,
-  "cycle_day": 1,
-  "streak_days": 24,
-  "total_study_days": 24,
+  "cycle_day": 2,
+  "streak_days": 25,
+  "total_study_days": 25,
   "total_tests_conducted": 8,
-  "last_run_date": "2026-12-26",
-  "last_email_sent_date": "2026-12-26",
-  "current_cycle_topics": [],
+  "last_run_date": "2026-12-27",
+  "last_email_sent_date": "2026-12-27",
+  "current_cycle_topics": [
+    "HIS_04"
+  ],
   "completed_topic_ids": [
     "ENV_01",
     "POL_01",
