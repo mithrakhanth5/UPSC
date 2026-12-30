@@ -268,5 +268,15 @@
     "primary_topic_name": "Early Medieval Kingdoms, Cholas & Delhi Sultanate",
     "subject": "Medieval Indian History",
     "email_sent": true
+  },
+  {
+    "timestamp": "2026-12-30T09:05:06.947895+05:30",
+    "date_formatted": "Wednesday, 30 Dec 2026",
+    "cycle_day": 1,
+    "is_test_day": false,
+    "primary_topic_id": "GEO_04",
+    "primary_topic_name": "India Physiography: Himalayas, Plains, Plateau & Islands",
+    "subject": "Indian Geography",
+    "email_sent": true
   }
 ]

@@ -1,12 +1,14 @@
 {
   "current_topic_index": 18,
-  "cycle_day": 1,
-  "streak_days": 27,
-  "total_study_days": 27,
+  "cycle_day": 2,
+  "streak_days": 28,
+  "total_study_days": 28,
   "total_tests_conducted": 9,
-  "last_run_date": "2026-12-29",
-  "last_email_sent_date": "2026-12-29",
-  "current_cycle_topics": [],
+  "last_run_date": "2026-12-30",
+  "last_email_sent_date": "2026-12-30",
+  "current_cycle_topics": [
+    "GEO_04"
+  ],
   "completed_topic_ids": [
     "ENV_01",
     "POL_01",
