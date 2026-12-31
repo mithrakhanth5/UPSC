@@ -278,5 +278,15 @@
     "primary_topic_name": "India Physiography: Himalayas, Plains, Plateau & Islands",
     "subject": "Indian Geography",
     "email_sent": true
+  },
+  {
+    "timestamp": "2026-12-31T09:15:25.052065+05:30",
+    "date_formatted": "Thursday, 31 Dec 2026",
+    "cycle_day": 2,
+    "is_test_day": false,
+    "primary_topic_id": "GEO_05",
+    "primary_topic_name": "Drainage Systems: Himalayan & Peninsular Rivers",
+    "subject": "Indian Geography",
+    "email_sent": true
   }
 ]
