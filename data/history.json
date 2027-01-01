@@ -288,5 +288,15 @@
     "primary_topic_name": "Drainage Systems: Himalayan & Peninsular Rivers",
     "subject": "Indian Geography",
     "email_sent": true
+  },
+  {
+    "timestamp": "2027-01-01T09:22:05.447307+05:30",
+    "date_formatted": "Friday, 01 Jan 2027",
+    "cycle_day": 3,
+    "is_test_day": true,
+    "primary_topic_id": "GEO_04",
+    "primary_topic_name": "India Physiography: Himalayas, Plains, Plateau & Islands",
+    "subject": "Indian Geography",
+    "email_sent": true
   }
 ]
