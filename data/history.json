@@ -298,5 +298,15 @@
     "primary_topic_name": "India Physiography: Himalayas, Plains, Plateau & Islands",
     "subject": "Indian Geography",
     "email_sent": true
+  },
+  {
+    "timestamp": "2027-01-02T09:03:16.509856+05:30",
+    "date_formatted": "Saturday, 02 Jan 2027",
+    "cycle_day": 1,
+    "is_test_day": false,
+    "primary_topic_id": "POL_03",
+    "primary_topic_name": "Fundamental Rights, DPSP & Fundamental Duties Basics",
+    "subject": "Indian Polity & Constitution",
+    "email_sent": true
   }
 ]
